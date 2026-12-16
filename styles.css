@@ -61,3 +61,14 @@ html[dir=ltr] .platforms{justify-content:flex-start}
 body{font-family:'Toolbox Serif text',serif;font-weight:400}
 h1,h2,h3,.brand{font-family:'Toolbox Serif display',serif;font-weight:700}
 .category,.language,.platform-filter summary{font-weight:500}
+
+/* Shared section navigation */
+.site-nav { display:flex; gap:clamp(18px,3vw,40px); align-items:center; color:#b5b6b2; font-weight:500 }
+.site-nav a { padding-block:6px; border-bottom:2px solid transparent }
+.site-nav a:hover { color:#fff }
+.site-nav a[aria-current] { color:#f1f0ed; border-color:#c8b99f }
+@media(max-width:700px) {
+  .site-header { height:auto; padding-top:16px; flex-wrap:wrap; row-gap:10px }
+  .site-nav { order:3; width:100%; gap:26px; border-bottom:1px solid #373838 }
+  .site-header .language { padding:5px 12px }
+}

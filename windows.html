@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="دليل مصوّر لضبط إعدادات ويندوز 11 بعد التثبيت.">
+  <title>إعدادات ويندوز 11 — My Little Toolbox</title>
+  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="windows.css">
+  <script src="windows-data.js" defer></script>
+  <script src="windows.js" defer></script>
+  <script src="scrollbar.js?v=1" defer></script>
+</head>
+<body id="top">
+  <div class="reading-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+  <header class="site-header">
+    <a class="brand" href="index.html">My Little Toolbox</a>
+    <nav class="site-nav">
+      <a href="index.html" data-label="apps"></a>
+      <a href="windows.html" aria-current="page" data-label="settings"></a>
+    </nav>
+    <button id="language" class="language" type="button">English</button>
+  </header>
+  <main class="wrap">
+    <section class="intro guide-intro">
+      <h1 data-label="title"></h1>
+      <p id="summary" class="count"></p>
+    </section>
+    <div class="guide-layout">
+      <aside>
+        <button class="contents-toggle" type="button" aria-expanded="false" aria-controls="contents">
+          <span data-label="contents"></span><span id="current"></span><span class="chevron"></span>
+        </button>
+        <div id="contents">
+          <div class="contents-title"><h2 data-label="contents"></h2><span id="percent"></span></div>
+          <label class="search">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input id="query" type="search" dir="auto" autocomplete="off">
+          </label>
+          <nav id="links"></nav>
+          <p id="no-results" role="status" hidden data-label="empty"></p>
+        </div>
+      </aside>
+      <article>
+        <p class="lead" data-label="intro"></p>
+        <a id="continue" hidden></a>
+        <div id="chapters"></div>
+        <footer>
+          <p data-label="finish"></p>
+          <a href="index.html" class="download" data-label="browse"></a>
+          <a href="#top" data-label="top"></a>
+        </footer>
+      </article>
+    </div>
+  </main>
+  <dialog id="preview">
+    <form method="dialog"><button class="close">×</button><strong id="caption"></strong></form>
+    <div class="full-size"><img dir="ltr" alt=""></div>
+  </dialog>
+</body>
+</html>
