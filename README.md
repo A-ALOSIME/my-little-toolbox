@@ -23,9 +23,9 @@ step('game', 85, 'Gaming › Game Mode', 'الألعاب › وضع الألعا
   'أبقِ **وضع الألعاب مفعّلًا** عند اللعب.'),
 ```
 
-- The first value is the link fragment and image name. Replace `assets/windows/game.png` to change the image. Keep the ID stable so saved positions and direct links still work.
+- The first value is the link fragment and image name. Replace `assets/windows/game.png` to change the image. Keep the ID stable so direct links still work.
 - The second value is the screenshot height at 672 pixels wide. If the replacement has different proportions, use `round(672 × height / width)`. This reserves space while images load. Crop to the controls and check for account names, addresses, file paths and device identifiers.
 - Edit the paths, titles and descriptions in English and Arabic pairs. Wrap important actions in `**`. For a list of choices, use an array of strings for each language as in the background step.
-- To add a step, duplicate a nearby entry, choose a unique lowercase ID and add its PNG. Arrange chapters and steps in reading order. The contents, totals and search update automatically. Refresh the page to check both languages.
+- To add a step, duplicate a nearby entry, choose a unique lowercase ID and add its PNG. Arrange chapters and steps in reading order. The contents and search update automatically. Refresh the page to check both languages.
 
-[windows.js](windows.js) handles navigation, zoom, search and the reading bar. The last step is saved in the browser under `toolbox-windows-position`. [windows.css](windows.css) extends the shared site styles. No build step is needed.
+[windows.js](windows.js) handles navigation, zoom, search and the reading bar. [windows.css](windows.css) extends the shared site styles. No build step is needed.

@@ -3,27 +3,23 @@ const labels = {
     apps: 'التطبيقات', settings: 'إعدادات ويندوز', title: 'إعدادات ويندوز 11',
     contents: 'المحتويات', search: 'ابحث عن إعداد', empty: 'ما لقينا إعدادًا مطابقًا. جرّب كلمة أخرى.',
     intro: 'بعد تثبيت ويندوز، اضغط Win + I لفتح الإعدادات واتبع الخطوات بالترتيب. الصور من ويندوز 11 بإصدار 24H2. اضغط على أي صورة لتكبيرها، وتجاوز ما لا يظهر في جهازك أو تتحكم به مؤسستك.',
-    progress: 'تقدّم القراءة', resume: 'تابع من', zoom: 'تكبير الصورة', close: 'إغلاق',
+    progress: 'تقدّم القراءة', zoom: 'تكبير الصورة', close: 'إغلاق',
     top: 'العودة للأعلى', browse: 'تصفّح التطبيقات',
-    finish: 'قبل تسليم الجهاز، أعد تشغيله مع صاحبه. جرّبوا تسجيل الدخول والاتصال بالإنترنت والصوت والكتابة وفتح ملف مهم. راجعوا التحديثات مرة أخيرة وتأكدوا من مكان النسخة الاحتياطية.'
   },
   en: {
     apps: 'Apps', settings: 'Windows settings', title: 'Windows 11 settings',
     contents: 'Contents', search: 'Search settings', empty: 'No settings found. Try a different keyword.',
     intro: 'Press Win + I to open Settings. Follow the steps in order or jump to a chapter. Select a screenshot to enlarge it. These examples use Windows 11 24H2. Skip missing or managed options.',
-    progress: 'Reading progress', resume: 'Continue from', zoom: 'Enlarge screenshot', close: 'Close',
+    progress: 'Reading progress', zoom: 'Enlarge screenshot', close: 'Close',
     top: 'Back to top', browse: 'Browse apps',
-    finish: 'Before handing the PC over, restart it with the owner. Test sign-in, internet access, sound and typing together. Open an important file, check for updates one last time and make sure the owner knows where to find the backup.'
   }
 };
 
 const $ = selector => document.querySelector(selector);
 const steps = chapters.flatMap(chapter => chapter.steps);
 const number = i => String(i + 1).padStart(2, '0');
-const resumeKey = 'toolbox-windows-position';
 const languageKey = 'toolbox-language';
 let lang = localStorage.getItem(languageKey) === 'en' ? 'en' : 'ar';
-let position = localStorage.getItem(resumeKey);
 let activeChapter;
 let currentStep;
 const text = key => labels[lang][key];
@@ -39,7 +35,7 @@ function stepHtml(item) {
     <h3><a href="#${item.id}">${title}</a></h3>
     <div class="path">${item.path[lang]}</div>
     <button class="shot" type="button" aria-label="${text('zoom')} · ${title}">
-      <img src="assets/windows/${item.id}.png" width="672" height="${item.height}" loading="lazy" alt="${title}">
+      <img src="assets/windows/${item.id}.png?v=2" width="672" height="${item.height}" loading="lazy" alt="${title}">
     </button>
     ${description}
   </section>`;
@@ -73,18 +69,11 @@ function render() {
   document.querySelectorAll('[data-label]').forEach(el => el.textContent = text(el.dataset.label));
   $('#language').textContent = ar ? 'English' : 'العربية';
   $('#language').lang = ar ? 'en' : 'ar';
-  $('#summary').textContent = ar ? `${chapters.length} فصول · ${steps.length} خطوة` : `${chapters.length} chapters · ${steps.length} steps`;
   $('#query').placeholder = text('search');
   $('#query').setAttribute('aria-label', text('search'));
   $('#links').setAttribute('aria-label', text('contents'));
   $('.reading-bar').setAttribute('aria-label', text('progress'));
   $('.close').setAttribute('aria-label', text('close'));
-  const saved = steps.find(item => item.id === position);
-  $('#continue').hidden = !saved;
-  if (saved) {
-    $('#continue').href = '#' + saved.id;
-    $('#continue').textContent = text('resume') + ' ' + saved.title[lang];
-  }
   $('#chapters').innerHTML = chapters.map((chapter, i) =>
     `<section class="chapter" id="${chapter.id}">
       <h2><span>${number(i)}</span>${chapter[lang]}</h2>
@@ -102,10 +91,6 @@ function updateReading() {
   const inView = item => document.getElementById(item.id).getBoundingClientRect().top <= Math.min(innerHeight * .35, 220);
   const chapter = atEnd ? chapters.at(-1) : chapters.findLast(inView) || chapters[0];
   currentStep = atEnd ? steps.at(-1) : chapter.steps.findLast(inView);
-  if (currentStep && position !== currentStep.id) {
-    position = currentStep.id;
-    localStorage.setItem(resumeKey, position);
-  }
   $('.reading-bar i').style.width = ratio * 100 + '%';
   if (chapter !== activeChapter || $('.reading-bar').getAttribute('aria-valuenow') !== String(percent)) {
     $('.reading-bar').setAttribute('aria-valuenow', percent);
