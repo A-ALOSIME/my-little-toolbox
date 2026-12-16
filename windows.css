@@ -21,6 +21,8 @@ aside { position:sticky; top:24px; min-width:0 }
 #contents .search:focus-within { outline:2px solid var(--sand); outline-offset:2px }
 #links { overflow:auto; overscroll-behavior:contain; scrollbar-width:thin }
 #links a { display:flex; align-items:baseline; gap:12px; padding:6px 12px; color:var(--muted); border-inline-start:2px solid var(--line) }
+#links a.result { display:block }
+#links .result small { display:block; font-size:13px; line-height:1.5 }
 #links a:hover, #links a[aria-current] { background:#222425; color:#f1f0ed }
 #links a[aria-current] { border-color:var(--sand) }
 #links a:focus-visible { outline-offset:-2px }
@@ -33,7 +35,7 @@ article .lead { color:#cfceca; max-width:none; line-height:1.8 }
 .chapter h2 { display:flex; align-items:baseline; gap:15px; line-height:1.4; font-size:clamp(28px,3vw,36px); margin:0 }
 .chapter h2 span { color:var(--sand); font-size:.66em; font-weight:500 }
 .step { margin-top:28px }
-.step + .step { border-top:1px solid var(--line); padding-top:30px; margin-top:34px }
+.step + .step { margin-top:48px }
 .step h3 { font-size:23px; margin:0; line-height:1.45 }
 .path { display:block; font:14px/1.6 'Segoe UI',Tahoma,sans-serif; color:var(--sand); margin-block:5px 15px; text-align:start }
 .shot { display:block; padding:0; width:100%; background:#202020; border:0; border-radius:6px; overflow:hidden; cursor:zoom-in }

@@ -2,14 +2,14 @@ const labels = {
   ar: {
     apps: 'التطبيقات', settings: 'إعدادات ويندوز', title: 'إعدادات ويندوز 11',
     contents: 'المحتويات', search: 'ابحث عن إعداد', empty: 'ما لقينا إعدادًا مطابقًا. جرّب كلمة أخرى.',
-    intro: 'بعد تثبيت ويندوز، اضغط Win + I لفتح الإعدادات واتبع الخطوات بالترتيب. الصور من ويندوز 11 بإصدار 24H2. اضغط على أي صورة لتكبيرها، وتجاوز ما لا يظهر في جهازك أو تتحكم به مؤسستك.',
+    intro: 'بعد تثبيت ويندوز، اضغط Win + I لفتح الإعدادات وتصفّح الأقسام بترتيبها في ويندوز. الصور أمثلة، فاختر ما يناسب جهازك وطريقة استخدامك. اضغط على أي صورة لتكبيرها، وتجاوز ما لا يظهر في جهازك أو تتحكم به مؤسستك.',
     progress: 'تقدّم القراءة', zoom: 'تكبير الصورة', close: 'إغلاق',
     top: 'العودة للأعلى', browse: 'تصفّح التطبيقات',
   },
   en: {
     apps: 'Apps', settings: 'Windows settings', title: 'Windows 11 settings',
     contents: 'Contents', search: 'Search settings', empty: 'No settings found. Try a different keyword.',
-    intro: 'Press Win + I to open Settings. Follow the steps in order or jump to a chapter. Select a screenshot to enlarge it. These examples use Windows 11 24H2. Skip missing or managed options.',
+    intro: 'Press Win + I to open Settings. Browse in Windows sidebar order. The screenshots show one setup. Choose what suits your hardware and preferences. Select any image to enlarge it. Skip missing or managed options.',
     progress: 'Reading progress', zoom: 'Enlarge screenshot', close: 'Close',
     top: 'Back to top', browse: 'Browse apps',
   }
@@ -35,25 +35,63 @@ function stepHtml(item) {
     <h3><a href="#${item.id}">${title}</a></h3>
     <div class="path">${item.path[lang]}</div>
     <button class="shot" type="button" aria-label="${text('zoom')} · ${title}">
-      <img src="assets/windows/${item.id}.png?v=2" width="672" height="${item.height}" loading="lazy" alt="${title}">
+      <img src="assets/windows/${item.id}.png?v=3" width="672" height="${item.height}" loading="lazy" alt="${title}">
     </button>
     ${description}
   </section>`;
 }
 
 function normalize(value) {
-  return value.toLowerCase().normalize('NFKD').replace(/[\u064B-\u065Fـ]/g, '').replace(/ة/g, 'ه');
+  return value.toLowerCase().normalize('NFKD').replace(/[\p{M}ـ]/gu, '')
+    .replace(/ة/g, 'ه').replace(/wi[ -]?fi/g, 'wifi')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
-// Search both languages without moving or hiding the article while someone is reading.
+// Rank labels above incidental mentions. Keep both languages searchable.
+const searchIndex = steps.map(item => {
+  const body = [item.en, item.ar].flat().join(' ');
+  const emphasis = body.match(/\*\*.+?\*\*/g) || [];
+  const paths = Object.values(item.path);
+  const names = [...Object.values(item.title), ...paths.map(path => path.split(' › ').at(-1))];
+  return {
+    item,
+    names: names.map(normalize),
+    fields: [names, paths, emphasis, [body]].map(group => normalize(group.join(' ')).split(' '))
+  };
+});
+
+function searchSteps(query) {
+  const terms = query.split(' ');
+  const matches = [];
+  for (const { item, names, fields } of searchIndex) {
+    const scores = terms.map(term => {
+      const exact = word => word === term || word === 'ال' + term;
+      const prefix = word => word.startsWith(term) || word.startsWith('ال' + term);
+      for (const [index, words] of fields.entries()) {
+        if (index === 3 && term.length < 3) continue;
+        if (words.some(exact)) return 12 - index * 3;
+        if (words.some(prefix)) return 10 - index * 3;
+        if (index < 3 && term.length >= 4 && words.some(word => word.includes(term))) return 8 - index * 3;
+      }
+      return 0;
+    });
+    if (scores.includes(0)) continue;
+    const bonus = names.includes(query) ? 6 : names.some(name => name.includes(query)) ? 2 : 0;
+    matches.push({ item, score: bonus + scores.reduce((a, b) => a + b), min: Math.min(...scores) });
+  }
+  // When labels match, omit hits that depend on incidental prose.
+  const threshold = query.length <= 2 ? 12 : 4;
+  const cutoff = matches.some(match => match.min >= threshold) ? threshold : 1;
+  return matches.filter(match => match.min >= cutoff)
+    .sort((a, b) => b.score - a.score).map(match => match.item);
+}
+
 function renderLinks() {
-  const query = normalize($('#query').value.trim());
-  const results = query ? steps.filter(item => {
-    const haystack = normalize([item.id, item.title.ar, item.title.en, item.path.ar, item.path.en, item.ar, item.en].flat().join(' '));
-    return query.split(/\s+/).every(word => haystack.includes(word));
-  }) : chapters;
+  const query = normalize($('#query').value);
+  const results = query ? searchSteps(query) : chapters;
+  $('#links').scrollTop = 0;
   $('#links').innerHTML = results.map((item, i) => query
-    ? `<a href="#${item.id}">${item.title[lang]}</a>`
+    ? `<a class="result" href="#${item.id}">${item.title[lang]}<small>${item.path[lang]}</small></a>`
     : `<a href="#${item.id}"><small>${number(i)}</small>${item[lang]}</a>`
   ).join('');
   $('#no-results').hidden = results.length > 0;
