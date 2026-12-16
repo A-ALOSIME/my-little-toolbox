@@ -23,7 +23,6 @@ const iconSources = {
   'Epic Games Store': 'https://cdn.simpleicons.org/epicgames/FFFFFF',
   'DaVinci Resolve': 'assets/davinci-resolve.png',
   'Everything': 'https://cdn.jsdelivr.net/gh/chocolatey-community/chocolatey-packages@cf277846cf6b5436461ebd5f21b00efd67ee9910/icons/everything.png',
-  'Revo Uninstaller': 'https://cdn.jsdelivr.net/gh/asheroto/ChocolateyPackages@master/revo-uninstaller/icon.png',
   'HandBrake': 'https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/handbrake.svg',
   'Screenbox': 'https://raw.githubusercontent.com/huynhsontung/Screenbox/main/Screenbox/Assets/Square150x150Logo.scale-400.png',
   'Obsidian': 'https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/obsidian.svg',
