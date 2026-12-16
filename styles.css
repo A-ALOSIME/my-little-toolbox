@@ -72,3 +72,19 @@ h1,h2,h3,.brand{font-family:'Toolbox Serif display',serif;font-weight:700}
   .site-nav { order:3; width:100%; gap:26px; border-bottom:1px solid #373838 }
   .site-header .language { padding:5px 12px }
 }
+
+@media (min-width: 901px) {
+  .site-header, .wrap { width:min(calc(100% - 96px), clamp(1160px, 75vw, 1660px)) }
+}
+
+@media(min-width:1600px) { .app-grid { grid-template-columns:repeat(4,minmax(0,1fr)) } }
+.app-card { min-width:0 }
+.card-description { font-size:clamp(14px,1vw,16px) }
+.comparison { margin-top:26px }
+.comparison h3 { font-size:18px; color:#c8b99f; margin:0 0 8px }
+.comparison button { display:block; width:100%; background:none; color:inherit; text-align:start; border:0; border-radius:5px; padding:10px 8px }
+.comparison button:hover, .comparison button:focus-visible { background:#373838 }
+.comparison span { display:block; color:#cfceca; font-size:15px; margin-top:4px }
+.comparison small { color:#b5b6b2; margin-inline:6px }
+#details { max-height:85dvh; width:min(610px,calc(100% - 32px)) }
+@media(max-width:580px) { #details { padding:20px } }
