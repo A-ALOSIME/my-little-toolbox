@@ -74,3 +74,16 @@ html:has(#preview[open]) { overflow:hidden }
   .step h3 { font-size:21px }
 }
 @media(prefers-reduced-motion:reduce) { :root { scroll-behavior:auto } }
+
+.adapter-links { display:flex; flex-wrap:wrap; gap:12px 24px; margin-top:18px }
+.adapter-links a { color:var(--sand); text-decoration:underline; text-underline-offset:4px }
+.nic .shot { max-width:377px }
+.adapter-info { line-height:1.65; color:var(--muted); overflow-wrap:anywhere; margin-top:12px }
+.adapter-info strong { color:var(--sand) }
+#preview.compact .full-size img { min-width:377px }
+@media(min-width:1100px) {
+  .nic { display:grid; grid-template-columns:377px minmax(0,1fr); column-gap:22px }
+  .nic h3, .nic .path, .nic p { grid-column:1 / -1 }
+  .nic .shot, .adapter-info { align-self:center }
+  .adapter-info { margin-top:0 }
+}

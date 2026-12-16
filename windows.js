@@ -24,6 +24,17 @@ let activeChapter;
 let currentStep;
 const text = key => labels[lang][key];
 
+function adapterInfo(item) {
+  const ar = lang === 'ar';
+  const label = value => ar ? value.replace(/Disabled/g, 'معطّل').replace(/Enabled/g, 'مفعّل')
+    .replace('Not Present', 'غير موجود').replace('Auto Negotiation', 'تفاوض تلقائي') : value;
+  const choices = item.choices.split(' · ').map(v => '<bdi>' + label(v) + '</bdi>');
+  return `<div class="adapter-info">
+    <strong>${ar ? 'في الصورة' : 'Shown'} · <bdi>${label(item.value)}</bdi></strong>
+    <div>${ar ? 'الخيارات' : 'Choices'} · ${choices.join(' · ')}</div>
+  </div>`;
+}
+
 function stepHtml(item) {
   const title = item.title[lang];
   const format = line => line.replace(/\*\*(.+?)\*\*/g, '<strong><bdi>$1</bdi></strong>');
@@ -31,12 +42,17 @@ function stepHtml(item) {
   const description = Array.isArray(guidance)
     ? `<ul>${guidance.map(line => `<li>${format(line)}</li>`).join('')}</ul>`
     : `<p>${format(guidance)}</p>`;
-  return `<section class="step" id="${item.id}">
+  const jumps = item.id === 'ethernet' ? `<nav class="adapter-links">
+    <a href="#lan-advanced-eee">${lang === 'ar' ? 'خيارات إيثرنت' : 'Ethernet options'}</a>
+    <a href="#wifi-2-4g-wireless-mode">${lang === 'ar' ? 'خيارات واي فاي' : 'Wi-Fi options'}</a>
+  </nav>` : '';
+  return `<section class="step${item.choices ? ' nic' : ''}" id="${item.id}">
     <h3><a href="#${item.id}">${title}</a></h3>
     <div class="path">${item.path[lang]}</div>
     <button class="shot" type="button" aria-label="${text('zoom')} · ${title}">
-      <img src="assets/windows/${item.id}.png?v=3" width="672" height="${item.height}" loading="lazy" alt="${title}">
+      <img src="assets/windows/${item.id}.png?v=4" width="672" height="${item.height}" loading="lazy" alt="${title}">
     </button>
+    ${item.choices ? adapterInfo(item) : jumps}
     ${description}
   </section>`;
 }
@@ -49,7 +65,7 @@ function normalize(value) {
 
 // Rank labels above incidental mentions. Keep both languages searchable.
 const searchIndex = steps.map(item => {
-  const body = [item.en, item.ar].flat().join(' ');
+  const body = [item.en, item.ar, item.choices].flat().join(' ');
   const emphasis = body.match(/\*\*.+?\*\*/g) || [];
   const paths = Object.values(item.path);
   const names = [...Object.values(item.title), ...paths.map(path => path.split(' › ').at(-1))];
@@ -187,6 +203,7 @@ $('#chapters').onclick = event => {
   const img = button.querySelector('img');
   $('#caption').textContent = img.alt;
   preview.setAttribute('aria-labelledby', 'caption');
+  preview.classList.toggle('compact', !!button.closest('.nic'));
   $('#preview img').src = img.src;
   $('#preview img').alt = img.alt;
   preview.showModal();
