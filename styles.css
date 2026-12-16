@@ -106,3 +106,19 @@ h1,h2,h3,.brand{font-family:'Toolbox Serif display',serif;font-weight:700}
   .comparison select { margin-block:6px }
   .card-actions { flex-wrap:wrap }
 }
+.comparison ul { margin:5px 0 14px; padding-inline-start:1.2em; color:#e1e0dc }
+.comparison li + li { margin-top:6px }
+.comparison li::marker, .single strong, .features summary, .sources summary { color:#d9c7aa }
+.comparison summary, .features summary { cursor:pointer }
+.features { margin-bottom:15px }
+.sources { margin-top:14px; font-size:14px }
+.sources a { display:block; overflow-wrap:anywhere }
+.sources a, .browser-note a { color:#d9c7aa; text-decoration:underline; text-underline-offset:3px }
+.browser-note { margin-bottom:0; font-size:15px; color:#c8c8c4 }
+.browser-note a { margin-inline-start:8px }
+@media(min-width:681px) {
+ .compare-grid > div { display:grid; grid-row:span 9; grid-template-rows:subgrid; row-gap:0 }
+ .compare-grid:has(.browser-facts) > div { grid-row:span 10 }
+ .compare-grid > div > * { align-self:start }
+ .compare-grid .sources { grid-row:-2 }
+}

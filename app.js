@@ -14,8 +14,8 @@ let language = localStorage.getItem('toolbox-language') === 'en' ? 'en' : 'ar';
 let category = 'all';
 let topic = 'all';
 
-Object.assign(translations.en, {both:'Details & comparison', choose:'Best fit', cost:'Trade-off', sub:'Subcategories', versus:'Compare with'});
-Object.assign(translations.ar, {both:'التفاصيل والمقارنة', choose:'متى تختاره؟', cost:'ما الذي قد يقيّدك؟', sub:'التصنيفات الفرعية', versus:'قارن مع'});
+Object.assign(translations.en, {both:'Details & comparison', choose:'Advantages', cost:'Disadvantages', sources:'Sources', sub:'Subcategories', versus:'Compare with'});
+Object.assign(translations.ar, {both:'التفاصيل والمقارنة', choose:'المزايا', cost:'العيوب', sources:'المصادر', sub:'التصنيفات الفرعية', versus:'قارن مع'});
 
 function t(key) {
   return sections[key]?.[language] || translations[language][key];
@@ -31,27 +31,49 @@ function onPlatform(a) {
 }
 
 function alternatives(a) {
-  if (!tradeoffs[a.name]) return [];
-  return apps.filter(b => a !== b && a.topic === b.topic && tradeoffs[b.name] && onPlatform(b));
+  const group = comparisonGroups.find(names => names.includes(a.name));
+  return group ? apps.filter(b => a !== b && group.includes(b.name) && onPlatform(b)) : [];
 }
 
-function comparePanel(a, link = false) {
-  const [benefit, limitation] = tradeoffs[a.name][language];
-  return `<div class="compare-name"><img src="assets/apps/${iconName(a)}.png" alt=""><bdi>${a.name}</bdi></div>
-    <small dir="ltr">${a.platforms.join(', ')}</small>
-    <strong>${t('choose')}</strong><p>${benefit}</p>
-    <strong>${t('cost')}</strong><p>${limitation}</p>
-    ${link ? `<a class="peer-link" href="${a.url}" target="_blank" rel="noopener noreferrer">${actionLabel(a)} <bdi>${a.name}</bdi></a>` : ''}`;
+function browserFacts(name) {
+  const support = browserSupport[name];
+  if (!support) return '';
+  const [engine, en, ar] = support;
+  return `<div class="browser-facts">
+    <strong>${language === 'ar' ? 'محرك المتصفح' : 'Browser engine'}</strong><bdi>${engine}</bdi>
+    <strong>uBlock Origin</strong>${language === 'ar' ? ar : en}
+  </div>`;
+}
+
+function comparePanel(a, link = false, standalone = false) {
+  const profile = profiles[a.name];
+  const [pros, cons] = profile[language];
+  const points = list => '<ul>' + list.map(point => `<li>${point}</li>`).join('') + '</ul>';
+  const sources = profile.sources || [a.url];
+  return `${standalone ? '' : `<div class="compare-name"><img src="assets/apps/${iconName(a)}.png" alt=""><bdi>${a.name}</bdi></div>
+    <small dir="ltr">${a.platforms.join(', ')}</small>`}
+    ${browserFacts(a.name)}
+    <strong>${t('choose')}</strong>${points(pros)}
+    <strong>${t('cost')}</strong>${points(cons)}
+    ${link ? `<a class="peer-link" href="${a.url}" target="_blank" rel="noopener noreferrer">${actionLabel(a)} <bdi>${a.name}</bdi></a>` : ''}
+    ${profile.sources ? `<details class="sources"><summary>${t('sources')}</summary>
+      ${sources.map(url => `<a href="${url}" target="_blank" rel="noopener noreferrer"><bdi>${new URL(url).hostname}/${new URL(url).pathname.split('/').filter(Boolean).pop() || ''}</bdi></a>`).join('')}
+    </details>` : ''}`;
 }
 
 function comparison(a) {
   const peers = alternatives(a);
-  if (!peers.length) return '';
+  if (!peers.length) return `<section class="comparison single">${comparePanel(a, false, true)}</section>`;
+  const browserNote = browserSupport[a.name] ? `<p class="browser-note">${language === 'ar'
+    ? 'أوقف كروم دعم إضافات Manifest V2 ومنها uBlock Origin الأصلية. إصدار Lite مختلف. قد تختار متصفحات كروميوم الأخرى دعمًا مختلفًا كما في هيليوم.'
+    : 'Chrome dropped Manifest V2, which the original uBlock Origin needs. uBlock Origin Lite is a separate extension. Other Chromium browsers can make different choices, as Helium does.'}
+    <a href="https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline" target="_blank" rel="noopener noreferrer">Chrome</a>
+    <a href="https://addons.mozilla.org/firefox/addon/ublock-origin/" target="_blank" rel="noopener noreferrer">uBlock Origin</a></p>` : '';
   return `<section class="comparison"><label for="peer">${t('versus')}</label>
     <select id="peer" dir="ltr">${peers.map(b => `<option>${b.name}</option>`).join('')}</select>
     <div class="compare-grid"><div>${comparePanel(a)}</div>
       <div id="peer-panel" aria-live="polite">${comparePanel(peers[0], true)}</div>
-    </div></section>`;
+    </div>${browserNote}</section>`;
 }
 
 function renderTopics() {
@@ -93,7 +115,7 @@ function render(){document.documentElement.lang=language;
     button.setAttribute('aria-pressed', String(button.dataset.platform === platform)));
   const results = apps.filter(a =>
     (category === 'all' || category === a.category) && (topic === 'all' || a.topic === topic) &&
-    onPlatform(a) && [a.name, a.ar, a.en, ...Object.values(sections[a.category]), ...Object.values(topics[a.topic])]
+    onPlatform(a) && [a.name, a.ar, a.en, ...Object.values(sections[a.category]), ...Object.values(topics[a.topic]), ...(browserSupport[a.name] || [])]
       .some(v => v.toLowerCase().includes(query)));
   $('#count').textContent = `${results.length} ${t('count')}`;
   $('#empty').hidden = results.length !== 0;
@@ -105,8 +127,8 @@ function render(){document.documentElement.lang=language;
       <div class="card-actions"><a class="download" href="${a.url}" target="_blank" rel="noopener noreferrer">${actionLabel(a)}</a>${a.page?`<a class="details-link" href="${a.page}">${t('details')}</a>`:`<button class="details-link" data-app="${a.name}" type="button">${alternatives(a).length ? t('both') : t('details')}</button>`}</div></div></article>`).join('');
 }
 function openDetails(a) {
-  const lines = appDetails[a.name]?.[language === 'ar' ? 0 : 1] || [a[language]];
-  $('#dialog-body').innerHTML = `<h2 class="dialog-title"><bdi dir="ltr">${a.name}</bdi></h2><ul class="feature-list">${lines.map(line => `<li>${line}</li>`).join('')}</ul><div class="platforms">${a.platforms.map(p => `<span>${p==='Server'?t('server'):p}</span>`).join('')}</div><div class="dialog-actions"><a class="download" target="_blank" rel="noopener noreferrer" href="${a.url}">${actionLabel(a)}</a>${!appDetails[a.name] || a.name === 'WizTree' ? '' : '<a target="_blank" rel="noopener noreferrer" href="' + (a.name === 'Screenbox' ? 'https://github.com/huynhsontung/Screenbox' : 'https://' + a.domain) + '">' + t('website') + '</a>'}</div>${comparison(a)}`;
+  const lines = appDetails[a.name]?.[language === 'ar' ? 0 : 1] || [];
+  $('#dialog-body').innerHTML = `<h2 class="dialog-title"><bdi dir="ltr">${a.name}</bdi></h2>${a[language] === profiles[a.name][language][0][0] ? "" : `<p class="summary">${a[language]}</p>`}${lines.length ? `<details class="features"><summary>${t("details")}</summary><ul class="feature-list">${lines.map(line => `<li>${line}</li>`).join("")}</ul></details>` : ""}<div class="platforms">${a.platforms.map(p => `<span>${p==='Server'?t('server'):p}</span>`).join('')}</div><div class="dialog-actions"><a class="download" target="_blank" rel="noopener noreferrer" href="${a.url}">${actionLabel(a)}</a>${!appDetails[a.name] || a.name === 'WizTree' ? '' : '<a target="_blank" rel="noopener noreferrer" href="' + (a.name === 'Screenbox' ? 'https://github.com/huynhsontung/Screenbox' : 'https://' + a.domain) + '">' + t('website') + '</a>'}</div>${comparison(a)}`;
   if (!$('#details').open) $('#details').showModal();
   $('#details').classList.toggle('comparing', !!$('#peer'));
   $('#details').scrollTop = 0;
