@@ -14,8 +14,8 @@ let language = localStorage.getItem('toolbox-language') === 'en' ? 'en' : 'ar';
 let category = 'all';
 let topic = 'all';
 
-Object.assign(translations.en, {both:'Details & comparison', choose:'Advantages', cost:'Disadvantages', sources:'Sources', sub:'Subcategories', versus:'Compare with'});
-Object.assign(translations.ar, {both:'التفاصيل والمقارنة', choose:'المزايا', cost:'العيوب', sources:'المصادر', sub:'التصنيفات الفرعية', versus:'قارن مع'});
+Object.assign(translations.en, {both:'Details & comparison', choose:'Advantages', cost:'Disadvantages', sub:'Subcategories', versus:'Compare with'});
+Object.assign(translations.ar, {both:'التفاصيل والمقارنة', choose:'المزايا', cost:'العيوب', sub:'التصنيفات الفرعية', versus:'قارن مع'});
 
 function t(key) {
   return sections[key]?.[language] || translations[language][key];
@@ -45,35 +45,42 @@ function browserFacts(name) {
   </div>`;
 }
 
-function comparePanel(a, link = false, standalone = false) {
-  const profile = profiles[a.name];
-  const [pros, cons] = profile[language];
-  const points = list => '<ul>' + list.map(point => `<li>${point}</li>`).join('') + '</ul>';
-  const sources = profile.sources || [a.url];
-  return `${standalone ? '' : `<div class="compare-name"><img src="assets/apps/${iconName(a)}.png" alt=""><bdi>${a.name}</bdi></div>
-    <small dir="ltr">${a.platforms.join(', ')}</small>`}
+function featureList(a) {
+  return `<section class="features">
+    <h3>${language === 'ar' ? 'الميزات' : 'Features'}</h3>
+    <ul>${appDetails[a.name][language].map(line => `<li>${line}</li>`).join('')}</ul>
+  </section>`;
+}
+
+function points(a) {
+  return profiles[a.name][language].map((items, i) =>
+    `<section class="points ${i ? 'limits' : 'benefits'}">
+      <h4>${t(i ? 'cost' : 'choose')}</h4>
+      <ul>${items.map(point => `<li>${point}</li>`).join('')}</ul>
+    </section>`
+  ).join('');
+}
+
+function downloadLink(a) {
+  return `<a class="download" href="${a.url}" target="_blank" rel="noopener noreferrer">${actionLabel(a)} <bdi>${a.name}</bdi></a>`;
+}
+
+function comparePanel(a) {
+  return `<header><div class="compare-name"><img src="assets/apps/${iconName(a)}.png" alt=""><bdi>${a.name}</bdi></div>
+    <small dir="ltr">${a.platforms.join(', ')}</small></header>
     ${browserFacts(a.name)}
-    <strong>${t('choose')}</strong>${points(pros)}
-    <strong>${t('cost')}</strong>${points(cons)}
-    ${link ? `<a class="peer-link" href="${a.url}" target="_blank" rel="noopener noreferrer">${actionLabel(a)} <bdi>${a.name}</bdi></a>` : ''}
-    ${profile.sources ? `<details class="sources"><summary>${t('sources')}</summary>
-      ${sources.map(url => `<a href="${url}" target="_blank" rel="noopener noreferrer"><bdi>${new URL(url).hostname}/${new URL(url).pathname.split('/').filter(Boolean).pop() || ''}</bdi></a>`).join('')}
-    </details>` : ''}`;
+    ${points(a)}
+    <div class="dialog-actions">${downloadLink(a)}</div>`;
 }
 
 function comparison(a) {
   const peers = alternatives(a);
-  if (!peers.length) return `<section class="comparison single">${comparePanel(a, false, true)}</section>`;
-  const browserNote = browserSupport[a.name] ? `<p class="browser-note">${language === 'ar'
-    ? 'أوقف كروم دعم إضافات Manifest V2 ومنها uBlock Origin الأصلية. إصدار Lite مختلف. قد تختار متصفحات كروميوم الأخرى دعمًا مختلفًا كما في هيليوم.'
-    : 'Chrome dropped Manifest V2, which the original uBlock Origin needs. uBlock Origin Lite is a separate extension. Other Chromium browsers can make different choices, as Helium does.'}
-    <a href="https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline" target="_blank" rel="noopener noreferrer">Chrome</a>
-    <a href="https://addons.mozilla.org/firefox/addon/ublock-origin/" target="_blank" rel="noopener noreferrer">uBlock Origin</a></p>` : '';
+  if (!peers.length) return `<div class="single">${browserFacts(a.name)}${points(a)}</div><div class="dialog-actions">${downloadLink(a)}</div>`;
   return `<section class="comparison"><label for="peer">${t('versus')}</label>
     <select id="peer" dir="ltr">${peers.map(b => `<option>${b.name}</option>`).join('')}</select>
     <div class="compare-grid"><div>${comparePanel(a)}</div>
-      <div id="peer-panel" aria-live="polite">${comparePanel(peers[0], true)}</div>
-    </div>${browserNote}</section>`;
+      <div id="peer-panel" aria-live="polite">${comparePanel(peers[0])}</div>
+    </div></section>`;
 }
 
 function renderTopics() {
@@ -127,8 +134,15 @@ function render(){document.documentElement.lang=language;
       <div class="card-actions"><a class="download" href="${a.url}" target="_blank" rel="noopener noreferrer">${actionLabel(a)}</a>${a.page?`<a class="details-link" href="${a.page}">${t('details')}</a>`:`<button class="details-link" data-app="${a.name}" type="button">${alternatives(a).length ? t('both') : t('details')}</button>`}</div></div></article>`).join('');
 }
 function openDetails(a) {
-  const lines = appDetails[a.name]?.[language === 'ar' ? 0 : 1] || [];
-  $('#dialog-body').innerHTML = `<h2 class="dialog-title"><bdi dir="ltr">${a.name}</bdi></h2>${a[language] === profiles[a.name][language][0][0] ? "" : `<p class="summary">${a[language]}</p>`}${lines.length ? `<details class="features"><summary>${t("details")}</summary><ul class="feature-list">${lines.map(line => `<li>${line}</li>`).join("")}</ul></details>` : ""}<div class="platforms">${a.platforms.map(p => `<span>${p==='Server'?t('server'):p}</span>`).join('')}</div><div class="dialog-actions"><a class="download" target="_blank" rel="noopener noreferrer" href="${a.url}">${actionLabel(a)}</a>${!appDetails[a.name] || a.name === 'WizTree' ? '' : '<a target="_blank" rel="noopener noreferrer" href="' + (a.name === 'Screenbox' ? 'https://github.com/huynhsontung/Screenbox' : 'https://' + a.domain) + '">' + t('website') + '</a>'}</div>${comparison(a)}`;
+  $('#dialog-body').innerHTML = `
+    <div class="app-heading">
+      <img src="assets/apps/${iconName(a)}.png" alt="">
+      <div><h2 class="dialog-title" id="app-title"><bdi dir="ltr">${a.name}</bdi></h2>
+        <div class="platforms">${a.platforms.map(p => `<span>${p === 'Server' ? t('server') : p}</span>`).join('')}</div>
+      </div>
+    </div>
+    ${featureList(a)}
+    ${comparison(a)}`;
   if (!$('#details').open) $('#details').showModal();
   $('#details').classList.toggle('comparing', !!$('#peer'));
   $('#details').scrollTop = 0;
@@ -137,7 +151,7 @@ function openDetails(a) {
 $('#dialog-body').addEventListener('change', event => {
   if (event.target.id !== 'peer') return;
   const selected = apps.find(a => a.name === event.target.value);
-  $('#peer-panel').innerHTML = comparePanel(selected, true);
+  $('#peer-panel').innerHTML = comparePanel(selected);
 });
 $('#language').addEventListener('click',()=>{language=language==='ar'?'en':'ar';localStorage.setItem('toolbox-language',language);render()});
 $('#search').addEventListener('input',render);
@@ -167,13 +181,7 @@ $('#apps').addEventListener('click',e=>{
   if(app.page) { window.location.href=app.page; return; }
   openDetails(app);
 });
-$('#details').addEventListener('keydown',e=>{
-  if(e.target.tagName==='SELECT') return;
-  if(e.key!=='ArrowRight' && e.key!=='ArrowLeft') return;
-  e.preventDefault();
-  const links=$('#dialog-body').querySelectorAll('.dialog-actions a');
-  links[e.key==='ArrowRight'?0:1]?.focus();
-});
+
 $('#close').addEventListener('click',()=>$('#details').close());
 $('#details').addEventListener('click',e=>{
   if(e.target!==e.currentTarget) return;
