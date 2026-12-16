@@ -1,11 +1,13 @@
-/* Keep the reading column at the original width of the Settings controls. */
+@media (min-width: 901px) {
+  .site-header, .wrap { width:min(calc(100% - 96px), clamp(1160px, 75vw, 1660px)) }
+}
 :root { --sand:#c8b99f; --line:#373838; --muted:#b5b6b2; scroll-padding-top:26px }
 .reading-bar { position:fixed; inset:0 0 auto; height:4px; background:#292b2b; z-index:21 }
 .reading-bar i { display:block; height:100%; width:0; background:var(--sand) }
 .guide-intro { align-items:baseline; gap:12px; flex-wrap:wrap }
 .guide-layout {
-  display:grid; grid-template-columns:minmax(230px,284px) minmax(0,672px);
-  column-gap:clamp(46px,8vw,128px); align-items:start; padding-block:40px 100px;
+  display:grid; grid-template-columns:clamp(245px, 22%, 350px) minmax(0,1fr);
+  column-gap:clamp(40px,6vw,128px); align-items:start; padding-block:40px 100px;
 }
 aside { position:sticky; top:24px; min-width:0 }
 .contents-toggle { display:none }
@@ -58,7 +60,7 @@ footer .download { display:inline-block; font-size:16px; margin-inline-end:24px 
 html:has(#preview[open]) { overflow:hidden }
 @media(max-width:900px) {
   :root { scroll-padding-top:74px }
-  .guide-layout { display:block; max-width:672px; margin:auto; padding-top:0 }
+  .guide-layout { display:block; max-width:800px; margin:auto; padding-top:0 }
   aside { top:4px; background:#171819; border-bottom:1px solid var(--line); margin-bottom:24px; z-index:2 }
   .contents-toggle { display:flex; width:100%; align-items:center; background:none; border:0; color:var(--sand); gap:14px; padding:13px 4px; font-size:16px }
   #current { margin-inline-start:auto; color:#ddd; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
@@ -77,13 +79,30 @@ html:has(#preview[open]) { overflow:hidden }
 
 .adapter-links { display:flex; flex-wrap:wrap; gap:12px 24px; margin-top:18px }
 .adapter-links a { color:var(--sand); text-decoration:underline; text-underline-offset:4px }
-.nic .shot { max-width:377px }
-.adapter-info { line-height:1.65; color:var(--muted); overflow-wrap:anywhere; margin-top:12px }
-.adapter-info strong { color:var(--sand) }
+.guide-layout article { min-width:0; container-type:inline-size }
+.adapter-intro { margin-bottom:32px }
+.adapter-intro h3 { font-size:clamp(25px, 3cqi, 32px) }
+.nic h4 { margin:0 0 16px; font-size:21px; line-height:1.45; overflow-wrap:anywhere }
+.nic .shot { max-width:480px }
+.nic .adapter-info { list-style:none; padding:0; font:16px/1.5 'Segoe UI',Tahoma,sans-serif; color:var(--muted) }
+.adapter-info li { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; padding:7px 12px }
+.adapter-info .selected { color:#f1f0ed; background:#282928; border-radius:5px; font-weight:600 }
+.adapter-info small { color:var(--sand); font-weight:400 }
 #preview.compact .full-size img { min-width:377px }
-@media(min-width:1100px) {
-  .nic { display:grid; grid-template-columns:377px minmax(0,1fr); column-gap:22px }
-  .nic h3, .nic .path, .nic p { grid-column:1 / -1 }
-  .nic .shot, .adapter-info { align-self:center }
-  .adapter-info { margin-top:0 }
+@container (min-width:660px) {
+  .nic { display:grid; grid-template-columns:44% minmax(0,1fr); column-gap:4%; align-items:center }
+  .adapter-intro, .nic h4, .nic p { grid-column:1 / -1 }
+  .nic .adapter-info { margin:0 }
 }
+@container (min-width:900px) {
+  .step p, .step ul:not(.adapter-info), article .lead { font-size:clamp(19px,1.9cqi,22px) }
+  .step h3 { font-size:26px }
+  .nic h4 { font-size:24px }
+  .path, .nic .adapter-info { font-size:17px }
+}
+/* Keep portrait dialogs within a comfortable reading height on desktop. */
+@container (min-width:800px) {
+  #adapter .shot, #sharing .shot, #assistance .shot { max-width:600px }
+  #cursor .shot, #magnifier .shot, #narrator .shot, #narration .shot { max-width:850px }
+}
+#preview:not(.compact) { width:min(1440px,96vw) }

@@ -28,15 +28,34 @@ function adapterInfo(item) {
   const ar = lang === 'ar';
   const label = value => ar ? value.replace(/Disabled/g, 'معطّل').replace(/Enabled/g, 'مفعّل')
     .replace('Not Present', 'غير موجود').replace('Auto Negotiation', 'تفاوض تلقائي') : value;
-  const choices = item.choices.split(' · ').map(v => '<bdi>' + label(v) + '</bdi>');
-  return `<div class="adapter-info">
-    <strong>${ar ? 'في الصورة' : 'Shown'} · <bdi>${label(item.value)}</bdi></strong>
-    <div>${ar ? 'الخيارات' : 'Choices'} · ${choices.join(' · ')}</div>
-  </div>`;
+  const range = item.choices.length === 1;
+  const options = range ? [item.value] : item.choices;
+  const selected = ar ? 'في الصورة' : 'In the screenshot';
+  const rows = options.map(value => {
+    const active = value === item.value;
+    return `<li class="${active ? 'selected' : ''}"><bdi>${label(value)}</bdi>
+      ${active ? '<small>' + selected + '</small>' : ''}</li>`;
+  });
+  if (range) rows.push(`<li><bdi dir="ltr">${item.choices[0]}</bdi><small>${ar ? 'النطاق المتاح' : 'Allowed range'}</small></li>`);
+  return `<ul class="adapter-info" aria-label="${ar ? 'الخيارات' : 'Options'}">${rows.join('')}</ul>`;
 }
 
-function stepHtml(item) {
+function adapterIntro(item) {
+  const ar = lang === 'ar';
+  const wifi = item.device === 'Wi-Fi';
+  const title = wifi ? (ar ? 'خيارات واي فاي' : 'Wi-Fi options') : (ar ? 'خيارات إيثرنت' : 'Ethernet options');
+  const intro = wifi
+    ? (ar ? 'الصور من محول Realtek 8922AE. تختلف النطاقات والأوضاع حسب المحول والتعريف والموجّه. تجاوز أي خيار لا يظهر لديك وجرّب الاتصال من مكان استخدامك المعتاد.'
+      : 'These screenshots use a Realtek 8922AE. Available bands and modes depend on your adapter, driver and router. Skip missing options and test from where you normally use Wi-Fi.')
+    : (ar ? 'تعرض الصور إعدادات محول Realtek 2.5GbE. تختلف أسماء الخيارات والقيم حسب المحول وإصدار التعريف. تجاوز ما لا يظهر لديك. إذا انقطع الاتصال بعد الخمول، جرّب تعطيل Green Ethernet أو Energy-Efficient Ethernet، كلًّا على حدة. إذا كان الاتصال مستقرًا فاحتفظ بإعداداتك الحالية.'
+      : 'These screenshots use a Realtek 2.5GbE adapter. Names and options vary by model and driver, so skip anything you don’t see. If your connection drops after idle periods, try disabling Green Ethernet or Energy-Efficient Ethernet one at a time. If your connection is stable, keep your current settings.');
+  return `<header class="adapter-intro"><h3>${title}</h3><div class="path">${item.path[lang]}</div><p>${intro}</p></header>`;
+}
+
+function stepHtml(item, index, siblings) {
   const title = item.title[lang];
+  const first = item.device && item.device !== siblings[index - 1]?.device;
+  const heading = item.device ? 'h4' : 'h3';
   const format = line => line.replace(/\*\*(.+?)\*\*/g, '<strong><bdi>$1</bdi></strong>');
   const guidance = item[lang];
   const description = Array.isArray(guidance)
@@ -47,9 +66,10 @@ function stepHtml(item) {
     <a href="#wifi-2-4g-wireless-mode">${lang === 'ar' ? 'خيارات واي فاي' : 'Wi-Fi options'}</a>
   </nav>` : '';
   return `<section class="step${item.choices ? ' nic' : ''}" id="${item.id}">
-    <h3><a href="#${item.id}">${title}</a></h3>
-    <div class="path">${item.path[lang]}</div>
-    <button class="shot" type="button" aria-label="${text('zoom')} · ${title}">
+    ${first ? adapterIntro(item) : ''}
+    <${heading}><a href="#${item.id}">${title}</a></${heading}>
+    ${item.device ? '' : '<div class="path">' + item.path[lang] + '</div>'}
+    <button class="shot" type="button" aria-label="${text('zoom')} ${title}">
       <img src="assets/windows/${item.id}.png?v=4" width="672" height="${item.height}" loading="lazy" alt="${title}">
     </button>
     ${item.choices ? adapterInfo(item) : jumps}
@@ -107,7 +127,7 @@ function renderLinks() {
   const results = query ? searchSteps(query) : chapters;
   $('#links').scrollTop = 0;
   $('#links').innerHTML = results.map((item, i) => query
-    ? `<a class="result" href="#${item.id}">${item.title[lang]}<small>${item.path[lang]}</small></a>`
+    ? `<a class="result" href="#${item.id}">${item.title[lang]}<small>${item.device || item.path[lang]}</small></a>`
     : `<a href="#${item.id}"><small>${number(i)}</small>${item[lang]}</a>`
   ).join('');
   $('#no-results').hidden = results.length > 0;
@@ -149,7 +169,7 @@ function updateReading() {
   if (chapter !== activeChapter || $('.reading-bar').getAttribute('aria-valuenow') !== String(percent)) {
     $('.reading-bar').setAttribute('aria-valuenow', percent);
     $('#percent').textContent = percent + '%';
-    $('#current').textContent = chapter[lang] + ' · ' + percent + '%';
+    $('#current').textContent = chapter[lang] + '  ' + percent + '%';
   }
   if (chapter === activeChapter) return;
   activeChapter = chapter;
