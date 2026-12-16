@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="مجموعة مختارة من التطبيقات المفيدة لأجهزتك.">
   <title>My Little Toolbox</title>
-  <link rel="stylesheet" href="styles.css?v=10">
-  <script src="data.js?v=9" defer></script>
+  <link rel="stylesheet" href="styles.css?v=11">
+  <script src="data.js?v=10" defer></script>
   <script src="details.js?v=8" defer></script>
-  <script src="app.js?v=13" defer></script>
+  <script src="catalog.js?v=1" defer></script>
+  <script src="app.js?v=14" defer></script>
 <script src="scrollbar.js?v=1" defer></script></head>
 <body>
   <header class="site-header"><a class="brand" href="index.html"><span>My Little Toolbox</span></a><nav class="site-nav"><a href="index.html" aria-current="page" data-i18n="appsNav">التطبيقات</a><a href="windows.html" data-i18n="settingsNav">إعدادات ويندوز</a></nav><div class="header-actions"><button id="language" class="language" type="button" lang="en">English</button></div></header>
@@ -16,7 +17,7 @@
     <section class="intro"><h1 data-i18n="title">صندوق التطبيقات</h1></section>
     <section aria-labelledby="collection-title" class="collection"><div class="section-heading"><div><h2 id="collection-title" data-i18n="collection">كل الأدوات</h2></div><span id="count" class="count"></span></div>
       <div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" autocomplete="off" data-placeholder="search" aria-label="البحث عن تطبيق"></label><div class="platform-label"><span id="platform-label" data-i18n="platform">النظام</span><input id="platform" type="hidden" value="all"><details class="platform-filter" id="platform-filter"><summary id="platform-trigger" aria-labelledby="platform-label platform-value"><span id="platform-value">كل الأنظمة</span><span class="chevron" aria-hidden="true"></span></summary><div class="platform-menu" role="group" aria-labelledby="platform-label"><button type="button" data-platform="all" data-i18n="allPlatforms" aria-pressed="true">كل الأنظمة</button><button type="button" data-platform="Windows" aria-pressed="false">Windows</button><button type="button" data-platform="macOS" aria-pressed="false">macOS</button><button type="button" data-platform="Linux" aria-pressed="false">Linux</button><button type="button" data-platform="Web" aria-pressed="false">Web</button><button type="button" data-platform="Server" data-i18n="server" aria-pressed="false">Server</button></div></details></div></div>
-      <div id="categories" class="categories" aria-label="التصنيفات"></div><div id="apps" class="app-grid"></div><p id="empty" class="empty" hidden data-i18n="empty">ما لقينا تطبيقات تطابق بحثك.</p>
+      <div id="categories" class="categories" aria-label="التصنيفات"></div><div id="topics" hidden></div><div id="apps" class="app-grid"></div><p id="empty" class="empty" hidden data-i18n="empty">ما لقينا تطبيقات تطابق بحثك.</p>
     </section>
   </main>
   <dialog id="details"><button id="close" class="close" type="button" aria-label="إغلاق">×</button><div id="dialog-body"></div></dialog>

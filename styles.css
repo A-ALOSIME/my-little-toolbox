@@ -80,11 +80,29 @@ h1,h2,h3,.brand{font-family:'Toolbox Serif display',serif;font-weight:700}
 @media(min-width:1600px) { .app-grid { grid-template-columns:repeat(4,minmax(0,1fr)) } }
 .app-card { min-width:0 }
 .card-description { font-size:clamp(14px,1vw,16px) }
-.comparison { margin-top:26px }
-.comparison h3 { font-size:18px; color:#c8b99f; margin:0 0 8px }
-.comparison button { display:block; width:100%; background:none; color:inherit; text-align:start; border:0; border-radius:5px; padding:10px 8px }
-.comparison button:hover, .comparison button:focus-visible { background:#373838 }
-.comparison span { display:block; color:#cfceca; font-size:15px; margin-top:4px }
-.comparison small { color:#b5b6b2; margin-inline:6px }
 #details { max-height:85dvh; width:min(610px,calc(100% - 32px)) }
 @media(max-width:580px) { #details { padding:20px } }
+.app-icon { object-fit:scale-down }
+[data-card="KVM"] .app-icon, [data-card="Paperless-ngx"] .app-icon { background:#eee; border-radius:10px; padding:6px }
+[data-card="KVM"] .app-icon, [data-card="Kinana"] .app-icon { width:145px }
+.topic-label { font-size:14px; color:#c8b99f; margin-bottom:4px }
+#topics { display:flex; flex-wrap:wrap; gap:6px 18px; margin:-12px 0 28px; padding-inline:12px }
+#topics button { background:none; border:0; color:#bbb; padding:4px 0; font-size:15px }
+#topics button:hover, #topics button[aria-pressed=true] { color:#e2d3b9; text-decoration:underline; text-underline-offset:6px }
+#details.comparing { width:min(850px,calc(100% - 32px)) }
+.comparison { margin-top:22px; border-top:1px solid #474747; padding-top:18px }
+.comparison label { color:#c8b99f; margin-inline-end:12px }
+.comparison select { padding:6px 12px; background:#202122; border:1px solid #575858; border-radius:4px; max-width:100% }
+.compare-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:16px }
+.compare-grid > div { padding:18px; background:#202122; border-radius:6px; overflow-wrap:anywhere }
+.compare-name { display:flex; gap:12px; align-items:center; font-weight:bold; font-size:19px }
+.compare-name img { width:34px; height:34px; object-fit:contain }
+.compare-grid small { color:#bdbdb9; display:block; text-align:match-parent; margin-top:6px }
+.compare-grid strong { display:block; margin-top:16px; color:#d9c7aa }
+.compare-grid p { margin:4px 0 0; line-height:1.65 }
+.peer-link { display:inline-block; margin-top:16px; text-decoration:underline; text-underline-offset:4px }
+@media(max-width:680px) {
+  .compare-grid { grid-template-columns:1fr }
+  .comparison select { margin-block:6px }
+  .card-actions { flex-wrap:wrap }
+}
