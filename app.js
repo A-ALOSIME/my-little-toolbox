@@ -53,7 +53,7 @@ function featureList(a) {
 }
 
 function points(a) {
-  return profiles[a.name][language].map((items, i) =>
+  return profiles[a.name][language].map((items, i) => !items.length ? '' :
     `<section class="points ${i ? 'limits' : 'benefits'}">
       <h4>${t(i ? 'cost' : 'choose')}</h4>
       <ul>${items.map(point => `<li>${point}</li>`).join('')}</ul>

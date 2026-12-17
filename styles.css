@@ -99,7 +99,11 @@ h1,h2,h3,.brand{font-family:'Toolbox Serif display',serif;font-weight:700}
 .features ul, .points ul { margin:0; padding-inline-start:1.2em; color:#e1e0dc; line-height:1.65 }
 .features li + li, .points li + li { margin-top:7px }
 .single, .compare-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px }
-.single .points, .compare-grid > div { background:#1e2021; padding:18px; border-radius:8px }
+.single, .compare-grid > div { background:#1e2021; padding:18px; border-radius:8px }
+.single { gap:0; column-gap:18px }
+.single .limits { border-inline-start:1px solid #414445; padding-inline-start:18px }
+.single .benefits:last-child { grid-column:1 / -1 }
+.single .browser-facts { margin-bottom:16px }
 .benefits { --accent:#a8d4bc }
 .limits { --accent:#ebba9d }
 .points h4, .points li::marker { color:var(--accent) }
@@ -120,10 +124,12 @@ h1,h2,h3,.brand{font-family:'Toolbox Serif display',serif;font-weight:700}
 @media(min-width:681px) {
   .compare-grid > div { display:grid; grid-row:span 4; grid-template-rows:subgrid; row-gap:0 }
   .compare-grid:has(.browser-facts) > div { grid-row:span 5 }
+  .compare-grid > div > .dialog-actions { grid-row:-2 / -1 }
   .compare-grid > div > * { align-self:start }
 }
 @media(max-width:680px) {
   .single, .compare-grid { grid-template-columns:1fr }
+  .single .limits { border-inline-start:0; padding-inline-start:0; margin-top:15px; border-top:1px solid #414445; padding-top:15px }
   .comparison select { margin-block:6px }
   .app-heading img { width:40px; height:40px }
   .app-heading .dialog-title { font-size:23px }
