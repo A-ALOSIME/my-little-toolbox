@@ -1065,46 +1065,32 @@ const categories = [
             "url": "https://www.mewatch.sg/",
             "en": "Browse Singaporean drama and live channels. Some programs are region-restricted.",
             "ar": "تصفح الدراما السنغافورية والقنوات المباشرة. بعض البرامج مقيدة جغرافيًا."
+          },
+          {
+            "name": "FaselHD",
+            "url": "https://www.fasel-hd.com/"
           }
         ]
       },
       {
-        "en": "Anime sources",
-        "ar": "مصادر الأنمي",
+        "en": "Anime",
+        "ar": "الأنمي",
         "sites": [
           {
             "name": "Kiyoshi Subs",
-            "url": "https://www.kiyoshi-subs.com/",
-            "en": "Follow an Arabic anime translation team’s releases.",
-            "ar": "تابع إصدارات فريق ترجمة أنمي عربي."
+            "url": "https://www.kiyoshi-subs.com/"
           },
           {
             "name": "Anime Life (RunTV)",
-            "url": "https://animelife.net/",
-            "en": "Browse Arabic-subtitled anime episodes. The saved RunTV address redirects here.",
-            "ar": "تصفح حلقات الأنمي المترجمة. يحوّل رابط RunTV المحفوظ إلى هذا العنوان."
-          }
-        ]
-      },
-      {
-        "en": "Older anime bookmarks",
-        "ar": "روابط أنمي قديمة",
-        "sites": [
+            "url": "https://animelife.net/"
+          },
           {
             "name": "Anime4up",
-            "url": "https://aneme4up.shop/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "url": "https://4s.usov6t2.shop/"
           },
           {
             "name": "WitAnime",
-            "url": "https://witanime.quest/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "url": "https://witanime.site/"
           },
           {
             "name": "XSAnime",
@@ -1124,99 +1110,40 @@ const categories = [
           },
           {
             "name": "ArabAnime",
-            "url": "https://arabanime.net/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
-          },
-          {
-            "name": "Animeiat",
-            "url": "https://ww1.animeiat.tv/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "url": "https://www.arabanime.net/"
           },
           {
             "name": "Shahiid Anime",
-            "url": "https://shahiid-anime.net/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
-          },
-          {
-            "name": "Zimabadk",
-            "url": "https://zimabadk.com/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "url": "https://shahiid-anime.net/"
           },
           {
             "name": "AnimeBlkom",
-            "url": "https://animeblkom.net/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
-          },
-          {
-            "name": "AnimeSanka",
-            "url": "https://animesanka.link/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "url": "https://animeblkom.net/"
           },
           {
             "name": "9anime",
-            "url": "https://9anime.org.es/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "url": "https://9anime.or.at/"
           },
           {
             "name": "HiAnime",
-            "url": "https://hianime.to/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "url": "https://hianimes.se/"
           },
           {
-            "name": "FaselHD",
-            "url": "https://web29.faselhd1watch.one/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "name": "Crunchyroll",
+            "url": "https://www.crunchyroll.com/"
           },
           {
-            "name": "WeCima",
-            "url": "https://cdn4.weecimaa.cfd/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "name": "trace.moe",
+            "url": "https://trace.moe/"
           },
           {
-            "name": "ZoroX",
-            "url": "https://anime.zoroxtv.site/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "name": "AnimeMurry",
+            "url": "https://animemurry.com/"
           },
           {
-            "name": "Stremio Add-ons",
-            "url": "https://stremio-addons.netlify.app/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
+            "name": "Animeat",
+            "url": "https://www.animeat.net/",
+            "aliases": "انميات انمي ات"
           }
         ]
       },
@@ -1226,33 +1153,7 @@ const categories = [
         "sites": [
           {
             "name": "Nyaa",
-            "url": "https://nyaa.si/",
-            "en": "Search anime torrent releases by title, language and release group.",
-            "ar": "ابحث في إصدارات تورنت الأنمي حسب العنوان واللغة وفريق الإصدار."
-          }
-        ]
-      },
-      {
-        "en": "Anime",
-        "ar": "الأنمي",
-        "sites": [
-          {
-            "name": "Crunchyroll",
-            "url": "https://www.crunchyroll.com/",
-            "en": "Stream licensed series. Check Arabic subtitles and regional availability for each title.",
-            "ar": "شاهد المسلسلات المرخصة وتحقق من الترجمة العربية والتوفر في بلدك لكل عمل."
-          },
-          {
-            "name": "trace.moe",
-            "url": "https://trace.moe/",
-            "en": "Identify an anime episode from a screenshot. Crops and heavy edits can confuse matching.",
-            "ar": "تعرف على حلقة الأنمي من لقطة شاشة. القص والتعديل قد يقللان دقة المطابقة."
-          },
-          {
-            "name": "AnimeMurry",
-            "url": "https://animemurry.com/",
-            "en": "Find condensed anime episodes in Arabic. Check the episode range to avoid spoilers.",
-            "ar": "ابحث عن حلقات الأنمي المختصرة بالعربية. راجع نطاق الحلقات لتجنب حرق الأحداث."
+            "url": "https://nyaa.si/"
           }
         ]
       },
@@ -1275,13 +1176,6 @@ const categories = [
             "aliases": "مانجا ليك مانغا ليك مانقا ليك LekManga"
           },
           {
-            "name": "Manga Arabia",
-            "url": "https://www.mangaarabia.com/ar",
-            "en": "Discover Saudi and Arabic manga, featured stories and magazine editions.",
-            "ar": "اكتشف أعمال المانجا السعودية والعربية والقصص المختارة وأعداد المجلة.",
-            "aliases": "مانجا العربية مانغا العربية مانقا العربية"
-          },
-          {
             "name": "Manga Al-Asheq",
             "url": "https://3asq.online/",
             "en": "Arabic manga chapters and translation-team releases.",
@@ -1290,25 +1184,10 @@ const categories = [
           },
           {
             "name": "Manga Trend",
-            "url": "https://mangaatrend.net/",
-            "en": "Old address returned 410. A current replacement has not been confirmed.",
-            "ar": "العنوان القديم أعاد خطأ 410. لم يُؤكد بديل حالي.",
-            "aliases": "مانجا ترند مانغا ترند",
-            "status": {
-              "en": "Address needs checking",
-              "ar": "العنوان بحاجة للتحقق"
-            }
-          },
-          {
-            "name": "Manga Rose",
-            "url": "https://mangarose.net/",
-            "en": "The saved address failed its HTTPS certificate check.",
-            "ar": "فشل التحقق من شهادة HTTPS في العنوان المحفوظ.",
-            "aliases": "مانجا روز مانغا روز",
-            "status": {
-              "en": "Address needs checking",
-              "ar": "العنوان بحاجة للتحقق"
-            }
+            "url": "https://mangatrend.org/",
+            "en": "Browse manga chapters in Arabic.",
+            "ar": "تصفح فصول المانجا بالعربية.",
+            "aliases": "مانجا ترند مانغا ترند"
           },
           {
             "name": "Aria Scans",
