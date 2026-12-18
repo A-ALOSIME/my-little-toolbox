@@ -25,7 +25,7 @@ function filterSites() {
     const index = links.length;
     links.push(`<a href="#${id}">${group[lang]}</a>`);
     const cards = matches.map(site => `<a href="${site.url}" target="_blank" rel="noopener noreferrer">
-      <strong><bdi>${site.name}</bdi><span aria-hidden="true">↗</span></strong><p>${site[lang]}</p></a>`);
+      <strong><bdi>${site.name}</bdi></strong><p>${site[lang]}</p></a>`);
     sections.push(`<section id="${id}"><h2><small>${String(index+1).padStart(2,'0')}</small>${group[lang]}</h2><div class="sites">${cards.join('')}</div></section>`);
   });
   jump.disabled = !links.length;

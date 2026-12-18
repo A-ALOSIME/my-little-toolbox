@@ -114,66 +114,6 @@ const categories = [
     ]
   },
   {
-    "en": "Coding games",
-    "ar": "ألعاب البرمجة",
-    "sites": [
-      {
-        "name": "CodinGame",
-        "url": "https://www.codingame.com/start/",
-        "en": "Solve puzzles with code in your preferred language. Some challenges assume prior knowledge.",
-        "ar": "حل ألغازًا بلغتك البرمجية المفضلة. بعض التحديات تتطلب معرفة سابقة."
-      },
-      {
-        "name": "CodeCombat",
-        "url": "https://codecombat.com/",
-        "en": "Learn syntax by giving a character commands. Check which levels are free.",
-        "ar": "تعلّم قواعد البرمجة بتوجيه شخصية بأوامر وتحقق من المستويات المجانية."
-      }
-    ]
-  },
-  {
-    "en": "Computer science",
-    "ar": "علوم الحاسب",
-    "sites": [
-      {
-        "name": "Teach Yourself CS",
-        "url": "https://teachyourselfcs.com/",
-        "en": "Choose a subject like operating systems and follow a short list of books and lectures.",
-        "ar": "اختر مادة مثل أنظمة التشغيل واتبع قائمة مختصرة من الكتب والمحاضرات."
-      },
-      {
-        "name": "OSSU",
-        "url": "https://github.com/ossu/computer-science",
-        "en": "Follow a full sequence of courses with prerequisites if you want a long-term study plan.",
-        "ar": "اتبع منهجًا متسلسلًا من المقررات بمتطلباتها السابقة إذا أردت خطة طويلة المدى."
-      }
-    ]
-  },
-  {
-    "en": "Computing fundamentals",
-    "ar": "أساسيات الحوسبة",
-    "sites": [
-      {
-        "name": "How Computers Use Numbers",
-        "url": "https://mabi.land/numbers/",
-        "en": "Explore how computers represent numbers with interactive examples.",
-        "ar": "استكشف تمثيل الأرقام داخل الحاسب بأمثلة تفاعلية."
-      },
-      {
-        "name": "Beej’s Guide",
-        "url": "https://beej.us/guide/bgnet0/html/split/index.html",
-        "en": "Follow a chapter-by-chapter introduction to computer networking.",
-        "ar": "ادرس مقدمة في شبكات الحاسب بترتيب الفصول."
-      },
-      {
-        "name": "Learn to Homelab",
-        "url": "https://learntohomelab.com/docs/intro",
-        "en": "Plan a home lab and explore self-hosted services. Hardware requirements vary.",
-        "ar": "خطط لمختبر منزلي واستكشف استضافة الخدمات. تختلف متطلبات الأجهزة."
-      }
-    ]
-  },
-  {
     "en": "Cooking",
     "ar": "الطبخ",
     "sites": [
@@ -219,12 +159,6 @@ const categories = [
     "en": "Cutouts & cleanup",
     "ar": "إزالة الخلفيات والعناصر",
     "sites": [
-      {
-        "name": "Canva Background Remover",
-        "url": "https://www.canva.com/features/background-remover/",
-        "en": "The former remove.bg now opens Canva. Cut out a subject inside your design and check plan limits before exporting.",
-        "ar": "تفتح خدمة remove.bg السابقة في كانفا. اعزل العنصر داخل تصميمك وتحقق من حدود الخطة قبل التصدير."
-      },
       {
         "name": "Adobe Express",
         "url": "https://www.adobe.com/express/feature/image/remove-background",
@@ -430,12 +364,6 @@ const categories = [
     "ar": "التصميم",
     "sites": [
       {
-        "name": "Canva",
-        "url": "https://www.canva.com/",
-        "en": "Start with a template for a presentation or social post. Check for paid elements before finishing.",
-        "ar": "ابدأ بقالب لعرض تقديمي أو منشور، وتحقق من العناصر المدفوعة قبل إكمال التصميم."
-      },
-      {
         "name": "TinyPNG",
         "url": "https://tinypng.com/",
         "en": "Compress finished images for a website. Keep the originals for later edits.",
@@ -570,30 +498,6 @@ const categories = [
     ]
   },
   {
-    "en": "Learning to code",
-    "ar": "تعلم البرمجة",
-    "sites": [
-      {
-        "name": "Satr",
-        "url": "https://satr.tuwaiq.edu.sa/",
-        "en": "Start here for programming lessons in Arabic from Tuwaiq Academy.",
-        "ar": "ابدأ هنا لدراسة البرمجة باللغة العربية مع أكاديمية طويق."
-      },
-      {
-        "name": "freeCodeCamp",
-        "url": "https://www.freecodecamp.org/learn",
-        "en": "Practice in the browser with guided exercises. Rebuild a project without hints to check your understanding.",
-        "ar": "تدرّب في المتصفح بتمارين موجهة ثم أعد بناء مشروع دون تلميحات لاختبار فهمك."
-      },
-      {
-        "name": "roadmap.sh",
-        "url": "https://roadmap.sh/",
-        "en": "See which topics a role involves. Pick the next gap in your skills instead of tackling the whole map.",
-        "ar": "استعرض مهارات التخصص واختر ما ينقصك الآن بدل محاولة إكمال الخريطة دفعة واحدة."
-      }
-    ]
-  },
-  {
     "en": "Live radio",
     "ar": "الإذاعة المباشرة",
     "sites": [
@@ -692,30 +596,6 @@ const categories = [
         "url": "https://soundation.com/",
         "en": "Arrange loops and record tracks with collaborators in a browser project.",
         "ar": "رتّب المقاطع وسجّل المسارات مع الآخرين في مشروع داخل المتصفح."
-      }
-    ]
-  },
-  {
-    "en": "Open university courses",
-    "ar": "مقررات جامعية مفتوحة",
-    "sites": [
-      {
-        "name": "OpenLearn",
-        "url": "https://www.open.edu/openlearn/",
-        "en": "Pick a free Open University course by level and estimated hours.",
-        "ar": "اختر مقررًا مجانيًا من الجامعة المفتوحة حسب المستوى والمدة."
-      },
-      {
-        "name": "Carnegie Mellon OLI",
-        "url": "https://oli.cmu.edu/independent-learner-courses/",
-        "en": "Practice with embedded questions and feedback. Check each self-study course fee.",
-        "ar": "تدرب بأسئلة مدمجة وتغذية راجعة. راجع رسوم الدراسة الذاتية لكل مقرر."
-      },
-      {
-        "name": "Stanford Online",
-        "url": "https://online.stanford.edu/free-courses",
-        "en": "Browse Stanford’s free catalog. Some courses open on a partner platform.",
-        "ar": "تصفح مقررات ستانفورد المجانية. بعضها يفتح في منصة شريكة."
       }
     ]
   },
@@ -858,8 +738,8 @@ const categories = [
       {
         "name": "Pixlr",
         "url": "https://pixlr.com/",
-        "en": "Choose layers, masks and selections for precise edits. Expect more manual work than a Canva template.",
-        "ar": "استخدم الطبقات والأقنعة والتحديد للتحرير الدقيق. يتطلب خطوات أكثر من قالب كانفا."
+        "en": "Use layers, masks and selections to edit individual parts of a photo.",
+        "ar": "استخدم الطبقات والأقنعة وأدوات التحديد لتعديل أجزاء معينة من الصورة."
       },
       {
         "name": "BeFunky",
@@ -954,30 +834,6 @@ const categories = [
     ]
   },
   {
-    "en": "Programming projects",
-    "ar": "مشاريع برمجية",
-    "sites": [
-      {
-        "name": "Project Based Learning",
-        "url": "https://github.com/practical-tutorials/project-based-learning",
-        "en": "Choose a build tutorial by programming language. Check dependency versions before starting.",
-        "ar": "اختر شرح مشروع حسب لغة البرمجة وراجع إصدارات المكتبات قبل البدء."
-      },
-      {
-        "name": "Kindling",
-        "url": "https://nedbatchelder.com/text/kindling",
-        "en": "Pick a small programming problem when you want to design your own solution.",
-        "ar": "اختر مسألة برمجية صغيرة إذا أردت تصميم الحل بنفسك."
-      },
-      {
-        "name": "Helsinki Python MOOC",
-        "url": "https://programming-25.mooc.fi/",
-        "en": "Work through Python exercises in the archived 2025 course. Check enrollment dates separately.",
-        "ar": "طبّق تمارين بايثون في مقرر 2025 المؤرشف وتحقق من مواعيد التسجيل بشكل مستقل."
-      }
-    ]
-  },
-  {
     "en": "Reading",
     "ar": "القراءة",
     "sites": [
@@ -1046,54 +902,6 @@ const categories = [
         "url": "https://www.amazon.sa/-/en/ref=nav_logo",
         "en": "Compare offers on the same item. Check the seller and fulfillment details for each listing.",
         "ar": "قارن عروض السلعة نفسها وتحقق من البائع وجهة الشحن لكل عرض."
-      }
-    ]
-  },
-  {
-    "en": "Saudi jobs & internships",
-    "ar": "الوظائف والتدريب في السعودية",
-    "sites": [
-      {
-        "name": "SaudiWork",
-        "url": "https://saudiwork.ai/jobs",
-        "en": "Search job listings across Saudi cities. Verify deadlines with the employer.",
-        "ar": "ابحث عن وظائف في مدن المملكة وتأكد من الموعد لدى جهة العمل."
-      },
-      {
-        "name": "Zebdah",
-        "url": "https://zebdah.site/coop.html",
-        "en": "Look for cooperative training openings. Match dates to your university term.",
-        "ar": "ابحث عن فرص التدريب التعاوني وطابق المواعيد مع فصلك الجامعي."
-      },
-      {
-        "name": "Madaric",
-        "url": "https://madaric.site/explore",
-        "en": "Explore opportunities beyond a single employer. Check each program’s eligibility rules.",
-        "ar": "استكشف فرصًا لدى جهات متعددة وراجع شروط القبول لكل برنامج."
-      }
-    ]
-  },
-  {
-    "en": "Saudi public services",
-    "ar": "الخدمات الحكومية السعودية",
-    "sites": [
-      {
-        "name": "GOV.SA",
-        "url": "https://my.gov.sa/",
-        "en": "Find the agency responsible for a service and check its requirements.",
-        "ar": "ابحث عن الجهة المسؤولة عن الخدمة وتحقق من المتطلبات."
-      },
-      {
-        "name": "Absher",
-        "url": "https://www.absher.sa/",
-        "en": "Access personal services such as vehicle and passport transactions. Sign-in is required.",
-        "ar": "ادخل للخدمات الفردية مثل المركبات والجوازات. يلزم تسجيل الدخول."
-      },
-      {
-        "name": "Nafath",
-        "url": "https://www.iam.gov.sa/",
-        "en": "Find national digital identity services. Only approve requests you initiated.",
-        "ar": "ادخل لخدمات الهوية الرقمية الوطنية ووافق فقط على الطلبات التي بدأتها بنفسك."
       }
     ]
   },
@@ -1176,30 +984,6 @@ const categories = [
     ]
   },
   {
-    "en": "Student planning",
-    "ar": "التخطيط الجامعي",
-    "sites": [
-      {
-        "name": "Trtebh",
-        "url": "https://trtebh.com/",
-        "en": "Try course schedules before registration. Confirm available seats in your university portal.",
-        "ar": "جرّب ترتيب الشعب قبل التسجيل وتحقق من المقاعد في بوابة الجامعة."
-      },
-      {
-        "name": "UniRate",
-        "url": "https://unirate.xyz/",
-        "en": "Read student impressions of instructors. Small samples may be misleading.",
-        "ar": "اقرأ آراء الطلاب عن المدرسين وانتبه للتقييمات ذات العينة الصغيرة."
-      },
-      {
-        "name": "Tuwaiq Future Talent",
-        "url": "https://www.tuwaiqfuturetalent.com/",
-        "en": "Check early-career programs and application windows.",
-        "ar": "اطلع على برامج بداية المسار المهني وفترات التقديم."
-      }
-    ]
-  },
-  {
     "en": "Study help",
     "ar": "المساعدة الدراسية",
     "sites": [
@@ -1262,12 +1046,6 @@ const categories = [
         "url": "https://roadtrippers.com/",
         "en": "Build a driving itinerary with stops. Check coverage and free stop limits for your route.",
         "ar": "خطط لرحلة برية بمحطات متعددة وتحقق من التغطية وعدد المحطات المجانية."
-      },
-      {
-        "name": "Visit Saudi",
-        "url": "https://a-alosime.github.io/Visit_Saudi/",
-        "en": "Browse Saudi destinations for ideas before planning a route. Confirm opening times with each venue.",
-        "ar": "استكشف وجهات سعودية قبل تخطيط المسار وتأكد من أوقات الدوام لدى كل وجهة."
       }
     ]
   },
@@ -1304,24 +1082,6 @@ const categories = [
         "url": "https://gruvbox-wallpapers.pages.dev/",
         "en": "Choose images matched to a warm, muted desktop color palette.",
         "ar": "اختر خلفيات بألوان دافئة وهادئة متناسقة مع سطح المكتب."
-      }
-    ]
-  },
-  {
-    "en": "Web development",
-    "ar": "تطوير الويب",
-    "sites": [
-      {
-        "name": "Flexbox Froggy",
-        "url": "https://flexboxfroggy.com/",
-        "en": "Move frogs with CSS to practice alignment and spacing in a few minutes.",
-        "ar": "حرّك الضفادع بأوامر CSS للتدرب على المحاذاة والمسافات في دقائق."
-      },
-      {
-        "name": "BrowserStack",
-        "url": "https://www.browserstack.com/",
-        "en": "Test a layout in other browsers and devices when your own screen looks fine. Extended testing can cost money.",
-        "ar": "اختبر التصميم على متصفحات وأجهزة أخرى حتى لو بدا سليمًا عندك. قد تحتاج اشتراكًا للاختبارات المطولة."
       }
     ]
   },
