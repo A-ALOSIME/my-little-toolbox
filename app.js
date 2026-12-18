@@ -102,7 +102,7 @@ function render(){document.documentElement.lang=language;
   document.querySelectorAll('[data-platform]').forEach(button =>
     button.setAttribute('aria-pressed', String(button.dataset.platform === platform)));
   const results = apps.filter(a =>
-    (category === 'all' || category === a.category) && (topic === 'all' || a.topic === topic) &&
+    (category === 'all' || category === a.category) && matchesSelectedTopic(a) &&
     onPlatform(a) && [a.name, a.ar, a.en, a.aliases || "", ...(a.cost ? Object.values(a.cost) : []), ...Object.values(sections[a.category]), ...Object.values(topics[a.topic]), ...(browserSupport[a.name] || [])]
       .some(v => v.toLowerCase().includes(query)));
   $('#count').textContent = `${results.length} ${t('count')}`;

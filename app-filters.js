@@ -1,11 +1,591 @@
+const filterGroups = {
+  "storage": [
+    {
+      "id": "browse",
+      "en": "Browse & organize",
+      "ar": "التصفح والتنظيم",
+      "topics": [
+        "file-search",
+        "file-managers",
+        "previews",
+        "duplicate-files",
+        "batch-rename",
+        "metadata"
+      ]
+    },
+    {
+      "id": "sync-share",
+      "en": "Sync & sharing",
+      "ar": "المزامنة والمشاركة",
+      "topics": [
+        "local-sharing",
+        "folder-sync",
+        "remote-files"
+      ]
+    },
+    {
+      "id": "backups",
+      "en": "Backup & copying",
+      "ar": "النسخ الاحتياطي والنقل",
+      "topics": [
+        "backup",
+        "fast-copy"
+      ]
+    },
+    {
+      "id": "archives",
+      "en": "Archives & conversion",
+      "ar": "الأرشيف والتحويل",
+      "topics": [
+        "archive-tools",
+        "file-conversion"
+      ]
+    },
+    {
+      "id": "downloads",
+      "en": "Downloads",
+      "ar": "التنزيلات",
+      "topics": [
+        "torrents",
+        "download-managers"
+      ]
+    }
+  ],
+  "drives": [
+    {
+      "id": "health-tests",
+      "en": "Health & tests",
+      "ar": "الصحة والاختبارات",
+      "topics": [
+        "disk-space-analyzers",
+        "drive-health",
+        "speed-tests"
+      ]
+    },
+    {
+      "id": "partition-boot",
+      "en": "Partitions & boot",
+      "ar": "الأقسام والإقلاع",
+      "topics": [
+        "partitions",
+        "bootable-usb"
+      ]
+    },
+    {
+      "id": "recovery",
+      "en": "Recovery",
+      "ar": "الاستعادة",
+      "topics": [
+        "data-recovery"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "players",
+      "en": "Players & libraries",
+      "ar": "المشغلات والمكتبات",
+      "topics": [
+        "streaming",
+        "video-players",
+        "music-players",
+        "image-viewers"
+      ]
+    },
+    {
+      "id": "sound",
+      "en": "Sound controls",
+      "ar": "التحكم بالصوت",
+      "topics": [
+        "volume-mixer",
+        "equalizer",
+        "audio-routing",
+        "dj-mixing"
+      ]
+    },
+    {
+      "id": "organize-media",
+      "en": "Tags & subtitles",
+      "ar": "الوسوم والترجمة",
+      "topics": [
+        "media-inspection",
+        "subtitles",
+        "music-tags"
+      ]
+    },
+    {
+      "id": "media-files",
+      "en": "Downloads & conversion",
+      "ar": "التنزيل والتحويل",
+      "topics": [
+        "media-downloads",
+        "audio-conversion"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "office",
+      "en": "Office apps",
+      "ar": "التطبيقات المكتبية",
+      "topics": [
+        "office-suites",
+        "word-processing",
+        "presentations",
+        "spreadsheets"
+      ]
+    },
+    {
+      "id": "pdfs",
+      "en": "PDFs & ebooks",
+      "ar": "PDF والكتب",
+      "topics": [
+        "pdf-creation-conversion",
+        "pdf-readers-editors",
+        "ebooks"
+      ]
+    },
+    {
+      "id": "scan-archive",
+      "en": "Scanning & archives",
+      "ar": "المسح والأرشفة",
+      "topics": [
+        "document-archives",
+        "scanning",
+        "ocr"
+      ]
+    },
+    {
+      "id": "research",
+      "en": "References",
+      "ar": "المراجع",
+      "topics": [
+        "references"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "writing",
+      "en": "Notes & writing",
+      "ar": "الملاحظات والكتابة",
+      "topics": [
+        "digital-notebooks",
+        "plain-text"
+      ]
+    },
+    {
+      "id": "visual",
+      "en": "Diagrams & handwriting",
+      "ar": "المخططات والكتابة اليدوية",
+      "topics": [
+        "diagrams",
+        "handwriting"
+      ]
+    },
+    {
+      "id": "planning",
+      "en": "Tasks & dictation",
+      "ar": "المهام والإملاء",
+      "topics": [
+        "task-management",
+        "transcription"
+      ]
+    }
+  ],
+  "creative": [
+    {
+      "id": "images",
+      "en": "Images & illustration",
+      "ar": "الصور والرسم",
+      "topics": [
+        "graphic-design",
+        "digital-painting",
+        "photo-editing",
+        "vector-design",
+        "raw-development",
+        "photo-library",
+        "image-batch",
+        "image-upscaling"
+      ]
+    },
+    {
+      "id": "video-animation",
+      "en": "Video & animation",
+      "ar": "الفيديو والتحريك",
+      "topics": [
+        "video-encoding",
+        "video-editing",
+        "motion-graphics",
+        "animation"
+      ]
+    },
+    {
+      "id": "music",
+      "en": "Audio production",
+      "ar": "الإنتاج الصوتي",
+      "topics": [
+        "audio-editing",
+        "audio-production"
+      ]
+    },
+    {
+      "id": "engineering",
+      "en": "CAD & 3D",
+      "ar": "الهندسة والأبعاد الثلاثة",
+      "topics": [
+        "-d-modeling",
+        "electronics-design",
+        "cad",
+        "slicing",
+        "texture-painting",
+        "procedural-materials"
+      ]
+    },
+    {
+      "id": "layouts",
+      "en": "Layout & interfaces",
+      "ar": "التخطيط والواجهات",
+      "topics": [
+        "publishing",
+        "interface-design"
+      ]
+    },
+    {
+      "id": "suites",
+      "en": "Creative suites",
+      "ar": "حزم الإبداع",
+      "topics": [
+        "creative-suites"
+      ]
+    }
+  ],
+  "capture": [
+    {
+      "id": "capture-tools",
+      "en": "Capture & recording",
+      "ar": "الالتقاط والتسجيل",
+      "topics": [
+        "recording-broadcasting",
+        "screenshots"
+      ]
+    },
+    {
+      "id": "presentation-tools",
+      "en": "Presentation aids",
+      "ar": "أدوات الشرح",
+      "topics": [
+        "zoom-annotation",
+        "keystroke-display"
+      ]
+    }
+  ],
+  "desktop": [
+    {
+      "id": "windows",
+      "en": "Windows & launchers",
+      "ar": "النوافذ والمشغلات",
+      "topics": [
+        "window-management",
+        "app-launchers",
+        "start-context-menus"
+      ]
+    },
+    {
+      "id": "appearance",
+      "en": "Appearance",
+      "ar": "المظهر",
+      "topics": [
+        "brightness-color",
+        "widgets",
+        "window-effects",
+        "wallpapers",
+        "macos-menubar",
+        "icon-extraction"
+      ]
+    },
+    {
+      "id": "input",
+      "en": "Clipboard & input",
+      "ar": "الحافظة والإدخال",
+      "topics": [
+        "keyboard-automation",
+        "clipboard",
+        "mouse-controls"
+      ]
+    }
+  ],
+  "system": [
+    {
+      "id": "install-cleanup",
+      "en": "Install & uninstall",
+      "ar": "التثبيت والإزالة",
+      "topics": [
+        "uninstallers",
+        "package-managers"
+      ]
+    },
+    {
+      "id": "process-tools",
+      "en": "Processes & customization",
+      "ar": "العمليات والتخصيص",
+      "topics": [
+        "windows-customization",
+        "force-quit",
+        "process-inspection"
+      ]
+    }
+  ],
+  "hardware": [
+    {
+      "id": "testing",
+      "en": "Monitoring & tests",
+      "ar": "المراقبة والاختبارات",
+      "topics": [
+        "game-benchmarks",
+        "hardware-information",
+        "stress-memory-tests"
+      ]
+    },
+    {
+      "id": "controls",
+      "en": "Fans & lighting",
+      "ar": "المراوح والإضاءة",
+      "topics": [
+        "rgb-lighting",
+        "fan-control"
+      ]
+    }
+  ],
+  "security": [
+    {
+      "id": "encryption",
+      "en": "Passwords & encryption",
+      "ar": "كلمات المرور والتشفير",
+      "topics": [
+        "password-managers",
+        "file-encryption"
+      ]
+    },
+    {
+      "id": "connections",
+      "en": "Network & privacy",
+      "ar": "الشبكة والخصوصية",
+      "topics": [
+        "network-analysis",
+        "connection-privacy",
+        "private-network",
+        "network-firewall"
+      ]
+    }
+  ],
+  "communication": [
+    {
+      "id": "messages",
+      "en": "Messages & calls",
+      "ar": "الرسائل والمكالمات",
+      "topics": [
+        "messaging",
+        "voice-communities"
+      ]
+    },
+    {
+      "id": "news-mail",
+      "en": "Email & feeds",
+      "ar": "البريد والخلاصات",
+      "topics": [
+        "email",
+        "rss"
+      ]
+    }
+  ],
+  "development": [
+    {
+      "id": "editors",
+      "en": "Editors & AI",
+      "ar": "المحررات والذكاء الاصطناعي",
+      "topics": [
+        "ai-development-environments",
+        "code-editors",
+        "ide-management",
+        "software-exploration"
+      ]
+    },
+    {
+      "id": "git-compare",
+      "en": "Git & comparison",
+      "ar": "Git والمقارنة",
+      "topics": [
+        "version-control",
+        "diff-merge"
+      ]
+    },
+    {
+      "id": "runtime",
+      "en": "Languages & terminals",
+      "ar": "اللغات والطرفيات",
+      "topics": [
+        "programming-languages",
+        "terminals",
+        "containers"
+      ]
+    },
+    {
+      "id": "data-api",
+      "en": "Databases & APIs",
+      "ar": "قواعد البيانات وواجهات API",
+      "topics": [
+        "api-testing",
+        "databases"
+      ]
+    }
+  ],
+  "virtualization": [
+    {
+      "id": "virtual-machines",
+      "en": "Virtual machines",
+      "ar": "الأنظمة الافتراضية",
+      "topics": [
+        "desktop-virtual-machines",
+        "linux-virtualization",
+        "server-hypervisors"
+      ]
+    },
+    {
+      "id": "emulation-tools",
+      "en": "Emulation",
+      "ar": "المحاكاة",
+      "topics": [
+        "emulation"
+      ]
+    }
+  ],
+  "remote": [
+    {
+      "id": "remote-desktops",
+      "en": "Remote access & streaming",
+      "ar": "الوصول والبث",
+      "topics": [
+        "remote-support",
+        "desktop-streaming"
+      ]
+    },
+    {
+      "id": "share-input",
+      "en": "Share keyboard & mouse",
+      "ar": "مشاركة الإدخال",
+      "topics": [
+        "keyboard-mouse-sharing"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "launchers",
+      "en": "Stores & libraries",
+      "ar": "المتاجر والمكتبات",
+      "topics": [
+        "game-stores",
+        "publisher-launchers",
+        "game-libraries"
+      ]
+    },
+    {
+      "id": "emulators",
+      "en": "Emulators",
+      "ar": "المحاكيات",
+      "topics": [
+        "emulators"
+      ]
+    }
+  ],
+  "ai": [
+    {
+      "id": "chat",
+      "en": "Chat & local models",
+      "ar": "المحادثة والنماذج المحلية",
+      "topics": [
+        "ai-assistants",
+        "local-chat"
+      ]
+    },
+    {
+      "id": "image-ai",
+      "en": "Image generation",
+      "ar": "توليد الصور",
+      "topics": [
+        "local-image-ai"
+      ]
+    }
+  ],
+  "browsers": [
+    {
+      "id": "all-browsers",
+      "en": "All browsers",
+      "ar": "كل المتصفحات",
+      "topics": [
+        "web-browsers",
+        "experimental-browsers"
+      ]
+    }
+  ],
+  "engines": [
+    {
+      "id": "all-engines",
+      "en": "All engines",
+      "ar": "كل المحركات",
+      "topics": [
+        "game-engines"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "study",
+      "en": "Study & science",
+      "ar": "الدراسة والعلوم",
+      "topics": [
+        "flashcards",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "math-stats",
+      "en": "Math & statistics",
+      "ar": "الرياضيات والإحصاء",
+      "topics": [
+        "math-graphing",
+        "statistics"
+      ]
+    }
+  ],
+  "finance": [
+    {
+      "id": "home",
+      "en": "Personal finance",
+      "ar": "المالية الشخصية",
+      "topics": [
+        "personal-finance"
+      ]
+    },
+    {
+      "id": "business",
+      "en": "Business accounting",
+      "ar": "محاسبة المنشآت",
+      "topics": [
+        "business-accounting"
+      ]
+    }
+  ]
+};
 const catalogFilterKey = 'toolbox-filter-layout';
 let catalogFilterView = localStorage.getItem(catalogFilterKey) === 'buttons' ? 'buttons' : 'sidebar';
 let expandedCategory = null;
 let categoryMenuAnchor = null;
 const filterMobile = matchMedia('(max-width: 900px)');
 const filterCopy = {
- en:{browse:'Browse categories',sidebar:'Sidebar',buttons:'Category buttons',layout:'Category layout',all:'All apps',allIn:'All in this category',clear:'Clear category',expand:'Expand',collapse:'Collapse',close:'Close categories'},
- ar:{browse:'تصفح التصنيفات',sidebar:'القائمة الجانبية',buttons:'أزرار التصنيفات',layout:'طريقة عرض التصنيفات',all:'كل التطبيقات',allIn:'كل تطبيقات التصنيف',clear:'مسح التصنيف',expand:'توسيع',collapse:'طي',close:'إغلاق التصنيفات'}
+ en:{browse:'Browse categories',sidebar:'Sidebar',buttons:'Categories',layout:'Category layout',all:'All apps',allIn:'All in this category',clear:'Clear category',expand:'Expand',collapse:'Collapse',close:'Close categories',refine:'All types',type:'Type'},
+ ar:{browse:'تصفح التصنيفات',sidebar:'القائمة الجانبية',buttons:'التصنيفات',layout:'طريقة عرض التصنيفات',all:'كل التطبيقات',allIn:'كل تطبيقات التصنيف',clear:'مسح التصنيف',expand:'توسيع',collapse:'طي',close:'إغلاق التصنيفات',refine:'كل الأنواع',type:'النوع'}
 };
 const categoryPaths = {
  all:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
@@ -39,14 +619,20 @@ function filterBaseApps() {
  return apps.filter(a=>onPlatform(a)&&[a.name,a.en,a.ar,a.aliases||'',...Object.values(sections[a.category]),...Object.values(topics[a.topic]),...(a.cost?Object.values(a.cost):[]),...(browserSupport[a.name]||[])].some(text=>text.toLowerCase().includes(query)));
 }
 function categoryTopics(key) {
- return Object.keys(topics).filter(id=>apps.some(a=>a.category===key&&a.topic===id&&onPlatform(a)));
+ return (filterGroups[key] || []).filter(group => apps.some(a => a.category === key && group.topics.includes(a.topic) && onPlatform(a)));
+}
+function selectedTopicLabel() {
+ return filterGroups[category]?.find(group => group.id === topic)?.[language] || '';
+}
+function matchesSelectedTopic(app) {
+ return topic === 'all' || (filterGroups[category]?.find(group => group.id === topic)?.topics.includes(app.topic) ?? false);
 }
 function categoryChoices(key,base) {
  const copy=filterCopy[language];
- return ['all',...categoryTopics(key)].map(id=>{
-  const count=base.filter(a=>a.category===key&&(id==='all'||a.topic===id)).length;
-  const label=id==='all'?copy.allIn:topics[id][language];
-  return '<button type="button" data-choose-category="'+key+'" data-choose-topic="'+id+'" aria-pressed="'+(category===key&&topic===id)+'"><span>'+label+'</span><small>'+count+'</small></button>';
+ return [{id:'all'},...categoryTopics(key)].map(group=>{
+  const count=base.filter(a=>a.category===key&&(group.id==='all'||group.topics.includes(a.topic))).length;
+  const label=group.id==='all'?copy.allIn:group[language];
+  return '<button type="button" data-choose-category="'+key+'" data-choose-topic="'+group.id+'" aria-pressed="'+(category===key&&topic===group.id)+'"><span>'+label+'</span><small>'+count+'</small></button>';
  }).join('');
 }
 function moveCategoryTree() {
@@ -75,12 +661,12 @@ function renderCatalogFilters() {
  $('#categories').innerHTML='<button type="button" class="tree-all" data-choose-category="all" data-choose-topic="all" aria-pressed="'+(category==='all')+'">'+filterIcon('all')+'<span>'+copy.all+'</span><small>'+base.length+'</small></button>'+
  Object.keys(sections).map(key=>{
   const open=expandedCategory===key,count=base.filter(a=>a.category===key).length;
-  return '<div class="tree-group"><div class="tree-row"><button type="button" class="tree-category" data-choose-category="'+key+'" data-choose-topic="all" aria-pressed="'+(category===key)+'">'+filterIcon(key)+'<span>'+t(key)+'</span><small>'+count+'</small></button><button type="button" class="tree-expand" data-expand-category="'+key+'" aria-expanded="'+open+'" aria-controls="tree-'+key+'" aria-label="'+(open?copy.collapse:copy.expand)+' '+t(key)+'"><span aria-hidden="true">'+(open?'−':'+')+'</span></button></div><div class="tree-topics" id="tree-'+key+'" '+(open?'':'hidden')+'>'+(open?categoryChoices(key,base):'')+'</div></div>';
+  return '<div class="tree-group"><button type="button" class="tree-category" data-toggle-category="'+key+'" aria-pressed="'+(category===key)+'" aria-expanded="'+open+'" aria-controls="tree-'+key+'">'+filterIcon(key)+'<span>'+t(key)+'</span><small>'+count+'</small></button><div class="tree-topics" id="tree-'+key+'" '+(open?'':'hidden')+'>'+(open?categoryChoices(key,base):'')+'</div></div>';
  }).join('');
  $('#category-grid').innerHTML='<button type="button" class="filter-tile" data-choose-category="all" data-choose-topic="all" aria-pressed="'+(category==='all')+'">'+filterIcon('all')+'<span>'+copy.all+'</span><small>'+base.length+'</small></button>'+
- Object.keys(sections).map(key=>'<button type="button" class="filter-tile" data-open-category="'+key+'" aria-haspopup="dialog" aria-expanded="false" aria-controls="category-menu" aria-pressed="'+(category===key)+'">'+filterIcon(key)+'<span>'+t(key)+'</span><small>'+base.filter(a=>a.category===key).length+'</small></button>').join('');
+ Object.keys(sections).map(key=>'<button type="button" class="filter-tile" data-open-category="'+key+'" aria-pressed="'+(category===key)+'">'+filterIcon(key)+'<span>'+t(key)+'</span><small>'+base.filter(a=>a.category===key).length+'</small></button>').join('');
  const active=$('#active-category');active.hidden=category==='all';
- active.innerHTML=category==='all'?'':'<span>'+t(category)+(topic==='all'?'':'<span class="selection-separator" aria-hidden="true">/</span>'+topics[topic][language])+'</span><button type="button" id="clear-category">'+copy.clear+'<span aria-hidden="true"> ×</span></button>';
+ active.innerHTML=category==='all'?'':'<span>'+t(category)+(topic==='all'?'':'<span class="selection-separator" aria-hidden="true">/</span>'+selectedTopicLabel())+'</span><div class="active-actions">'+(catalogFilterView==='buttons' && categoryTopics(category).length>1 ? '<button type="button" id="refine-category" aria-haspopup="dialog" aria-expanded="false" aria-controls="category-menu">'+copy.type+' · '+(topic==='all'?copy.refine:selectedTopicLabel())+' ▾</button>' : '')+'<button type="button" id="clear-category">'+copy.clear+'<span aria-hidden="true"> ×</span></button></div>';
  moveCategoryTree();sidebar.scrollTop=scroll;$('#category-drawer').scrollTop=drawerScroll;
 }
 function closeCategoryMenu() {
@@ -89,14 +675,14 @@ function closeCategoryMenu() {
  if(categoryMenuAnchor)categoryMenuAnchor.setAttribute('aria-expanded','false');
  categoryMenuAnchor=null;
 }
-function chooseCategory(key,specific,origin) {
+function chooseCategory(key,specific,origin,nextExpanded) {
  const drawerOpen=$('#category-drawer').open;
  const source=origin.closest('#category-menu')?'grid':origin.closest('#categories')?'tree':catalogFilterView==='sidebar'?'tree':'grid';
- closeCategoryMenu();category=key;topic=specific;expandedCategory=key==='all'?null:key;render();
+ closeCategoryMenu();category=key;topic=specific;expandedCategory=nextExpanded !== undefined ? nextExpanded : key==='all'?null:key;render();
  if(drawerOpen){$('#category-drawer').close();$('#browse-categories').focus({preventScroll:true});return;}
  if(filterMobile.matches&&catalogFilterView==='sidebar'){$('#browse-categories').focus({preventScroll:true});return;}
  const host=source==='tree'?$('#categories'):$('#category-grid');
- const selector=source==='tree'?'[data-choose-category="'+key+'"][data-choose-topic="'+specific+'"]':key==='all'?'[data-choose-category="all"]':'[data-open-category="'+key+'"]';
+ const selector=source==='tree'?(key==='all'?'[data-choose-category="all"]':specific==='all'?'[data-toggle-category="'+key+'"]':'[data-choose-category="'+key+'"][data-choose-topic="'+specific+'"]'):key==='all'?'[data-choose-category="all"]':'[data-open-category="'+key+'"]';
  (host.querySelector(selector)||$('#search')).focus({preventScroll:true});
 }
 function positionCategoryMenu() {
@@ -120,13 +706,13 @@ function setupCatalogFilters() {
   host.addEventListener('click',event=>{
    const choose=event.target.closest('[data-choose-category]');
    if(choose){chooseCategory(choose.dataset.chooseCategory,choose.dataset.chooseTopic,choose);return;}
-   const expand=event.target.closest('[data-expand-category]');
-   if(expand){const key=expand.dataset.expandCategory;expandedCategory=expandedCategory===key?null:key;renderCatalogFilters();$('[data-expand-category="'+key+'"]').focus({preventScroll:true});return;}
+   const header=event.target.closest('[data-toggle-category]');
+   if(header){const key=header.dataset.toggleCategory;chooseCategory(key,'all',header,expandedCategory===key?null:key);return;}
    const open=event.target.closest('[data-open-category]');
-   if(open)openCategoryMenu(open.dataset.openCategory,open);
+   if(open)chooseCategory(open.dataset.openCategory,'all',open);
   });
  }
- $('#active-category').addEventListener('click',event=>{if(event.target.closest('#clear-category'))chooseCategory('all','all',event.target);});
+ $('#active-category').addEventListener('click',event=>{if(event.target.closest('#clear-category'))chooseCategory('all','all',event.target);else if(event.target.closest('#refine-category'))openCategoryMenu(category,event.target.closest('#refine-category'));});
  $('#filter-views').addEventListener('click',event=>{
   const button=event.target.closest('[data-filter-view]');if(!button)return;
   closeCategoryMenu();catalogFilterView=button.dataset.filterView;localStorage.setItem(catalogFilterKey,catalogFilterView);renderCatalogFilters();
