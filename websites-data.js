@@ -32,6 +32,26 @@ const categories = [
           {
             "name": "Perplexity",
             "url": "https://www.perplexity.ai/"
+          },
+          {
+            "name": "Google AI Studio",
+            "url": "https://aistudio.google.com/",
+            "aliases": "جوجل استوديو Google AI Studio Gemini API"
+          },
+          {
+            "name": "Mistral Vibe",
+            "url": "https://chat.mistral.ai/",
+            "aliases": "Mistral Le Chat Vibe ميسترال لو شات فايب"
+          },
+          {
+            "name": "Grok",
+            "url": "https://grok.com/",
+            "aliases": "جروك غروك xAI"
+          },
+          {
+            "name": "Duck.ai",
+            "url": "https://duck.ai/",
+            "aliases": "DuckDuckGo دك دك غو خصوصية privacy"
           }
         ]
       }
@@ -42,8 +62,8 @@ const categories = [
     "ar": "التسوق",
     "groups": [
       {
-        "en": "Online marketplaces",
-        "ar": "الأسواق الإلكترونية",
+        "en": "Online shopping",
+        "ar": "التسوق الإلكتروني",
         "sites": [
           {
             "name": "Amazon.sa",
@@ -65,6 +85,25 @@ const categories = [
             "name": "Etsy",
             "url": "https://www.etsy.com/",
             "aliases": "إتسي اتسي handmade vintage هدايا"
+          },
+          {
+            "name": "Noon",
+            "url": "https://www.noon.com/saudi-en/",
+            "aliases": "نون Noon السعودية"
+          },
+          {
+            "name": "iHerb",
+            "url": "https://sa.iherb.com/",
+            "en": "Shop for groceries, personal care and supplements. Check Saudi delivery charges and product restrictions before ordering.",
+            "ar": "تسوّق الأغذية والعناية الشخصية والمكملات، وتحقق من رسوم التوصيل إلى السعودية وقيود المنتجات قبل الطلب.",
+            "aliases": "آي هيرب ايهرب iHerb"
+          },
+          {
+            "name": "Haraj",
+            "url": "https://haraj.com.sa/",
+            "en": "Browse local classifieds for used electronics, vehicles and other goods. Check the condition and seller before buying.",
+            "ar": "تصفّح الإعلانات المحلية للإلكترونيات المستعملة والسيارات وغيرها، وتحقق من حالة السلعة والبائع قبل الشراء.",
+            "aliases": "حراج مستعمل classifieds used"
           }
         ]
       },
@@ -103,6 +142,20 @@ const categories = [
           {
             "name": "Mokab",
             "url": "https://mokab.com/"
+          },
+          {
+            "name": "Microless",
+            "url": "https://saudi.microless.com/",
+            "en": "Compare PC components and electronics with Saudi delivery. Check the total price, warranty and return arrangements.",
+            "ar": "قارن قطع الكمبيوتر والإلكترونيات المتاحة للتوصيل إلى السعودية، وراجع السعر النهائي والضمان وشروط الإرجاع.",
+            "aliases": "ميكروليس مايكروليس Microless"
+          },
+          {
+            "name": "B&H Photo Video",
+            "url": "https://www.bhphotovideo.com/",
+            "en": "Look for cameras, video gear and professional audio equipment. International shipping depends on the item and destination.",
+            "ar": "ابحث عن الكاميرات ومعدات الفيديو والصوت الاحترافية. يختلف توفر الشحن الدولي حسب المنتج والوجهة.",
+            "aliases": "B&H بي اند اتش تصوير cameras"
           }
         ]
       },
@@ -127,6 +180,13 @@ const categories = [
             "url": "https://www.hotstock.io/",
             "en": "Watch for restocks across supported retailers. The US catalog may be irrelevant to Saudi buyers.",
             "ar": "تابع عودة المنتجات للمخزون في المتاجر المدعومة. قد لا تناسب القائمة الأمريكية المتسوق السعودي."
+          },
+          {
+            "name": "Pricena",
+            "url": "https://sa.pricena.com/en/",
+            "en": "Compare Saudi store offers and price trends. Confirm stock, shipping and the final price with the retailer.",
+            "ar": "قارن عروض المتاجر السعودية واتجاهات الأسعار، ثم تحقق من المخزون والشحن والسعر النهائي لدى المتجر.",
+            "aliases": "برايسنا مقارنة أسعار price comparison"
           }
         ]
       },
@@ -158,6 +218,20 @@ const categories = [
             "en": "Track packages from different carriers in one place using the tracking number.",
             "ar": "تتبّع شحنات شركات مختلفة في مكان واحد برقم التتبع.",
             "aliases": "بارسلز تتبع الشحنات"
+          },
+          {
+            "name": "Saudi Post (SPL)",
+            "url": "https://splonline.com.sa/",
+            "en": "Track a Saudi Post shipment directly with SPL using its tracking number.",
+            "ar": "تتبّع شحنة البريد السعودي مباشرة لدى سبل باستخدام رقم التتبع.",
+            "aliases": "سبل البريد السعودي SPL Saudi Post"
+          },
+          {
+            "name": "17TRACK",
+            "url": "https://www.17track.net/",
+            "en": "Track shipments across multiple carriers. Try it alongside ParcelsApp when a carrier or delivery event is missing.",
+            "ar": "تتبّع الشحنات لدى عدة شركات، وجرّبه بجانب ParcelsApp إذا لم تظهر شركة الشحن أو إحدى مراحل التوصيل.",
+            "aliases": "17TRACK تتبع شحنات parcels"
           }
         ]
       }
@@ -198,8 +272,8 @@ const categories = [
         ]
       },
       {
-        "en": "Hardware comparisons",
-        "ar": "مقارنة القطع والشاشات",
+        "en": "Hardware reviews & comparisons",
+        "ar": "مراجعات القطع ومقارنتها",
         "sites": [
           {
             "name": "DisplaySpecifications",
@@ -224,6 +298,27 @@ const categories = [
             "url": "https://browser.geekbench.com/processor-benchmarks",
             "en": "Compare single-core and multi-core scores separately. Results depend on cooling and test version.",
             "ar": "قارن أداء النواة الواحدة والأنوية المتعددة بشكل منفصل. تتأثر النتائج بالتبريد وإصدار الاختبار."
+          },
+          {
+            "name": "TechPowerUp",
+            "url": "https://www.techpowerup.com/",
+            "en": "Look up GPU specifications and compare measured hardware reviews. Check the exact model and test conditions.",
+            "ar": "ابحث عن مواصفات كروت الشاشة وقارن مراجعات القطع المبنية على القياس، مع مراعاة الطراز وظروف الاختبار.",
+            "aliases": "تك باور اب تيك باور اب GPU reviews"
+          },
+          {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/",
+            "en": "Compare laptop performance, cooling and display measurements. Results apply to the tested configuration.",
+            "ar": "قارن أداء اللابتوبات وتبريدها وقياسات شاشاتها، وانتبه إلى أن النتائج تخص المواصفات التي اختُبرت.",
+            "aliases": "نوت بوك تشيك laptops benchmarks"
+          },
+          {
+            "name": "TestUFO",
+            "url": "https://www.testufo.com/",
+            "en": "Test display motion, refresh synchronization and ghosting in the browser. Close background tabs for a more stable test.",
+            "ar": "اختبر حركة الشاشة وتزامن التحديث وآثار الظلال من المتصفح، وأغلق التبويبات الخلفية للحصول على اختبار أكثر استقرارًا.",
+            "aliases": "TestUFO يو اف او شاشة refresh ghosting"
           }
         ]
       },
@@ -242,6 +337,13 @@ const categories = [
           {
             "name": "BleepingComputer",
             "url": "https://www.bleepingcomputer.com/"
+          },
+          {
+            "name": "Tom’s Hardware",
+            "url": "https://www.tomshardware.com/",
+            "en": "Read CPU, GPU and storage reviews alongside hardware news. Separate measured tests from deals and sponsored articles.",
+            "ar": "اقرأ مراجعات المعالجات وكروت الشاشة والتخزين مع أخبار القطع، وميّز الاختبارات المقاسة عن العروض والمقالات المدفوعة.",
+            "aliases": "تومز هاردوير Tom hardware reviews"
           }
         ]
       }
@@ -284,6 +386,13 @@ const categories = [
             "url": "https://traceroute-online.com/",
             "en": "See the route from a remote test location to a website. Your own connection may take a different path.",
             "ar": "شاهد مسار الاتصال من موقع اختبار خارجي إلى موقع ويب. قد يختلف المسار عن اتصالك المحلي."
+          },
+          {
+            "name": "Packet Loss Test",
+            "url": "https://packetlosstest.com/",
+            "en": "Configure a browser test for packet loss, latency and jitter. Try settings suited to calls or games; results depend on the route and server.",
+            "ar": "اضبط اختبارًا لفقد الحزم وزمن الاستجابة وتذبذبه حسب المكالمات أو الألعاب. تتأثر النتائج بالمسار والخادم.",
+            "aliases": "فقد الحزم تذبذب ping jitter packet loss"
           }
         ]
       },
@@ -320,6 +429,34 @@ const categories = [
             "url": "https://www.passwordmonster.com/",
             "en": "Try a made-up password to see which patterns weaken it. Never enter a real account password.",
             "ar": "جرّب كلمة مرور افتراضية لمعرفة الأنماط الضعيفة. لا تُدخل كلمة مرور حساب حقيقي."
+          },
+          {
+            "name": "Bitwarden Password Strength",
+            "url": "https://bitwarden.com/password-strength/",
+            "en": "Estimate the strength of a made-up password locally in your browser. Crack-time estimates do not guarantee account security.",
+            "ar": "قدّر قوة كلمة مرور تجريبية داخل متصفحك. تقديرات زمن الكسر لا تضمن أمان الحساب.",
+            "aliases": "بت واردن قوة كلمة المرور password strength"
+          },
+          {
+            "name": "SimpleLogin",
+            "url": "https://simplelogin.io/",
+            "en": "Create email aliases that forward to your inbox and let you reply without exposing the main address. The free plan limits aliases.",
+            "ar": "أنشئ عناوين بريد مستعارة تحوّل الرسائل إلى بريدك وتتيح الرد دون كشف عنوانك الأساسي. عدد العناوين محدود في الخطة المجانية.",
+            "aliases": "سيمبل لوجين بريد مستعار email aliases Proton"
+          },
+          {
+            "name": "BrowserLeaks",
+            "url": "https://browserleaks.com/",
+            "en": "Inspect IP, DNS, WebRTC and browser-fingerprint exposure. A clean test does not prove complete anonymity.",
+            "ar": "افحص ما يكشفه المتصفح من عنوان IP وDNS وWebRTC والبصمة الرقمية. النتيجة الجيدة لا تعني إخفاء الهوية بالكامل.",
+            "aliases": "تسريبات المتصفح browser leaks fingerprint"
+          },
+          {
+            "name": "Privacy Guides",
+            "url": "https://www.privacyguides.org/",
+            "en": "Read practical privacy guidance before choosing a tool. Match recommendations to what you want to protect and from whom.",
+            "ar": "اقرأ إرشادات الخصوصية قبل اختيار الأداة، وحدد ما تريد حمايته وممن تريد حمايته.",
+            "aliases": "دليل الخصوصية Privacy Guides"
           }
         ]
       },
@@ -356,6 +493,13 @@ const categories = [
             "url": "https://www.getlinkinfo.com/",
             "en": "Inspect where a shortened URL points before opening it. The service blocked automated verification.",
             "ar": "راجع وجهة الرابط المختصر قبل فتحه. حجبت الخدمة التحقق الآلي."
+          },
+          {
+            "name": "urlscan.io",
+            "url": "https://urlscan.io/",
+            "en": "Inspect a public URL’s redirects, screenshot and network requests. Public scans expose the URL; keep private links and reset tokens out.",
+            "ar": "افحص تحويلات الرابط العام وصورة الصفحة وطلبات الشبكة. الفحص العام يكشف الرابط؛ لا تُدخل روابط خاصة أو رموز إعادة تعيين كلمات المرور.",
+            "aliases": "urlscan فحص روابط redirects screenshot"
           }
         ]
       }
@@ -398,6 +542,20 @@ const categories = [
             "url": "https://a-alosime.github.io/kinana/",
             "en": "Keep an encrypted password vault locally and export a backup before reinstalling your OS.",
             "ar": "احتفظ بخزنة كلمات مرور مشفرة محليًا وصدّر نسخة احتياطية قبل إعادة تثبيت النظام."
+          },
+          {
+            "name": "CyberChef",
+            "url": "https://gchq.github.io/CyberChef/",
+            "en": "Build a sequence of data conversions, decoding and hashing operations. Check each step when interpreting unfamiliar input.",
+            "ar": "رتّب سلسلة من عمليات تحويل البيانات وفك الترميز والتجزئة، وراجع كل خطوة عند تفسير بيانات غير مألوفة.",
+            "aliases": "سايبر شيف Cyber Chef encoding hashing"
+          },
+          {
+            "name": "Regex101",
+            "url": "https://regex101.com/",
+            "en": "Test a regular expression and inspect matches and explanations. Select the regex flavor used by your application.",
+            "ar": "اختبر التعبيرات النمطية وراجع المطابقات وشرحها، واختر الصيغة التي يستخدمها تطبيقك.",
+            "aliases": "ريجكس تعبيرات نمطية regex regular expressions"
           }
         ]
       },
@@ -422,6 +580,27 @@ const categories = [
             "url": "https://www.sendtransfer.com/",
             "en": "Send a large file by link when email attachments are too small. Check expiry before sharing.",
             "ar": "أرسل الملفات الكبيرة برابط إذا تجاوزت حد البريد وتأكد من مدة صلاحية الرابط."
+          },
+          {
+            "name": "SwissTransfer",
+            "url": "https://www.swisstransfer.com/",
+            "en": "Send up to 50 GB by a link available for 1–30 days. No account is required, though email verification may be requested.",
+            "ar": "أرسل حتى 50 جيجابايت برابط متاح لمدة من يوم إلى 30 يومًا. لا يلزم حساب، وقد يُطلب التحقق من البريد.",
+            "aliases": "سويس ترانسفر نقل ملفات large transfer"
+          },
+          {
+            "name": "PairDrop",
+            "url": "https://pairdrop.net/",
+            "en": "Send files directly between browsers using nearby discovery or pairing. Both devices need to stay connected during the transfer.",
+            "ar": "أرسل الملفات مباشرة بين المتصفحات باكتشاف الأجهزة القريبة أو إقرانها، مع إبقاء الجهازين متصلين أثناء النقل.",
+            "aliases": "بير دروب مشاركة ملفات P2P pairing"
+          },
+          {
+            "name": "Cobalt",
+            "url": "https://cobalt.tools/",
+            "en": "Save publicly accessible media from supported services without ads or trackers. Supported sites and formats can change.",
+            "ar": "احفظ الوسائط المتاحة للعامة من الخدمات المدعومة دون إعلانات أو أدوات تتبع. قد تتغير المواقع والصيغ المدعومة.",
+            "aliases": "كوبالت تنزيل وسائط media downloader"
           }
         ]
       },
@@ -446,6 +625,13 @@ const categories = [
             "url": "https://smallpdf.com/",
             "en": "Send a PDF for signature and track requests. Check signing limits before sending a batch.",
             "ar": "أرسل مستندًا للتوقيع وتابع الطلبات. تحقق من حدود التوقيع قبل إرسال دفعة."
+          },
+          {
+            "name": "BentoPDF",
+            "url": "https://bentopdf.com/",
+            "en": "Merge, split and convert PDFs with processing on your device. Large documents depend on your browser’s available memory.",
+            "ar": "ادمج ملفات PDF وقسّمها وحوّلها بمعالجة على جهازك. تتأثر الملفات الكبيرة بالذاكرة المتاحة للمتصفح.",
+            "aliases": "بينتو بي دي اف Bento PDF محلي local"
           }
         ]
       },
@@ -470,6 +656,13 @@ const categories = [
             "url": "https://fmhy.net/",
             "en": "Browse a large directory organized by task. Check the destination and terms of each external service.",
             "ar": "تصفح دليلًا واسعًا مرتبًا حسب المهمة وراجع وجهة وشروط كل خدمة خارجية."
+          },
+          {
+            "name": "OpenAlternative",
+            "url": "https://openalternative.co/",
+            "en": "Find open-source alternatives to hosted software. Check each project’s license and hosting costs; open source does not always mean a free hosted service.",
+            "ar": "ابحث عن بدائل مفتوحة المصدر للبرامج المستضافة، وراجع الترخيص وتكاليف الاستضافة؛ فالمصدر المفتوح لا يعني دائمًا خدمة مستضافة مجانية.",
+            "aliases": "بدائل مفتوحة المصدر open source alternatives"
           }
         ]
       }
@@ -500,6 +693,13 @@ const categories = [
             "url": "https://www.picmonkey.com/",
             "en": "Retouch portraits and reuse brand assets. Check subscription requirements before exporting.",
             "ar": "نقّح الصور الشخصية وأعد استخدام عناصر الهوية. تحقق من الاشتراك قبل التصدير."
+          },
+          {
+            "name": "Photopea",
+            "url": "https://www.photopea.com/",
+            "en": "Edit layers, masks and PSD files in the browser. Ordinary file editing runs on your device; optional AI or cloud features may work differently.",
+            "ar": "عدّل الطبقات والأقنعة وملفات PSD في المتصفح. تعمل معالجة الملفات المعتادة على جهازك، وقد تختلف آلية مزايا الذكاء الاصطناعي والسحابة.",
+            "aliases": "فوتوبيا Photopea PSD layers"
           }
         ]
       },
@@ -530,12 +730,19 @@ const categories = [
             "url": "https://magicstudio.com/magiceraser/",
             "en": "Paint over a distraction in a photo. Try a smaller brush when an object touches the subject.",
             "ar": "مرّر الفرشاة فوق العنصر المراد إزالته من الصورة. صغّر الفرشاة قرب حواف العنصر الرئيسي."
+          },
+          {
+            "name": "Squoosh",
+            "url": "https://squoosh.app/",
+            "en": "Compress one image locally with codec controls and a before/after preview. Use TinyPNG when batch uploads are more convenient.",
+            "ar": "اضغط صورة واحدة محليًا مع التحكم بالترميز ومعاينة قبل الضغط وبعده. استخدم TinyPNG إذا كان رفع مجموعة صور أنسب لك.",
+            "aliases": "سكوش ضغط صور محلي compression WebP AVIF"
           }
         ]
       },
       {
-        "en": "Layouts & motion",
-        "ar": "القوالب والحركة",
+        "en": "Layouts, diagrams & motion",
+        "ar": "التصاميم والمخططات والحركة",
         "sites": [
           {
             "name": "Polotno Studio",
@@ -566,6 +773,27 @@ const categories = [
             "url": "https://desygner.com/",
             "en": "Build reusable brand layouts. The site now presents itself as automo designer.",
             "ar": "صمّم قوالب هوية قابلة لإعادة الاستخدام. يعرض الموقع نفسه حاليًا باسم automo designer."
+          },
+          {
+            "name": "v0",
+            "url": "https://v0.app/",
+            "en": "Generate a working website or app from a prompt, then edit the result. Usage is credit-limited.",
+            "ar": "أنشئ موقعًا أو تطبيقًا من وصف نصي، ثم عدّل النتيجة. الاستخدام محدود برصيد الخطة.",
+            "aliases": "Vercel website builder فيرسيل إنشاء مواقع"
+          },
+          {
+            "name": "Figma",
+            "url": "https://www.figma.com/",
+            "en": "Design interfaces, reusable components and interactive prototypes with collaborators. File and collaboration limits depend on the plan.",
+            "ar": "صمّم الواجهات والمكونات القابلة لإعادة الاستخدام والنماذج التفاعلية بالتعاون مع الآخرين. تختلف حدود الملفات والتعاون حسب الخطة.",
+            "aliases": "فيجما فغما Figma UI prototype"
+          },
+          {
+            "name": "Excalidraw",
+            "url": "https://excalidraw.com/",
+            "en": "Sketch diagrams and ideas on a shared whiteboard. Use it for quick explanations rather than detailed interface components.",
+            "ar": "ارسم المخططات والأفكار على سبورة مشتركة للشرح السريع، بدل تصميم مكونات واجهات تفصيلية.",
+            "aliases": "إكسكاليدرو Excalidraw diagrams whiteboard"
           }
         ]
       },
@@ -602,6 +830,48 @@ const categories = [
             "url": "https://logowik.com/",
             "en": "Look up vector logos. Download access does not grant trademark permission.",
             "ar": "ابحث عن الشعارات المتجهة. التحميل لا يمنحك حق استخدام العلامة التجارية."
+          },
+          {
+            "name": "Coolors",
+            "url": "https://coolors.co/",
+            "en": "Generate and explore color palettes. Use Realtime Colors to preview a palette across a layout, and check contrast separately.",
+            "ar": "أنشئ لوحات ألوان واستكشفها، ثم عاين توزيعها على تصميم في Realtime Colors وافحص التباين بشكل منفصل.",
+            "aliases": "كولرز لوحات ألوان palettes"
+          },
+          {
+            "name": "Realtime Colors",
+            "url": "https://www.realtimecolors.com/",
+            "en": "Preview text, background and accent colors on a sample layout before exporting a palette.",
+            "ar": "عاين ألوان النص والخلفية والعناصر البارزة على تصميم تجريبي قبل تصدير لوحة الألوان.",
+            "aliases": "ألوان خطوط معاينة Realtime Colors"
+          },
+          {
+            "name": "WebAIM Contrast Checker",
+            "url": "https://webaim.org/resources/contrastchecker/",
+            "en": "Check text and background colors against WCAG contrast thresholds. This checks contrast, not every accessibility requirement.",
+            "ar": "افحص تباين ألوان النص والخلفية وفق حدود WCAG. الأداة تفحص التباين ولا تغطي جميع متطلبات إتاحة الاستخدام.",
+            "aliases": "WebAIM تباين ألوان contrast accessibility"
+          },
+          {
+            "name": "Lucide",
+            "url": "https://lucide.dev/",
+            "en": "Choose consistent SVG icons and adjust their size, color and stroke width. The icon family uses the ISC license.",
+            "ar": "اختر أيقونات SVG متناسقة وعدّل حجمها ولونها وسُمك خطوطها. تُتاح المجموعة بترخيص ISC.",
+            "aliases": "لوسيد أيقونات icons SVG"
+          },
+          {
+            "name": "SVG Repo",
+            "url": "https://www.svgrepo.com/",
+            "en": "Search SVG icons, illustrations and vectors in different styles. Check the license on each asset before reuse.",
+            "ar": "ابحث عن أيقونات ورسوم وعناصر SVG بأنماط متنوعة، وراجع ترخيص كل عنصر قبل إعادة استخدامه.",
+            "aliases": "SVG Repo إس في جي أيقونات vectors"
+          },
+          {
+            "name": "Fontshare",
+            "url": "https://www.fontshare.com/",
+            "en": "Explore downloadable fonts alongside Google Fonts. Check each font’s license and language coverage before using it.",
+            "ar": "استكشف خطوطًا قابلة للتنزيل بجانب Google Fonts، وراجع ترخيص الخط واللغات التي يدعمها قبل استخدامه.",
+            "aliases": "فونت شير خطوط Fontshare fonts"
           }
         ]
       },
@@ -660,6 +930,20 @@ const categories = [
               "en": "Access not verified",
               "ar": "لم يُتحقق من الوصول"
             }
+          },
+          {
+            "name": "TinEye",
+            "url": "https://tineye.com/",
+            "en": "Find copies and different versions of an image with reverse-image matching. It does not identify every object or original source.",
+            "ar": "اعثر على نسخ الصورة وإصداراتها بالبحث العكسي. لا تتعرف الأداة على كل عنصر أو مصدر أصلي.",
+            "aliases": "تايني reverse image بحث عكسي"
+          },
+          {
+            "name": "SauceNAO",
+            "url": "https://saucenao.com/",
+            "en": "Look for indexed illustration, anime and manga artwork sources. Use trace.moe for the specific task of matching anime frames.",
+            "ar": "ابحث عن مصادر الرسوم وأعمال الأنمي والمانجا المفهرسة، واستخدم trace.moe عند البحث عن لقطة من حلقة أنمي.",
+            "aliases": "ساوس ناو SauceNAO مصدر صورة artwork"
           }
         ]
       }
@@ -684,6 +968,20 @@ const categories = [
           {
             "name": "Udemy",
             "url": "https://www.udemy.com/"
+          },
+          {
+            "name": "Edraak / إدراك",
+            "url": "https://www.edraak.org/",
+            "en": "Find courses taught in Arabic across several subjects. Check enrollment and certificate conditions for each course.",
+            "ar": "ابحث عن دورات باللغة العربية في مجالات متعددة، وراجع شروط التسجيل والشهادة لكل دورة.",
+            "aliases": "إدراك ادراك Edraak دورات عربية"
+          },
+          {
+            "name": "MIT OpenCourseWare",
+            "url": "https://ocw.mit.edu/",
+            "en": "Study MIT course materials, including notes, videos and assignments where available. This is open course content, not a certificate program.",
+            "ar": "ادرس مواد مقررات MIT من ملاحظات وفيديو وواجبات بحسب المتاح. هذه مواد تعليمية مفتوحة وليست برنامجًا لمنح شهادة.",
+            "aliases": "MIT OpenCourseWare ام اي تي مقررات مفتوحة"
           }
         ]
       },
@@ -742,8 +1040,8 @@ const categories = [
         ]
       },
       {
-        "en": "Math",
-        "ar": "الرياضيات",
+        "en": "Math & science",
+        "ar": "الرياضيات والعلوم",
         "sites": [
           {
             "name": "Khan Academy",
@@ -766,6 +1064,13 @@ const categories = [
             "url": "https://www.desmos.com/calculator",
             "en": "Graph equations, tables and sliders directly in the browser.",
             "ar": "ارسم المعادلات والجداول وأشرطة القيم مباشرة في المتصفح."
+          },
+          {
+            "name": "PhET",
+            "url": "https://phet.colorado.edu/",
+            "en": "Explore interactive physics, chemistry and math simulations. Arabic translations are available for many simulations.",
+            "ar": "استكشف محاكاة تفاعلية في الفيزياء والكيمياء والرياضيات، مع ترجمات عربية للعديد منها.",
+            "aliases": "فيت محاكاة PhET physics chemistry science"
           }
         ]
       },
@@ -820,6 +1125,34 @@ const categories = [
             "url": "https://www.urbandictionary.com/",
             "en": "Look up informal English slang. Entries are user submissions and may be offensive or inaccurate.",
             "ar": "افهم العامية الإنجليزية. التعريفات يكتبها المستخدمون وقد تكون مسيئة أو غير دقيقة."
+          },
+          {
+            "name": "DeepL",
+            "url": "https://www.deepl.com/",
+            "en": "Cross-check a translation using a different engine from Google Translate. Quality varies by language pair and text type.",
+            "ar": "راجع الترجمة بمحرك مختلف عن Google Translate. تختلف الجودة حسب اللغتين ونوع النص.",
+            "aliases": "ديب ال ديبل ترجمة DeepL"
+          },
+          {
+            "name": "Almaany",
+            "url": "https://www.almaany.com/",
+            "en": "Look up Arabic definitions and bilingual dictionary entries. Use it to check a word’s meaning alongside machine translation.",
+            "ar": "ابحث عن تعريفات الكلمات العربية ومعانيها في القواميس الثنائية، واستخدمها لفهم الكلمة بجانب الترجمة الآلية.",
+            "aliases": "المعاني معاني قاموس Almaany dictionary"
+          },
+          {
+            "name": "Reverso Context",
+            "url": "https://context.reverso.net/",
+            "en": "See words and expressions in bilingual sentence examples. Check the surrounding context before reusing a translation.",
+            "ar": "شاهد الكلمات والتعبيرات في أمثلة جمل بلغتين، وراجع السياق قبل اعتماد الترجمة.",
+            "aliases": "ريفيرسو Reverso Context أمثلة ترجمة"
+          },
+          {
+            "name": "Monkeytype",
+            "url": "https://monkeytype.com/",
+            "en": "Practice typing with customizable tests and accuracy statistics. Use Typing.com if you prefer structured lessons.",
+            "ar": "تدرّب على الكتابة باختبارات قابلة للتخصيص وإحصاءات الدقة، واستخدم Typing.com إذا كنت تفضل دروسًا مرتبة.",
+            "aliases": "مونكي تايب Monkeytype سرعة كتابة typing"
           }
         ]
       },
@@ -844,6 +1177,20 @@ const categories = [
             "url": "https://www.scribbr.com/paraphrasing-tool/",
             "en": "Rework academic sentences and check citation formatting separately. Keep the original attribution.",
             "ar": "حسّن صياغة الجمل الأكاديمية وراجع تنسيق المراجع واحتفظ بنسبة الكلام لمصدره."
+          },
+          {
+            "name": "LanguageTool",
+            "url": "https://languagetool.org/",
+            "en": "Check grammar and style in supported languages. The hosted service processes submitted text; an open-source core does not make it an offline tool.",
+            "ar": "راجع القواعد والأسلوب في اللغات المدعومة. تعالج الخدمة المستضافة النص المرسل؛ ووجود نواة مفتوحة المصدر لا يجعلها أداة بلا اتصال.",
+            "aliases": "لانجويج تول LanguageTool تدقيق قواعد grammar"
+          },
+          {
+            "name": "ZoteroBib",
+            "url": "https://zbib.org/",
+            "en": "Create a bibliography from a title, DOI, ISBN or URL without managing a full Zotero library. Review the generated metadata.",
+            "ar": "أنشئ قائمة مراجع من عنوان أو DOI أو ISBN أو رابط دون إدارة مكتبة Zotero كاملة، وراجع بيانات المرجع الناتجة.",
+            "aliases": "زوتيرو بيب ZoteroBib استشهاد مراجع bibliography"
           }
         ]
       },
@@ -916,6 +1263,13 @@ const categories = [
             "url": "https://tracker.gg/",
             "en": "Review match history and player statistics for supported games such as Valorant.",
             "ar": "راجع نتائج المباريات وإحصاءات اللاعبين في الألعاب المدعومة مثل فالورانت."
+          },
+          {
+            "name": "GG.deals",
+            "url": "https://gg.deals/",
+            "en": "Compare official-store and keyshop prices. Read the risk labels and check activation region; the cheapest offer is not a guarantee of a working key.",
+            "ar": "قارن أسعار المتاجر الرسمية ومتاجر المفاتيح، واقرأ تنبيهات المخاطر وتحقق من منطقة التفعيل؛ فالسعر الأقل لا يضمن صلاحية المفتاح.",
+            "aliases": "جي جي ديلز GG deals أسعار ألعاب keys"
           }
         ]
       },
@@ -971,6 +1325,20 @@ const categories = [
             "url": "https://www.wsgf.org/",
             "en": "Check how games handle ultrawide screens and unusual aspect ratios. Reports may predate game updates.",
             "ar": "تحقق من دعم الألعاب للشاشات العريضة ونسب العرض المختلفة. قد تسبق التقارير آخر تحديث."
+          },
+          {
+            "name": "PCGamingWiki",
+            "url": "https://www.pcgamingwiki.com/",
+            "en": "Find game-specific fixes, configuration paths and display compatibility notes. Use Before I Play for gameplay advice.",
+            "ar": "اعثر على إصلاحات الألعاب ومسارات إعداداتها وملاحظات توافق الشاشات، واستخدم Before I Play لنصائح أسلوب اللعب.",
+            "aliases": "بي سي جيمنج ويكي PCGamingWiki إصلاح ألعاب fixes"
+          },
+          {
+            "name": "ProtonDB",
+            "url": "https://www.protondb.com/",
+            "en": "Read community reports on running games with Proton on Linux and Steam Deck. Results depend on hardware, drivers and game updates.",
+            "ar": "اقرأ تجارب المجتمع لتشغيل الألعاب عبر Proton على لينكس وستيم ديك. تختلف النتائج حسب الجهاز والتعريفات وتحديثات اللعبة.",
+            "aliases": "بروتون دي بي ProtonDB Linux Steam Deck"
           }
         ]
       }
@@ -981,8 +1349,8 @@ const categories = [
     "ar": "الأفلام والقراءة",
     "groups": [
       {
-        "en": "Streaming",
-        "ar": "البث",
+        "en": "Movies & TV",
+        "ar": "الأفلام والتلفزيون",
         "sites": [
           {
             "name": "JustWatch",
@@ -995,6 +1363,16 @@ const categories = [
           {
             "name": "FaselHD",
             "url": "https://www.fasel-hd.com/"
+          },
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/",
+            "aliases": "TMDB ذا موفي داتابيس أفلام مسلسلات movie metadata"
+          },
+          {
+            "name": "Letterboxd",
+            "url": "https://letterboxd.com/",
+            "aliases": "ليتربوكسد Letterboxd تتبع أفلام مراجعات watchlist film diary"
           }
         ]
       },
@@ -1068,6 +1446,27 @@ const categories = [
         ]
       },
       {
+        "en": "Anime & manga discovery",
+        "ar": "اكتشاف الأنمي والمانجا",
+        "sites": [
+          {
+            "name": "AniList",
+            "url": "https://anilist.co/",
+            "aliases": "AniList اني ليست أني ليست تتبع أنمي مانجا tracker seasonal"
+          },
+          {
+            "name": "MyAnimeList",
+            "url": "https://myanimelist.net/",
+            "aliases": "MyAnimeList MAL ماي أنمي ليست تتبع أنمي مانجا tracker community"
+          },
+          {
+            "name": "EverythingMoe",
+            "url": "https://everythingmoe.com/",
+            "aliases": "EverythingMoe افريثينج موي دليل أنمي مانجا directory"
+          }
+        ]
+      },
+      {
         "en": "Manga",
         "ar": "المانجا",
         "sites": [
@@ -1095,6 +1494,11 @@ const categories = [
             "name": "Aria Scans",
             "url": "https://www.areascans.net/",
             "aliases": "اريا أريا اريا سكانز اريا مانجا"
+          },
+          {
+            "name": "MangaDex",
+            "url": "https://mangadex.org/",
+            "aliases": "مانجادكس مانجا ديكس MangaDex manga reader"
           }
         ]
       },
@@ -1125,6 +1529,27 @@ const categories = [
             "url": "https://www.pdfdrive.com/",
             "en": "Search document titles and check the edition and source before downloading.",
             "ar": "ابحث بعناوين المستندات وتحقق من الطبعة والمصدر قبل التنزيل."
+          },
+          {
+            "name": "Standard Ebooks",
+            "url": "https://standardebooks.org/",
+            "en": "Download carefully formatted public-domain ebooks. Its collection complements Project Gutenberg’s larger catalog; copyright status is based on US rules.",
+            "ar": "نزّل كتبًا إلكترونية منسقة بعناية ضمن الملكية العامة، بجانب فهرس Project Gutenberg الأوسع. يعتمد وضع حقوق النشر على القواعد الأمريكية.",
+            "aliases": "ستاندرد إيبوكس Standard Ebooks EPUB كتب"
+          },
+          {
+            "name": "The StoryGraph",
+            "url": "https://app.thestorygraph.com/",
+            "en": "Track reading and discover books by mood and pace. Some advanced statistics and convenience features require Plus.",
+            "ar": "تتبّع قراءتك واكتشف الكتب حسب أجوائها وإيقاعها. تحتاج بعض الإحصاءات المتقدمة والمزايا الإضافية إلى Plus.",
+            "aliases": "ستوري جراف StoryGraph تتبع قراءة books mood"
+          },
+          {
+            "name": "Hindawi Foundation",
+            "url": "https://www.hindawi.org/",
+            "en": "Read and download Arabic literature, nonfiction and translations from the foundation’s free digital library.",
+            "ar": "اقرأ ونزّل الأدب والكتب المعرفية والترجمات العربية من مكتبة المؤسسة الرقمية المجانية.",
+            "aliases": "هنداوي مؤسسة هنداوي Hindawi كتب عربية"
           }
         ]
       }
@@ -1135,8 +1560,8 @@ const categories = [
     "ar": "الصوت",
     "groups": [
       {
-        "en": "Audio",
-        "ar": "الصوت",
+        "en": "Listening & focus",
+        "ar": "الاستماع والتركيز",
         "sites": [
           {
             "name": "myNoise",
@@ -1151,6 +1576,13 @@ const categories = [
             "ar": "امزج الأصوات المحيطة مع مؤقت للعمل. مدة الاستماع محدودة في الخطة المجانية."
           },
           {
+            "name": "A Soft Murmur",
+            "url": "https://asoftmurmur.com/",
+            "en": "Mix simple ambient sounds for focus or relaxation. Some additional sounds and features are paid.",
+            "ar": "امزج أصواتًا محيطة بسيطة للتركيز أو الاسترخاء. بعض الأصوات والمزايا الإضافية مدفوعة.",
+            "aliases": "سوفت مرمر A Soft Murmur أصوات محيطة ambient"
+          },
+          {
             "name": "Radio Garden",
             "url": "https://radio.garden/",
             "en": "Explore live radio by city on a globe. Try a different station if a stream is unavailable.",
@@ -1161,12 +1593,39 @@ const categories = [
             "url": "https://www.broadcastify.com/",
             "en": "Browse radio scanner feeds by area. Coverage depends on local contributors.",
             "ar": "تصفح البث اللاسلكي حسب المنطقة. التغطية تعتمد على المساهمين المحليين."
-          },
+          }
+        ]
+      },
+      {
+        "en": "Music & sound tools",
+        "ar": "أدوات الموسيقى والصوت",
+        "sites": [
           {
             "name": "Soundation",
             "url": "https://soundation.com/",
             "en": "Arrange loops and record tracks with collaborators in a browser project.",
             "ar": "رتّب المقاطع وسجّل المسارات مع الآخرين في مشروع داخل المتصفح."
+          },
+          {
+            "name": "BandLab",
+            "url": "https://www.bandlab.com/",
+            "en": "Record, arrange and collaborate in a browser studio. Standard projects allow up to 16 tracks and 15 minutes; membership raises the track limit.",
+            "ar": "سجّل ورتّب المسارات وتعاون مع الآخرين في استوديو بالمتصفح. تتيح المشاريع العادية حتى 16 مسارًا و15 دقيقة، ويرفع الاشتراك حد المسارات.",
+            "aliases": "باندلاب باند لاب BandLab DAW تسجيل موسيقى"
+          },
+          {
+            "name": "Freesound",
+            "url": "https://freesound.org/",
+            "en": "Find sound effects and field recordings. Each file has its own Creative Commons license, including attribution or noncommercial conditions.",
+            "ar": "ابحث عن مؤثرات صوتية وتسجيلات ميدانية، وراجع ترخيص Creative Commons لكل ملف، فقد يشترط النسب أو يمنع الاستخدام التجاري.",
+            "aliases": "فري ساوند Freesound مؤثرات صوتية samples"
+          },
+          {
+            "name": "VocalRemover",
+            "url": "https://vocalremover.org/",
+            "en": "Separate vocals and instruments, or use pitch and BPM tools. Processing quality and free-use limits vary.",
+            "ar": "افصل الغناء عن الآلات أو استخدم أدوات طبقة الصوت وسرعة الإيقاع. تختلف جودة المعالجة وحدود الاستخدام المجاني.",
+            "aliases": "فوكال ريموفر VocalRemover فصل صوت BPM"
           }
         ]
       }
@@ -1227,6 +1686,20 @@ const categories = [
             "url": "https://github.com/leanghok120/cozywalls",
             "en": "Browse a curated collection of cozy illustrations and atmospheric landscapes.",
             "ar": "تصفّح مجموعة مختارة من الرسوم الهادئة والمناظر الطبيعية."
+          },
+          {
+            "name": "Catppuccin",
+            "url": "https://catppuccin.com/",
+            "en": "Apply a coordinated pastel color scheme across supported apps. Each theme port has its own setup and compatibility requirements.",
+            "ar": "طبّق مجموعة ألوان هادئة ومتناسقة على التطبيقات المدعومة. لكل نسخة من السمة خطوات إعداد ومتطلبات توافق خاصة.",
+            "aliases": "كاتبوتشين Catppuccin ثيمات themes"
+          },
+          {
+            "name": "Basic Apple Guy",
+            "url": "https://basicappleguy.com/haberdashery",
+            "en": "Browse a curated collection of wallpapers, icons and other digital extras. Pick files suited to your screen and platform.",
+            "ar": "تصفّح مجموعة مختارة من الخلفيات والأيقونات والإضافات الرقمية، واختر الملفات المناسبة لشاشتك ونظامك.",
+            "aliases": "بيسك ابل جاي BasicAppleGuy خلفيات wallpapers"
           }
         ]
       }
@@ -1237,8 +1710,8 @@ const categories = [
     "ar": "الحياة اليومية",
     "groups": [
       {
-        "en": "Everyday life",
-        "ar": "الحياة اليومية",
+        "en": "Food & fitness",
+        "ar": "الطعام واللياقة",
         "sites": [
           {
             "name": "SuperCook",
@@ -1253,11 +1726,31 @@ const categories = [
             "ar": "خطط للوجبات حسب تفضيلاتك وميزانيتك والسعرات المستهدفة. راجع الحصص حسب مكوناتك."
           },
           {
+            "name": "Cronometer",
+            "url": "https://cronometer.com/",
+            "en": "Log food and track calories and nutrients. This complements SuperCook’s recipe search and Eat This Much’s meal plans.",
+            "ar": "سجّل الطعام وتتبّع السعرات والعناصر الغذائية، بجانب بحث الوصفات في SuperCook وخطط الوجبات في Eat This Much.",
+            "aliases": "كرونوميتر Cronometer سعرات تغذية nutrition"
+          },
+          {
             "name": "DAREBEE",
             "url": "https://darebee.com/",
             "en": "Choose an illustrated routine by equipment and difficulty if you prefer printable instructions to videos.",
             "ar": "اختر تمرينًا مصوّرًا حسب الأدوات والصعوبة إذا كنت تفضل التعليمات المطبوعة على الفيديو."
           },
+          {
+            "name": "MuscleWiki",
+            "url": "https://musclewiki.com/",
+            "en": "Choose a muscle group and available equipment to see exercise demonstrations. Use DAREBEE if you prefer illustrated routines.",
+            "ar": "اختر العضلة والأدوات المتاحة لمشاهدة شرح التمارين، واستخدم DAREBEE إذا كنت تفضل جداول مصورة.",
+            "aliases": "مصل ويكي ماسل ويكي MuscleWiki تمارين fitness"
+          }
+        ]
+      },
+      {
+        "en": "Travel",
+        "ar": "السفر",
+        "sites": [
           {
             "name": "Rome2Rio",
             "url": "https://www.rome2rio.com/",
@@ -1271,10 +1764,64 @@ const categories = [
             "ar": "خطط لرحلة برية بمحطات متعددة وتحقق من التغطية وعدد المحطات المجانية."
           },
           {
+            "name": "Wanderlog",
+            "url": "https://wanderlog.com/",
+            "en": "Plan trips with shared itineraries and maps. Basic stops are free; offline access and route optimization can require Pro.",
+            "ar": "خطط للرحلات بمسارات وخرائط مشتركة. إضافة المحطات الأساسية مجانية، وقد يتطلب الاستخدام بلا اتصال وتحسين المسار اشتراك Pro.",
+            "aliases": "واندرلوج Wanderlog سفر تخطيط رحلات itinerary"
+          },
+          {
+            "name": "Google Flights",
+            "url": "https://www.google.com/travel/flights",
+            "en": "Compare flight options and track prices. Confirm baggage, availability and the final booking price with the seller.",
+            "ar": "قارن خيارات الرحلات الجوية وتتبّع الأسعار، ثم تحقق من الأمتعة والتوفر وسعر الحجز النهائي لدى البائع.",
+            "aliases": "جوجل رحلات Google Flights طيران flights"
+          },
+          {
+            "name": "AeroLOPA",
+            "url": "https://www.aerolopa.com/",
+            "en": "Inspect detailed aircraft seat maps. Match the airline and exact aircraft configuration before choosing a seat.",
+            "ar": "راجع خرائط مقاعد الطائرات التفصيلية، وطابق شركة الطيران وتجهيز الطائرة قبل اختيار المقعد.",
+            "aliases": "ايرولوبا AeroLOPA مقاعد طائرات seat maps"
+          }
+        ]
+      },
+      {
+        "en": "Everyday tools",
+        "ar": "أدوات يومية",
+        "sites": [
+          {
             "name": "StartMyCar",
             "url": "https://www.startmycar.com/",
             "en": "Look up dashboard symbols and fuse diagrams by model and year. Confirm against the owner’s manual.",
             "ar": "ابحث عن رموز الطبلون ومخططات الفيوزات حسب الطراز والسنة وراجع دليل المالك."
+          },
+          {
+            "name": "Time.is",
+            "url": "https://time.is/",
+            "en": "Check exact time and compare time zones when arranging calls or travel.",
+            "ar": "تحقق من الوقت الدقيق وقارن المناطق الزمنية عند ترتيب المكالمات أو السفر.",
+            "aliases": "تايم الوقت Time is timezones مناطق زمنية"
+          }
+        ]
+      },
+      {
+        "en": "Islamic resources",
+        "ar": "المصادر الإسلامية",
+        "sites": [
+          {
+            "name": "Quran.com",
+            "url": "https://quran.com/",
+            "en": "Read the Quran with translations, tafsir and audio recitations. Choose the language and reciter that suit you.",
+            "ar": "اقرأ القرآن مع الترجمات والتفسير والتلاوات الصوتية، واختر اللغة والقارئ المناسبين لك.",
+            "aliases": "قرآن قران القرآن الكريم Quran tafsir تلاوة"
+          },
+          {
+            "name": "Sunnah.com",
+            "url": "https://sunnah.com/",
+            "en": "Search hadith collections in Arabic and translation. Keep the collection, reference and grading context with each result.",
+            "ar": "ابحث في كتب الحديث بالعربية والترجمة، وراجع اسم الكتاب ومرجع الحديث وسياق الحكم عليه مع كل نتيجة.",
+            "aliases": "سنة السنة حديث أحاديث Sunnah hadith"
           }
         ]
       }
