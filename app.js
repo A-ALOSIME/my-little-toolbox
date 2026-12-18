@@ -3,7 +3,7 @@ Object.assign(translations.en, {desktop:'Desktop', storage:'Files & storage', do
 Object.assign(translations.ar, {desktop:'سطح المكتب', storage:'الملفات والتخزين', documents:'المستندات', virtualization:'الأنظمة الافتراضية', remote:'الوصول عن بُعد', compare:'مقارنة الأدوات المشابهة', server:'خادم', project:'عرض المشروع', guide:'دليل الإعداد'});
 
 function actionLabel(a) {
-  if (['Hyper-V','KVM','Chocolatey','Paperless-ngx'].includes(a.name)) return t('guide');
+  if (['Hyper-V','KVM','Chocolatey','Paperless-ngx','Open WebUI','BorgBackup','restic','Rclone','FFmpeg','yt-dlp','ExifTool'].includes(a.name)) return t('guide');
   if ((a.domain === 'github.com' && a.name !== 'Screenbox') || a.name === 'XCP-ng') return t('project');
   return t('download');
 }
@@ -45,6 +45,10 @@ function browserFacts(name) {
   </div>`;
 }
 
+function costNote(a) {
+  return a.cost ? '<p class="app-cost">' + a.cost[language] + '</p>' : '';
+}
+
 function featureList(a) {
   return `<section class="features">
     <h3>${language === 'ar' ? 'الميزات' : 'Features'}</h3>
@@ -67,7 +71,7 @@ function downloadLink(a) {
 
 function comparePanel(a) {
   return `<header><div class="compare-name"><img src="assets/apps/${iconName(a)}.png" alt=""><bdi>${a.name}</bdi></div>
-    <small dir="ltr">${a.platforms.join(', ')}</small></header>
+    <small dir="ltr">${a.platforms.join(', ')}</small>${costNote(a)}</header>
     ${browserFacts(a.name)}
     ${points(a)}
     <div class="dialog-actions">${downloadLink(a)}</div>`;
@@ -122,14 +126,14 @@ function render(){document.documentElement.lang=language;
     button.setAttribute('aria-pressed', String(button.dataset.platform === platform)));
   const results = apps.filter(a =>
     (category === 'all' || category === a.category) && (topic === 'all' || a.topic === topic) &&
-    onPlatform(a) && [a.name, a.ar, a.en, ...Object.values(sections[a.category]), ...Object.values(topics[a.topic]), ...(browserSupport[a.name] || [])]
+    onPlatform(a) && [a.name, a.ar, a.en, a.aliases || "", ...(a.cost ? Object.values(a.cost) : []), ...Object.values(sections[a.category]), ...Object.values(topics[a.topic]), ...(browserSupport[a.name] || [])]
       .some(v => v.toLowerCase().includes(query)));
   $('#count').textContent = `${results.length} ${t('count')}`;
   $('#empty').hidden = results.length !== 0;
   $('#apps').innerHTML = results.map(a => `<article class="app-card" data-card="${a.name}">
       <div class="card-visual"><img class="app-icon" loading="lazy" src="assets/apps/${iconName(a)}.png" alt=""></div>
       <div class="card-body">
-      <div class="topic-label">${topics[a.topic][language]}</div><h3 class="card-title"><button class="card-open" type="button"><bdi dir="ltr">${a.name}</bdi></button></h3><p class="card-description">${a[language]}</p>
+      <div class="topic-label">${topics[a.topic][language]}</div><h3 class="card-title"><button class="card-open" type="button"><bdi dir="ltr">${a.name}</bdi></button></h3><p class="card-description">${a[language]}</p>${costNote(a)}
       <div class="platforms">${a.platforms.map(p=>`<span>${p==='Server'?t('server'):p}</span>`).join('')}</div>
       <div class="card-actions"><a class="download" href="${a.url}" target="_blank" rel="noopener noreferrer">${actionLabel(a)}</a>${a.page?`<a class="details-link" href="${a.page}">${t('details')}</a>`:`<button class="details-link" data-app="${a.name}" type="button">${alternatives(a).length ? t('both') : t('details')}</button>`}</div></div></article>`).join('');
 }
@@ -141,6 +145,7 @@ function openDetails(a) {
         <div class="platforms">${a.platforms.map(p => `<span>${p === 'Server' ? t('server') : p}</span>`).join('')}</div>
       </div>
     </div>
+    ${costNote(a)}
     ${featureList(a)}
     ${comparison(a)}`;
   if (!$('#details').open) $('#details').showModal();

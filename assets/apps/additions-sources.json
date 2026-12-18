@@ -1,0 +1,459 @@
+{
+  "powertoys": {
+    "source": "https://raw.githubusercontent.com/microsoft/PowerToys/HEAD/doc/images/icons/PowerToys icon/ICO/PowerToys.ico"
+  },
+  "unigetui": {
+    "source": "https://cdnweb.devolutions.net/web/common/logos/img-devolutions-unigetui-icon.svg"
+  },
+  "ditto": {
+    "source": "Publisher icon"
+  },
+  "copyq": {
+    "source": "https://github.com/hluk/CopyQ/raw/master/src/images/icon.ico"
+  },
+  "quicklook": {
+    "source": "https://user-images.githubusercontent.com/1687847/82130498-8c3eac80-97d4-11ea-9e88-372ab9c50295.png"
+  },
+  "g-helper": {
+    "source": "https://raw.githubusercontent.com/seerge/g-helper/HEAD/app/favicon.ico"
+  },
+  "validrive": {
+    "source": "https://www.grc.com/apple-touch-icon.png"
+  },
+  "windhawk": {
+    "source": "https://windhawk.net/favicon.ico"
+  },
+  "lively": {
+    "source": "https://raw.githubusercontent.com/rocksdanister/lively/HEAD/assets/icons/appicon_538.png"
+  },
+  "syncthing": {
+    "source": "https://www.google.com/s2/favicons?domain=syncthing.net&sz=256"
+  },
+  "kopia": {
+    "source": "https://kopia.io/favicons/apple-touch-icon.png"
+  },
+  "restic": {
+    "source": "https://restic.net/apple-touch-icon-144-precomposed.png"
+  },
+  "rescuezilla": {
+    "source": "https://rescuezilla.com/favicon.ico"
+  },
+  "czkawka": {
+    "source": "https://raw.githubusercontent.com/qarmin/czkawka/HEAD/data/icons/com.github.qarmin.czkawka.svg"
+  },
+  "cryptomator": {
+    "source": "https://cryptomator.org/img/logo.svg"
+  },
+  "veracrypt": {
+    "source": "https://raw.githubusercontent.com/veracrypt/VeraCrypt/HEAD/src/Resources/Icons/VeraCrypt-256x256.png"
+  },
+  "winscp": {
+    "source": "https://raw.githubusercontent.com/winscp/winscp/HEAD/deployment/winscpsetup.ico"
+  },
+  "rclone": {
+    "source": "https://cdn.simpleicons.org/rclone"
+  },
+  "testdisk": {
+    "source": "https://www.cgsecurity.org/mw/images/Testdisklogo_clear_100.png"
+  },
+  "photorec": {
+    "source": "https://raw.githubusercontent.com/cgsecurity/testdisk/HEAD/icons/scalable/apps/qphotorec.svg"
+  },
+  "mediainfo": {
+    "source": "https://mediaarea.net/images/2bab224-cb1aee6.png"
+  },
+  "ant-renamer": {
+    "source": "https://www.antp.be/favicon.ico"
+  },
+  "gparted": {
+    "source": "https://raw.githubusercontent.com/PapirusDevelopmentTeam/papirus-icon-theme/master/Papirus/64x64/apps/gparted.svg"
+  },
+  "sumatra-pdf": {
+    "source": "https://raw.githubusercontent.com/sumatrapdfreader/sumatrapdf/HEAD/src/shared/gfx/SumatraPDF-smaller.ico"
+  },
+  "calibre": {
+    "source": "https://calibre-ebook.com/favicon.png"
+  },
+  "okular": {
+    "source": "https://okular.kde.org/images/okular.png"
+  },
+  "readest": {
+    "source": "https://readest.com/icons/favicon.ico"
+  },
+  "libreoffice": {
+    "source": "https://cdn.simpleicons.org/libreoffice"
+  },
+  "super-productivity": {
+    "source": "https://www.google.com/s2/favicons?domain=super-productivity.com&sz=256"
+  },
+  "logseq": {
+    "source": "https://asset.logseq.com/static/img/logo.png"
+  },
+  "bruno": {
+    "source": "https://cdn.simpleicons.org/bruno"
+  },
+  "dbeaver": {
+    "source": "https://cdn.simpleicons.org/dbeaver"
+  },
+  "db-browser-for-sqlite": {
+    "source": "https://sqlitebrowser.org/images/sqlitebrowser.svg"
+  },
+  "github-desktop": {
+    "source": "https://raw.githubusercontent.com/desktop/desktop/HEAD/app/static/logos/prod/icon-logo.ico"
+  },
+  "windows-terminal": {
+    "source": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/images/Square44x44Logo.scale-400.png"
+  },
+  "tabby": {
+    "source": "https://tabby.sh/41c0b2191a91f83bee77.png"
+  },
+  "winmerge": {
+    "source": "https://winmerge.org/engine/images/icon-256x256.png"
+  },
+  "meld": {
+    "source": "https://raw.githubusercontent.com/GNOME/meld/HEAD/data/icons/hicolor/scalable/apps/org.gnome.Meld.svg"
+  },
+  "anki": {
+    "source": "https://apps.ankiweb.net/logo.svg"
+  },
+  "stellarium": {
+    "source": "https://stellarium.org/img/favicon/128x128/stellarium.png"
+  },
+  "kicad": {
+    "source": "https://www.google.com/s2/favicons?domain=www.kicad.org&sz=256"
+  },
+  "freecad": {
+    "source": "https://www.freecad.org/fc.webp"
+  },
+  "orcaslicer": {
+    "source": "https://www.orcaslicer.com/images/OrcaSlicer_gradient_circle.svg"
+  },
+  "geogebra": {
+    "source": "https://raw.githubusercontent.com/PapirusDevelopmentTeam/papirus-icon-theme/master/Papirus/64x64/apps/geogebra.svg"
+  },
+  "homebank": {
+    "source": "https://www.gethomebank.org/img/favicon-96x96.png"
+  },
+  "jamovi": {
+    "source": "https://www.jamovi.org/favicon.svg"
+  },
+  "gimp": {
+    "source": "https://raw.githubusercontent.com/GNOME/gimp/HEAD/docs/Wilber.svg"
+  },
+  "inkscape": {
+    "source": "https://media.inkscape.org/static/images/inkscape-logo.svg"
+  },
+  "darktable": {
+    "source": "https://raw.githubusercontent.com/darktable-org/darktable/HEAD/data/pixmaps/256x256/darktable.png"
+  },
+  "rawtherapee": {
+    "source": "https://raw.githubusercontent.com/RawTherapee/RawTherapee/HEAD/rtdata/icons/hicolor/scalable/apps/rawtherapee.svg"
+  },
+  "digikam": {
+    "source": "https://raw.githubusercontent.com/KDE/digikam/HEAD/core/data/icons/apps/256-apps-digikam.png"
+  },
+  "scribus": {
+    "source": "https://www.scribus.net/wp-content/uploads/2023/07/cropped-g1984-192x192.png"
+  },
+  "imagemagick": {
+    "source": "https://imagemagick.org/image/wand.png"
+  },
+  "caesium": {
+    "source": "https://saerasoft.com/images/logo.png"
+  },
+  "upscayl": {
+    "source": "https://upscayl.org/logo/64x64.png"
+  },
+  "screentogif": {
+    "source": "https://nicke.tech/assets/images/n-tech/icons/favicon.svg"
+  },
+  "umi-ocr": {
+    "source": "https://raw.githubusercontent.com/hiroi-sora/Umi-OCR/HEAD/UmiOCR-data/qt_res/images/icons/umiocr.ico"
+  },
+  "kdenlive": {
+    "source": "https://apps.kde.org/app-icons/org.kde.kdenlive.svg"
+  },
+  "shotcut": {
+    "source": "https://shotcut.org/assets/img/favicon.svg"
+  },
+  "losslesscut": {
+    "source": "https://losslesscut.app/apple-touch-icon.png"
+  },
+  "shutter-encoder": {
+    "source": "https://www.shutterencoder.com/wp-content/uploads/2024/04/logo.png"
+  },
+  "ffmpeg": {
+    "source": "https://ffmpeg.org/img/dascha-ffmpeg-ampere.png"
+  },
+  "mkvtoolnix": {
+    "source": "https://mkvtoolnix.download/images/mkvtoolnix_logo.png"
+  },
+  "subtitle-edit": {
+    "source": "https://www.nikse.dk/favicon.ico"
+  },
+  "aegisub": {
+    "source": "https://aegisub.org/favicon.svg"
+  },
+  "mpv": {
+    "source": "https://mpv.io/images/mpv-logo-128-0baae5aa.png"
+  },
+  "kodi": {
+    "source": "https://kodi.tv/images/kodi-logo.svg"
+  },
+  "jellyfin-desktop": {
+    "source": "https://raw.githubusercontent.com/jellyfin/jellyfin-desktop/HEAD/resources/images/icon.svg"
+  },
+  "musicbrainz-picard": {
+    "source": "https://raw.githubusercontent.com/metabrainz/picard/HEAD/resources/img-src/Picard_logo_icon.svg"
+  },
+  "mp3tag": {
+    "source": "https://www.mp3tag.de/apple-touch-icon.png"
+  },
+  "lmms": {
+    "source": "https://cdn.simpleicons.org/lmms"
+  },
+  "mixxx": {
+    "source": "https://raw.githubusercontent.com/mixxxdj/mixxx/HEAD/res/images/icons/512x512/apps/mixxx.png"
+  },
+  "audacious": {
+    "source": "https://raw.githubusercontent.com/audacious-media-player/audacious/HEAD/images/audacious-256.png"
+  },
+  "equalizer-apo": {
+    "source": "https://a.fsdn.com/con/img/sandiego/svg/originals/sf-icon-orange-no_sf.svg"
+  },
+  "voicemeeter": {
+    "source": "https://vb-audio.com/Voicemeeter/thumbnail_02.gif"
+  },
+  "buzz": {
+    "source": "https://raw.githubusercontent.com/chidiwilliams/buzz/HEAD/share/icons/io.github.chidiwilliams.Buzz.svg"
+  },
+  "handy": {
+    "source": "https://handy.computer/sponsor-images/wordcab.png"
+  },
+  "jan": {
+    "source": "https://www.jan.ai/_next/static/media/logo-jan.db83c5f0.svg"
+  },
+  "lm-studio": {
+    "source": "https://lmstudio.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbionic-logo-dark.441aaef8.png&w=640&q=75"
+  },
+  "ollama": {
+    "source": "https://www.google.com/s2/favicons?domain=ollama.com&sz=256"
+  },
+  "comfyui": {
+    "source": "https://comfy.org/favicon.svg"
+  },
+  "stability-matrix": {
+    "source": "https://lykos.ai/smlogo.svg"
+  },
+  "qbittorrent": {
+    "source": "https://www.qbittorrent.org/favicon.svg"
+  },
+  "transmission": {
+    "source": "https://transmissionbt.com/assets/images/icons/1024.png"
+  },
+  "jdownloader": {
+    "source": "https://jdownloader.org/lib/tpl/arctic/images/favicon.ico"
+  },
+  "fdm": {
+    "source": "https://www.freedownloadmanager.org/images/logo.svg"
+  },
+  "proton-vpn": {
+    "source": "https://vpncdn.protonweb.com/image-transformation/?s=c&image=image/upload/v1776940263/static/logos/mail/mail-badge.svg"
+  },
+  "tailscale": {
+    "source": "https://tailscale.com/favicon.png"
+  },
+  "rss-guard": {
+    "source": "https://raw.githubusercontent.com/martinrotter/rssguard/HEAD/resources/graphics/rssguard.svg"
+  },
+  "playnite": {
+    "source": "https://playnite.link/applogo.png"
+  },
+  "heroic-games-launcher": {
+    "source": "https://cdn.simpleicons.org/heroicgameslauncher"
+  },
+  "lutris": {
+    "source": "https://lutris.net/static/images/logo.png"
+  },
+  "moonlight": {
+    "source": "https://www.google.com/s2/favicons?domain=moonlight-stream.org&sz=256"
+  },
+  "apollo": {
+    "source": "https://raw.githubusercontent.com/ClassicOldSong/Apollo/HEAD/src_assets/common/assets/web/public/images/logo-apollo.svg"
+  },
+  "rectangle": {
+    "source": "https://rectangleapp.com/assets/images/AppIcon-macOS-Default-512@1x.png"
+  },
+  "iina": {
+    "source": "https://iina.io/img/icon.png"
+  },
+  "lulu": {
+    "source": "https://objective-see.org/images/favicon.png"
+  },
+  "pearcleaner": {
+    "source": "https://raw.githubusercontent.com/alienator88/Pearcleaner/HEAD/Pear Resources/Icons/icon_512x512.png"
+  },
+  "keka": {
+    "source": "https://www.google.com/s2/favicons?domain=www.keka.io&sz=256"
+  },
+  "raycast": {
+    "source": "https://www.raycast.com/favicon-production.png"
+  },
+  "fastcopy": {
+    "source": "https://www.google.com/s2/favicons?domain=fastcopy.jp&sz=256"
+  },
+  "dmde": {
+    "source": "https://dmde.com/img/dmdeicon.3.svg"
+  },
+  "r-photo": {
+    "source": "https://www.r-undelete.com/images/rtt.png"
+  },
+  "borgbackup": {
+    "source": "https://cdn.simpleicons.org/borgbackup"
+  },
+  "prusaslicer": {
+    "source": "https://raw.githubusercontent.com/prusa3d/PrusaSlicer/HEAD/resources/icons/PrusaSlicer.svg"
+  },
+  "bambu-studio": {
+    "source": "https://bambulab.com/favicon.png"
+  },
+  "ultimaker-cura": {
+    "source": "https://www.google.com/s2/favicons?domain=ultimaker.com&sz=256"
+  },
+  "kmymoney": {
+    "source": "https://kmymoney.org/assets/aether/media/128x128.svg"
+  },
+  "actual-budget": {
+    "source": "https://cdn.simpleicons.org/actualbudget"
+  },
+  "manager-io": {
+    "source": "Publisher icon"
+  },
+  "frappe-books": {
+    "source": "https://frappe.io/files/frappeio82a788.ico"
+  },
+  "jasp": {
+    "source": "https://www.google.com/s2/favicons?domain=jasp-stats.org&sz=256"
+  },
+  "paint-net": {
+    "source": "https://www.google.com/s2/favicons?domain=www.getpaint.net&sz=256"
+  },
+  "affinity": {
+    "source": "https://static.canva.com/domain-assets/affinity/static/images/android-192x192-2.png"
+  },
+  "xnconvert": {
+    "source": "https://www.xnview.com/ico/apple-touch-icon-144-precomposed.png"
+  },
+  "yt-dlp": {
+    "source": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/HEAD/devscripts/logo.ico"
+  },
+  "flameshot": {
+    "source": "https://raw.githubusercontent.com/flameshot-org/flameshot/HEAD/data/img/app/flameshot.svg"
+  },
+  "exiftool": {
+    "source": "https://exiftool.org/ET-256.png"
+  },
+  "avidemux": {
+    "source": "https://raw.githubusercontent.com/mean00/avidemux2/HEAD/appImage/avidemux.png"
+  },
+  "tenacity": {
+    "source": "https://tenacityaudio.org/images/logo/favicon.svg"
+  },
+  "ardour": {
+    "source": "https://cdn.simpleicons.org/ardour"
+  },
+  "fre-ac": {
+    "source": "https://www.freac.org/favicon.ico"
+  },
+  "stable-diffusion-webui-forge": {
+    "fallback": true,
+    "source": "Text badge"
+  },
+  "gpt4all": {
+    "source": "https://www.google.com/s2/favicons?domain=www.nomic.ai&sz=256"
+  },
+  "open-webui": {
+    "source": "https://raw.githubusercontent.com/open-webui/open-webui/HEAD/static/static/favicon.png"
+  },
+  "mister-download-manager": {
+    "source": "https://misterdownloadmanager.com/assets/apple-touch-icon.png"
+  },
+  "internet-download-manager": {
+    "source": "https://www.google.com/s2/favicons?domain=www.internetdownloadmanager.com&sz=256"
+  },
+  "element": {
+    "source": "https://element.io/assets-32bb636196f91ed59d7a49190e26b42c/5ef25c0d30ee3108da4c25e9/5f0e1775cd41ebe29c04cac1_webclip.png"
+  },
+  "sunshine": {
+    "source": "https://github.com/SunshineStream/Sunshine/raw/master/sunshine.svg"
+  },
+  "retroarch": {
+    "source": "https://cdn.simpleicons.org/retroarch"
+  },
+  "ice": {
+    "source": "https://raw.githubusercontent.com/jordanbaird/Ice/HEAD/Ice/Assets.xcassets/AppIcon.appiconset/icon_512x512.png"
+  },
+  "maccy": {
+    "source": "https://maccy.app/img/maccy/Logo.png"
+  },
+  "alttab": {
+    "source": "https://alt-tab.app/public/apple-touch-icon-1ec9a8a5.png"
+  },
+  "stats": {
+    "source": "https://raw.githubusercontent.com/exelban/stats/v2.11.50/Stats/Supporting%20Files/Assets.xcassets/AppIcon.appiconset/icon_512x512.png"
+  },
+  "mos": {
+    "source": "https://mos.caldis.me/_next/static/media/logo-512.1pf7up_j68acr.png"
+  },
+  "photocraft": {
+    "source": "Publisher icon"
+  },
+  "vectorcraft": {
+    "source": "Publisher icon"
+  },
+  "filmcraft": {
+    "source": "Publisher icon"
+  },
+  "lightcraft": {
+    "source": "Publisher icon"
+  },
+  "pdfcraft": {
+    "source": "Publisher icon"
+  },
+  "effectcraft": {
+    "source": "Publisher icon"
+  },
+  "anicraft": {
+    "source": "Publisher icon"
+  },
+  "designcraft": {
+    "source": "Publisher icon"
+  },
+  "figcraft": {
+    "source": "Publisher icon"
+  },
+  "texturecraft": {
+    "source": "Publisher icon"
+  },
+  "materialcraft": {
+    "source": "Publisher icon"
+  },
+  "soundcraft": {
+    "source": "Publisher icon"
+  },
+  "wordcraft": {
+    "source": "Publisher icon"
+  },
+  "deckcraft": {
+    "source": "Publisher icon"
+  },
+  "cadcraft": {
+    "source": "Publisher icon"
+  },
+  "gridcraft": {
+    "source": "Publisher icon"
+  },
+  "craft-anything": {
+    "source": "Publisher icon"
+  }
+}

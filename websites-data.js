@@ -760,6 +760,12 @@ const categories = [
           {
             "name": "Cymath",
             "url": "https://www.cymath.com/"
+          },
+          {
+            "name": "Desmos",
+            "url": "https://www.desmos.com/calculator",
+            "en": "Graph equations, tables and sliders directly in the browser.",
+            "ar": "ارسم المعادلات والجداول وأشرطة القيم مباشرة في المتصفح."
           }
         ]
       },
