@@ -28,9 +28,11 @@ function filterSites() {
   grid.setAttribute('aria-pressed', String(!!browsing));
   list.setAttribute('aria-pressed', String(!browsing));
   if (overview) {
-    tiles.innerHTML = categories.map(c => `<a href="#browse/${slug(c.en)}" style="--tone:${c.color}">
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${c.icon}"/></svg>
-      <h2>${c[lang]}</h2><p>${c.summary[lang]}</p></a>`).join('');
+    tiles.innerHTML = categories.map((c, i) => `
+      <a href="#browse/${slug(c.en)}">
+        <span aria-hidden="true">${String(i+1).padStart(2,'0')}</span>
+        <div><h2>${c[lang]}</h2><bdi dir="ltr">${c.preview}</bdi></div>
+      </a>`).join('');
     document.querySelector('#results').replaceChildren();
     return;
   }

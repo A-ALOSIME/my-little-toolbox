@@ -36,12 +36,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#79c8bb",
-    "icon": "M5 6h14v12H5z M12 3v3 M9 11v2 M15 11v2 M2 10v4 M22 10v4",
-    "summary": {
-      "en": "ChatGPT, Claude, Gemini, Qwen, DeepSeek and Perplexity.",
-      "ar": "ChatGPT وClaude وGemini وQwen وDeepSeek وPerplexity."
-    }
+    "preview": "ChatGPT, Claude, Gemini"
   },
   {
     "en": "Shopping",
@@ -101,6 +96,18 @@ const categories = [
             "url": "https://goldentech.com.sa/ar/",
             "en": "Price individual parts locally before deciding whether to import them.",
             "ar": "قارن أسعار القطع محليًا قبل قرار الاستيراد."
+          },
+          {
+            "name": "Cazasouq",
+            "url": "https://www.cazasouq.com/",
+            "en": "Compare gaming PCs and peripherals. Check the exact parts included in each bundle.",
+            "ar": "قارن أجهزة الألعاب وملحقاتها وراجع القطع المشمولة في كل عرض."
+          },
+          {
+            "name": "Gear-up.me",
+            "url": "https://gear-up.me/",
+            "en": "Compare UAE component prices. Include shipping and local warranty coverage in the comparison.",
+            "ar": "قارن أسعار القطع في الإمارات مع احتساب الشحن ومراعاة تغطية الضمان المحلي."
           }
         ]
       },
@@ -153,12 +160,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#efb479",
-    "icon": "M4 8h16l1 13H3z M8 10V6a4 4 0 0 1 8 0v4",
-    "summary": {
-      "en": "Browse marketplaces, compare prices and track deliveries.",
-      "ar": "تسوّق وقارن الأسعار وتتبّع شحناتك."
-    }
+    "preview": "Amazon.sa, Etsy, Newegg"
   },
   {
     "en": "PC hardware",
@@ -249,12 +251,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#90baff",
-    "icon": "M3 4h18v13H3z M12 17v3 M8 21h8",
-    "summary": {
-      "en": "Plan a build, compare components or find a repair guide.",
-      "ar": "خطط لتجميعتك وقارن القطع وابحث عن أدلة الإصلاح."
-    }
+    "preview": "PCPartPicker, iFixit, RTINGS"
   },
   {
     "en": "Internet & privacy",
@@ -287,6 +284,12 @@ const categories = [
             "url": "https://downdetector.com/",
             "en": "Look for a spike in reports before resetting your router. Reports can rise before a provider confirms an outage.",
             "ar": "راقب ارتفاع البلاغات قبل إعادة ضبط الراوتر. قد تسبق البلاغات تأكيد الشركة للعطل."
+          },
+          {
+            "name": "Traceroute Online",
+            "url": "https://traceroute-online.com/",
+            "en": "See the route from a remote test location to a website. Your own connection may take a different path.",
+            "ar": "شاهد مسار الاتصال من موقع اختبار خارجي إلى موقع ويب. قد يختلف المسار عن اتصالك المحلي."
           }
         ]
       },
@@ -345,12 +348,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#f88899",
-    "icon": "M12 2l9 4v6q0 6-9 10-9-4-9-10V6z M8 12l3 3 5-6",
-    "summary": {
-      "en": "Test your connection, check outages and scan files.",
-      "ar": "اختبر اتصالك وتابع الأعطال وافحص الملفات."
-    }
+    "preview": "Speedtest, Downdetector, VirusTotal"
   },
   {
     "en": "Software & files",
@@ -441,12 +439,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#cfabff",
-    "icon": "M2 6h8l2 3h10v11H2z M2 10h20",
-    "summary": {
-      "en": "Set up Windows, convert files and edit PDFs.",
-      "ar": "جهّز ويندوز وحوّل الملفات وعدّل مستندات PDF."
-    }
+    "preview": "Ninite, IT-Tools, PDF24"
   },
   {
     "en": "Design & photography",
@@ -497,6 +490,12 @@ const categories = [
             "url": "https://tinypng.com/",
             "en": "Compress finished images for a website. Keep the originals for later edits.",
             "ar": "اضغط الصور النهائية للموقع واحتفظ بالنسخ الأصلية للتعديل لاحقًا."
+          },
+          {
+            "name": "Magic Eraser",
+            "url": "https://magicstudio.com/magiceraser/",
+            "en": "Paint over a distraction in a photo. Try a smaller brush when an object touches the subject.",
+            "ar": "مرّر الفرشاة فوق العنصر المراد إزالته من الصورة. صغّر الفرشاة قرب حواف العنصر الرئيسي."
           }
         ]
       },
@@ -521,6 +520,12 @@ const categories = [
             "url": "https://auto.creavite.co/",
             "en": "Make an animated profile banner from a template. Customization depends on the chosen design.",
             "ar": "أنشئ غلافًا متحركًا لملفك بقالب جاهز. خيارات التعديل تعتمد على القالب."
+          },
+          {
+            "name": "Jitter",
+            "url": "https://jitter.video/",
+            "en": "Animate text and interface elements on a timeline for short motion graphics.",
+            "ar": "حرّك النصوص وعناصر الواجهة على خط زمني لتصميم مقاطع قصيرة."
           }
         ]
       },
@@ -603,12 +608,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#e59bc8",
-    "icon": "M3 4h18v16H3z M3 17l6-6 5 5 3-3 4 4 M16 8h.1",
-    "summary": {
-      "en": "Edit photos, find fonts and collect design assets.",
-      "ar": "حرّر الصور واختر الخطوط وابحث عن عناصر التصميم."
-    }
+    "preview": "Pixlr, Google Fonts, Jitter"
   },
   {
     "en": "Education",
@@ -765,12 +765,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#8ed6aa",
-    "icon": "M2 9l10-5 10 5-10 5z M6 12v5q6 5 12 0v-5 M22 9v8",
-    "summary": {
-      "en": "Find courses, practice coding and work through math problems.",
-      "ar": "اكتشف الدورات وتدرّب على البرمجة وحل مسائل الرياضيات."
-    }
+    "preview": "Coursera, Khan Academy, Udemy"
   },
   {
     "en": "Writing & languages",
@@ -867,12 +862,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#f6c572",
-    "icon": "M4 16L17 3l4 4-13 13H4z M14 6l4 4 M13 21h8",
-    "summary": {
-      "en": "Translate text, improve a draft or practice typing.",
-      "ar": "ترجم النصوص وراجع كتاباتك وتدرّب على الطباعة."
-    }
+    "preview": "Grammarly, QuillBot, Duolingo"
   },
   {
     "en": "Gaming",
@@ -899,6 +889,12 @@ const categories = [
             "url": "https://howlongtobeat.com/",
             "en": "Compare main-story and completionist times when deciding what fits your weekend. Estimates come from players.",
             "ar": "قارن مدة القصة بمدة الإكمال الكامل لاختيار لعبة تناسب الإجازة. الأوقات تقديرات اللاعبين."
+          },
+          {
+            "name": "Tracker Network",
+            "url": "https://tracker.gg/",
+            "en": "Review match history and player statistics for supported games such as Valorant.",
+            "ar": "راجع نتائج المباريات وإحصاءات اللاعبين في الألعاب المدعومة مثل فالورانت."
           }
         ]
       },
@@ -945,12 +941,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#55d4eb",
-    "icon": "M7 6h10q3 0 4 6l1 6q-1 4-6-2H8q-5 6-6 2l1-6q1-6 4-6 M6 11h4 M8 9v4 M15 12h.1 M18 10h.1",
-    "summary": {
-      "en": "Check deals, playtimes and system requirements.",
-      "ar": "تابع العروض ومدة اللعب ومتطلبات التشغيل."
-    }
+    "preview": "SteamDB, Tracker Network, HowLongToBeat"
   },
   {
     "en": "Movies & reading",
@@ -975,8 +966,8 @@ const categories = [
         ]
       },
       {
-        "en": "Anime & manga",
-        "ar": "الأنمي والمانغا",
+        "en": "Anime",
+        "ar": "الأنمي",
         "sites": [
           {
             "name": "Crunchyroll",
@@ -991,10 +982,37 @@ const categories = [
             "ar": "تعرف على حلقة الأنمي من لقطة شاشة. القص والتعديل قد يقللان دقة المطابقة."
           },
           {
+            "name": "AnimeMurry",
+            "url": "https://animemurry.com/",
+            "en": "Find condensed anime episodes in Arabic. Check the episode range to avoid spoilers.",
+            "ar": "ابحث عن حلقات الأنمي المختصرة بالعربية. راجع نطاق الحلقات لتجنب حرق الأحداث."
+          }
+        ]
+      },
+      {
+        "en": "Manga",
+        "ar": "المانجا",
+        "sites": [
+          {
             "name": "MANGA Plus",
             "url": "https://mangaplus.shueisha.co.jp/",
             "en": "Read new chapters directly from Shueisha. Access to older chapters varies by series.",
-            "ar": "اقرأ الفصول الجديدة من الناشر مباشرة. يختلف توفر الفصول القديمة حسب السلسلة."
+            "ar": "اقرأ الفصول الجديدة من الناشر مباشرة. يختلف توفر الفصول القديمة حسب السلسلة.",
+            "aliases": "مانجا بلس مانغا بلس مانقا بلس"
+          },
+          {
+            "name": "MangaLek",
+            "url": "https://mangaleknet.com/",
+            "en": "Browse Arabic fan translations by series. Chapter availability and translation quality vary.",
+            "ar": "تصفّح ترجمات القرّاء العربية حسب السلسلة. يختلف توفر الفصول وجودة الترجمة.",
+            "aliases": "مانجا ليك مانغا ليك مانقا ليك LekManga"
+          },
+          {
+            "name": "Manga Arabia",
+            "url": "https://www.mangaarabia.com/ar",
+            "en": "Discover Saudi and Arabic manga, featured stories and magazine editions.",
+            "ar": "اكتشف أعمال المانجا السعودية والعربية والقصص المختارة وأعداد المجلة.",
+            "aliases": "مانجا العربية مانغا العربية مانقا العربية"
           }
         ]
       },
@@ -1023,12 +1041,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#91acff",
-    "icon": "M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14",
-    "summary": {
-      "en": "Find where to watch a film or pick your next book or manga.",
-      "ar": "اعرف أين تشاهد فيلمًا واختر كتابك أو المانغا التالية."
-    }
+    "preview": "JustWatch, MangaLek, Open Library"
   },
   {
     "en": "Audio",
@@ -1071,12 +1084,7 @@ const categories = [
         ]
       }
     ],
-    "color": "#a29bff",
-    "icon": "M9 17V6l11-3v12 M9 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M20 15a3 3 0 1 1-6 0 3 3 0 1 1 6 0",
-    "summary": {
-      "en": "Tune into live radio, mix sounds or record music.",
-      "ar": "استمع للإذاعة وامزج الأصوات وسجّل الموسيقى."
-    }
+    "preview": "Radio Garden, myNoise, Soundation"
   },
   {
     "en": "Personalization",
@@ -1121,16 +1129,23 @@ const categories = [
             "url": "https://gruvbox-wallpapers.pages.dev/",
             "en": "Choose images matched to a warm, muted desktop color palette.",
             "ar": "اختر خلفيات بألوان دافئة وهادئة متناسقة مع سطح المكتب."
+          },
+          {
+            "name": "Minimalistic Wallpapers",
+            "url": "https://github.com/DenverCoder1/minimalistic-wallpaper-collection",
+            "en": "Browse minimalist desktop backgrounds by thumbnail and download individual images.",
+            "ar": "تصفّح الخلفيات البسيطة من الصور المصغّرة ونزّل الصور التي تعجبك."
+          },
+          {
+            "name": "Cozywalls",
+            "url": "https://github.com/leanghok120/cozywalls",
+            "en": "Browse a curated collection of cozy illustrations and atmospheric landscapes.",
+            "ar": "تصفّح مجموعة مختارة من الرسوم الهادئة والمناظر الطبيعية."
           }
         ]
       }
     ],
-    "color": "#ee9a79",
-    "icon": "M3 6h7m4 0h7M3 18h12m4 0h2M10 3h4v6h-4zM15 15h4v6h-4z",
-    "summary": {
-      "en": "Customize your desktop and browse wallpapers.",
-      "ar": "خصّص سطح المكتب واستعرض الخلفيات."
-    }
+    "preview": "Wallhaven, Cozywalls, Spicetify"
   },
   {
     "en": "Everyday life",
@@ -1179,11 +1194,6 @@ const categories = [
         ]
       }
     ],
-    "color": "#cbd879",
-    "icon": "M3 11l9-8 9 8 M5 10v11h14V10 M10 21v-7h4v7",
-    "summary": {
-      "en": "Plan meals, workouts and trips or look up car problems.",
-      "ar": "خطط لوجباتك وتمارينك ورحلاتك وابحث عن حلول لأعطال السيارة."
-    }
+    "preview": "SuperCook, DAREBEE, Rome2Rio"
   }
 ];
