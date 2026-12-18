@@ -32,7 +32,7 @@ function filterSites() {
     tiles.innerHTML = categories.map((c, i) => `
       <a href="#browse/${slug(c.en)}">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="${categoryIcons[i]}"/></svg>
-        <div><h2>${c[lang]}</h2><bdi dir="ltr">${c.preview}</bdi></div>
+        <h2>${c[lang]}</h2>
       </a>`).join('');
     document.querySelector('#results').replaceChildren();
     return;

@@ -35,8 +35,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "ChatGPT, Claude, Gemini"
+    ]
   },
   {
     "en": "Shopping",
@@ -162,8 +161,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "Amazon.sa, Etsy, Newegg"
+    ]
   },
   {
     "en": "PC hardware",
@@ -247,8 +245,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "PCPartPicker, iFixit, RTINGS"
+    ]
   },
   {
     "en": "Internet & privacy",
@@ -362,8 +359,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "Speedtest, Downdetector, VirusTotal"
+    ]
   },
   {
     "en": "Software & files",
@@ -477,8 +473,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "Ninite, IT-Tools, PDF24"
+    ]
   },
   {
     "en": "Design & photography",
@@ -668,8 +663,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "Pixlr, Google Fonts, Jitter"
+    ]
   },
   {
     "en": "Education",
@@ -787,8 +781,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "Coursera, Khan Academy, Udemy"
+    ]
   },
   {
     "en": "Writing & languages",
@@ -884,8 +877,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "Grammarly, QuillBot, Duolingo"
+    ]
   },
   {
     "en": "Gaming",
@@ -976,8 +968,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "SteamDB, Tracker Network, HowLongToBeat"
+    ]
   },
   {
     "en": "Movies & reading",
@@ -1131,8 +1122,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "JustWatch, MangaLek, Open Library"
+    ]
   },
   {
     "en": "Audio",
@@ -1174,8 +1164,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "Radio Garden, myNoise, Soundation"
+    ]
   },
   {
     "en": "Personalization",
@@ -1235,8 +1224,7 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "Wallhaven, Cozywalls, Spicetify"
+    ]
   },
   {
     "en": "Everyday life",
@@ -1284,7 +1272,6 @@ const categories = [
           }
         ]
       }
-    ],
-    "preview": "SuperCook, DAREBEE, Rome2Rio"
+    ]
   }
 ];
