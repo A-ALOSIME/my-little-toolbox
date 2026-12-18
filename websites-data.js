@@ -1050,21 +1050,11 @@ const categories = [
         "sites": [
           {
             "name": "JustWatch",
-            "url": "https://www.justwatch.com/sa",
-            "en": "Choose Saudi Arabia and filter by your subscriptions. Confirm availability in the streaming app before paying.",
-            "ar": "اختر السعودية وحدد اشتراكاتك. تأكد من توفر الفيلم في تطبيق البث قبل الدفع."
+            "url": "https://www.justwatch.com/sa"
           },
           {
             "name": "IMDb",
-            "url": "https://www.imdb.com/",
-            "en": "Check cast, episode order and audience ratings. Use JustWatch for local availability.",
-            "ar": "راجع الممثلين وترتيب الحلقات وتقييم الجمهور. استخدم JustWatch لمعرفة التوفر محليًا."
-          },
-          {
-            "name": "meWATCH",
-            "url": "https://www.mewatch.sg/",
-            "en": "Browse Singaporean drama and live channels. Some programs are region-restricted.",
-            "ar": "تصفح الدراما السنغافورية والقنوات المباشرة. بعض البرامج مقيدة جغرافيًا."
+            "url": "https://www.imdb.com/"
           },
           {
             "name": "FaselHD",
