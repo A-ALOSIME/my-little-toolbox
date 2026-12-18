@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Websites — My Little Toolbox</title>
+<link rel="stylesheet" href="styles.css?v=15">
+<script defer src="websites-data.js"></script>
+<script defer src="websites.js"></script>
+<script defer src="scrollbar.js?v=1"></script>
+<style>
+.directory{display:grid;grid-template-columns:clamp(230px,21vw,330px) minmax(0,1fr);gap:5vw;padding-block:38px}
+.directory aside{position:sticky;top:24px;max-height:90vh;overflow:auto;align-self:start}
+.directory .search{width:100%;margin-bottom:16px}
+#links a{display:block;padding:7px 12px;border-inline-start:2px solid #383838;color:#bebeba}
+#links a:hover,#links a:focus{background:#242526;color:white;border-color:#c8b99f}
+#results section{scroll-margin-top:30px;padding-bottom:42px}
+#results section+section{border-top:1px solid #393939;padding-top:36px}
+#results h2{font-size:clamp(24px,2vw,34px);margin:0 0 22px}
+#results h2 small{color:#c8b99f;font-size:.65em;margin-inline-end:14px}
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.sites a{padding:22px;background:#232426;border-radius:7px;display:block;overflow-wrap:anywhere}
+.sites a:hover,.sites a:focus-visible{background:#2b2c2e}
+.sites strong{display:flex;justify-content:space-between;gap:10px;font-size:21px}
+.sites strong span{color:#c8b99f}
+.sites p{margin:12px 0 0;color:#d3d3cf;line-height:1.7}
+#jump{display:none}
+.directory .search{position:sticky;top:0;background:#232426}
+@media(max-width:800px){.directory{display:block;padding-top:20px}.directory aside{position:static;margin-bottom:24px}#links{display:none}#jump{display:block;width:100%;background:#232426;color:inherit;border:1px solid #474747;border-radius:5px;font:inherit;padding:10px}.directory aside{position:sticky;top:0;background:#171819;padding-block:8px}.directory .search{margin-bottom:6px}#results section{scroll-margin-top:130px}}
+</style>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">My Little Toolbox</a><nav class="site-nav"><a href="index.html">التطبيقات</a><a href="windows.html">إعدادات ويندوز</a><a href="websites.html" aria-current="page">المواقع</a></nav><button id="language" class="language">English</button></header>
+<main class="wrap">
+<section class="intro"><h1>المواقع</h1></section>
+<div class="directory"><aside><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search"></label><select id="jump"></select><nav id="links"></nav></aside>
+<div id="results"></div></div>
+</main></body></html>
