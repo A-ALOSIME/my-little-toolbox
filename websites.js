@@ -14,19 +14,26 @@ function filterSites() {
   const prompt = lang === 'ar' ? 'انتقل إلى تصنيف' : 'Jump to category';
   jump.setAttribute('aria-label', prompt);
   jump.replaceChildren(new Option(prompt, ''));
-  [...categories].sort((a,b) => a[lang].localeCompare(b[lang],lang)).forEach(group => {
-    const matches = group.sites.filter(site => {
-      const words = [group.en,group.ar,site.name,new URL(site.url).hostname,site.en,site.ar].map(normalize);
-      return terms.every(term => words.some(word => word.includes(term)));
-    });
-    if (!matches.length) return;
-    const id = group.en.toLowerCase().replace(/[^a-z]+/g,'-');
-    jump.add(new Option(group[lang], id));
-    const index = links.length;
-    links.push(`<a href="#${id}">${group[lang]}</a>`);
-    const cards = matches.map(site => `<a href="${site.url}" target="_blank" rel="noopener noreferrer">
-      <strong><bdi>${site.name}</bdi></strong><p>${site[lang]}</p></a>`);
-    sections.push(`<section id="${id}"><h2><small>${String(index+1).padStart(2,'0')}</small>${group[lang]}</h2><div class="sites">${cards.join('')}</div></section>`);
+  const slug = label => label.toLowerCase().replace(/[^a-z]+/g,'-');
+  categories.forEach(category => {
+    const id = slug(category.en);
+    const groups = [];
+    for (const group of category.groups) {
+      const matches = group.sites.filter(site => {
+        const words = [category.en, category.ar, group.en, group.ar, site.name, site.aliases || '',
+          new URL(site.url).hostname, site.en, site.ar].map(normalize);
+        return terms.every(term => words.some(word => word.includes(term)));
+      });
+      if (!matches.length) continue;
+      const cards = matches.map(site => `<a href="${site.url}" target="_blank" rel="noopener noreferrer">
+        <strong><bdi>${site.name}</bdi></strong><p>${site[lang]}</p></a>`);
+      groups.push(`<h3 id="${slug(group.en)}">${group[lang]}</h3><div class="sites">${cards.join('')}</div>`);
+    }
+    if (!groups.length) return;
+    jump.add(new Option(category[lang], id));
+    const number = String(links.length + 1).padStart(2,'0');
+    links.push(`<a href="#${id}">${category[lang]}</a>`);
+    sections.push(`<section id="${id}"><h2><small>${number}</small>${category[lang]}</h2>${groups.join('')}</section>`);
   });
   jump.disabled = !links.length;
   document.querySelector('#links').scrollTop = 0;
