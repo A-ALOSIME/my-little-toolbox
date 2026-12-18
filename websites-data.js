@@ -75,51 +75,35 @@ const categories = [
         "sites": [
           {
             "name": "Jarir",
-            "url": "https://www.jarir.com/sa-en/",
-            "en": "Check laptop variants and local branch availability using the exact model number.",
-            "ar": "قارن إصدارات اللابتوب وتوفرها في الفروع برقم الطراز الدقيق."
+            "url": "https://www.jarir.com/sa-en/"
           },
           {
             "name": "eXtra",
-            "url": "https://www.extra.com/en-sa/",
-            "en": "Compare electronics with appliances and check delivery or installation options by city.",
-            "ar": "قارن الأجهزة الإلكترونية والمنزلية وراجع التوصيل والتركيب حسب المدينة."
+            "url": "https://www.extra.com/en-sa/"
           },
           {
             "name": "Infiniarc",
-            "url": "https://www.infiniarc.com/en",
-            "en": "Compare prebuilt PCs. Check the exact motherboard and power supply in each configuration.",
-            "ar": "قارن التجميعات الجاهزة وراجع طراز اللوحة ومزود الطاقة في كل تجميعة."
+            "url": "https://www.infiniarc.com/en"
           },
           {
             "name": "Golden Tech",
-            "url": "https://goldentech.com.sa/ar/",
-            "en": "Price individual parts locally before deciding whether to import them.",
-            "ar": "قارن أسعار القطع محليًا قبل قرار الاستيراد."
+            "url": "https://goldentech.com.sa/ar/"
           },
           {
             "name": "Cazasouq",
-            "url": "https://www.cazasouq.com/",
-            "en": "Compare gaming PCs and peripherals. Check the exact parts included in each bundle.",
-            "ar": "قارن أجهزة الألعاب وملحقاتها وراجع القطع المشمولة في كل عرض."
+            "url": "https://www.cazasouq.com/"
           },
           {
             "name": "Gear-up.me",
-            "url": "https://gear-up.me/",
-            "en": "Compare UAE component prices. Include shipping and local warranty coverage in the comparison.",
-            "ar": "قارن أسعار القطع في الإمارات مع احتساب الشحن ومراعاة تغطية الضمان المحلي."
+            "url": "https://gear-up.me/"
           },
           {
             "name": "PCD",
-            "url": "https://pcd.com.sa/",
-            "en": "Compare local PC bundles and individual components. The site rate-limited the availability check.",
-            "ar": "قارن تجميعات الحاسب والقطع محليًا. حدّ الموقع من طلبات فحص التوفر."
+            "url": "https://pcd.com.sa/"
           },
           {
             "name": "Mokab",
             "url": "https://mokab.com/",
-            "en": "A store from your saved bookmarks. Review current stock and delivery terms on the site.",
-            "ar": "متجر من إشاراتك المحفوظة. راجع المخزون الحالي وشروط التوصيل في الموقع.",
             "status": {
               "en": "Access not verified",
               "ar": "لم يُتحقق من الوصول"
@@ -172,6 +156,13 @@ const categories = [
             "url": "https://www.dhl.com/sa-en/home/tracking.html",
             "en": "Check international DHL shipments and transit events.",
             "ar": "تتبّع شحنات دي إتش إل الدولية ومحطات العبور."
+          },
+          {
+            "name": "ParcelsApp",
+            "url": "https://parcelsapp.com/",
+            "en": "Track packages from different carriers in one place using the tracking number.",
+            "ar": "تتبّع شحنات شركات مختلفة في مكان واحد برقم التتبع.",
+            "aliases": "بارسلز تتبع الشحنات"
           }
         ]
       }
@@ -248,21 +239,15 @@ const categories = [
         "sites": [
           {
             "name": "VideoCardz",
-            "url": "https://videocardz.com/",
-            "en": "Follow GPU announcements and leaks. Distinguish rumors from manufacturer specifications.",
-            "ar": "تابع إعلانات البطاقات الرسومية وتسريباتها وميّز الشائعات عن مواصفات المصنّع."
+            "url": "https://videocardz.com/"
           },
           {
             "name": "Hackaday",
-            "url": "https://hackaday.com/",
-            "en": "Browse electronics builds with photos and project logs.",
-            "ar": "تصفح مشاريع الإلكترونيات بالصور وسجلات التنفيذ."
+            "url": "https://hackaday.com/"
           },
           {
             "name": "BleepingComputer",
-            "url": "https://www.bleepingcomputer.com/",
-            "en": "Follow Windows update issues and service incidents. Match reports to your version.",
-            "ar": "تابع مشاكل تحديثات ويندوز وأعطال الخدمات وطابق التقارير مع إصدارك."
+            "url": "https://www.bleepingcomputer.com/"
           }
         ]
       }
@@ -700,21 +685,15 @@ const categories = [
         "sites": [
           {
             "name": "Coursera",
-            "url": "https://www.coursera.org/courses",
-            "en": "Follow university or industry course sequences. Check which assessments and certificates require payment.",
-            "ar": "اتبع مسارات جامعية أو مهنية وتحقق من الاختبارات والشهادات المدفوعة."
+            "url": "https://www.coursera.org/courses"
           },
           {
             "name": "edX",
-            "url": "https://www.edx.org/",
-            "en": "Compare university syllabi and audit eligible courses. Free access can expire.",
-            "ar": "قارن مناهج الجامعات وادرس المقررات المتاحة مجانًا. قد ينتهي الوصول المجاني."
+            "url": "https://www.edx.org/"
           },
           {
             "name": "Udemy",
-            "url": "https://www.udemy.com/",
-            "en": "Choose a single hands-on course by instructor. Preview lessons and check the last update.",
-            "ar": "اختر دورة عملية لمعلم محدد وشاهد المعاينة وتاريخ آخر تحديث."
+            "url": "https://www.udemy.com/"
           }
         ]
       },
@@ -724,21 +703,15 @@ const categories = [
         "sites": [
           {
             "name": "Udacity",
-            "url": "https://www.udacity.com/",
-            "en": "Choose a technical program built around projects. Compare fees with the time you can commit.",
-            "ar": "اختر برنامجًا تقنيًا قائمًا على مشاريع وقارن الرسوم بالوقت المتاح لك."
+            "url": "https://www.udacity.com/"
           },
           {
             "name": "Alison",
-            "url": "https://alison.com/",
-            "en": "Study a workplace skill for free. A printed or digital certificate can cost extra.",
-            "ar": "ادرس مهارة مهنية مجانًا. قد تدفع للحصول على شهادة رقمية أو مطبوعة."
+            "url": "https://alison.com/"
           },
           {
             "name": "HubSpot Academy",
-            "url": "https://academy.hubspot.com/",
-            "en": "Learn marketing, sales and CRM through short lessons. Some exercises use HubSpot products.",
-            "ar": "تعلم التسويق والمبيعات وإدارة العملاء بدروس قصيرة. بعض التمارين تستخدم منتجات هب سبوت."
+            "url": "https://academy.hubspot.com/"
           }
         ]
       },
@@ -748,21 +721,15 @@ const categories = [
         "sites": [
           {
             "name": "Codecademy",
-            "url": "https://www.codecademy.com/learn",
-            "en": "Write code beside each lesson and get feedback. Some projects and quizzes are paid.",
-            "ar": "اكتب الكود بجانب الدرس واحصل على تقييم. بعض المشاريع والاختبارات مدفوعة."
+            "url": "https://www.codecademy.com/learn"
           },
           {
             "name": "Sololearn",
-            "url": "https://www.sololearn.com/",
-            "en": "Practice short coding challenges on a phone. Build larger projects in a separate editor.",
-            "ar": "حل تحديات قصيرة على الهاتف ونفّذ المشاريع الأكبر في محرر مستقل."
+            "url": "https://www.sololearn.com/"
           },
           {
             "name": "GeeksforGeeks",
-            "url": "https://www.geeksforgeeks.org/",
-            "en": "Look up data structures with examples in several languages. Cross-check edge cases.",
-            "ar": "راجع هياكل البيانات بأمثلة بلغات متعددة واختبر الحالات الخاصة."
+            "url": "https://www.geeksforgeeks.org/"
           }
         ]
       },
@@ -772,21 +739,15 @@ const categories = [
         "sites": [
           {
             "name": "YouLearn",
-            "url": "https://app.youlearn.ai/",
-            "en": "Turn lecture material into quizzes. Check unexpected answers against the lecture.",
-            "ar": "حوّل المحاضرات إلى اختبارات وراجع الإجابات غير المتوقعة مع المحاضرة."
+            "url": "https://app.youlearn.ai/"
           },
           {
             "name": "Brainly",
-            "url": "https://brainly.com/",
-            "en": "Look up how other students approached a question. Community answers vary in quality.",
-            "ar": "راجع طرق حل الطلاب الآخرين. جودة الإجابات متفاوتة."
+            "url": "https://brainly.com/"
           },
           {
             "name": "Gemini Notebook (NotebookLM)",
-            "url": "https://notebook.google.com/",
-            "en": "Ask questions about your selected sources and open citations to check the answers.",
-            "ar": "اسأل عن مصادرك المحددة وافتح الاستشهادات للتحقق من الإجابات."
+            "url": "https://notebook.google.com/"
           }
         ]
       },
@@ -796,27 +757,19 @@ const categories = [
         "sites": [
           {
             "name": "Khan Academy",
-            "url": "https://www.khanacademy.org/",
-            "en": "Learn a topic through lessons and practice questions before moving on.",
-            "ar": "افهم الموضوع بالدروس والأسئلة التدريبية قبل الانتقال إلى الدرس التالي."
+            "url": "https://www.khanacademy.org/"
           },
           {
             "name": "WolframAlpha",
-            "url": "https://www.wolframalpha.com/",
-            "en": "Check an equation or plot a function. Some step-by-step explanations require a paid plan.",
-            "ar": "تحقق من معادلة أو ارسم دالة. بعض الحلول التفصيلية تتطلب اشتراكًا."
+            "url": "https://www.wolframalpha.com/"
           },
           {
             "name": "Mathway",
-            "url": "https://www.mathway.com/Algebra",
-            "en": "Select the problem type and enter the expression. Detailed steps can require Premium.",
-            "ar": "اختر نوع المسألة وأدخل التعبير. قد تتطلب الخطوات التفصيلية اشتراكًا."
+            "url": "https://www.mathway.com/Algebra"
           },
           {
             "name": "Cymath",
-            "url": "https://www.cymath.com/",
-            "en": "Follow algebra steps and try similar practice problems. Coverage is narrower than WolframAlpha.",
-            "ar": "تابع خطوات الجبر وجرّب مسائل مشابهة. نطاق المواضيع أضيق من ولفرام."
+            "url": "https://www.cymath.com/"
           }
         ]
       },
@@ -826,21 +779,15 @@ const categories = [
         "sites": [
           {
             "name": "HowStuffWorks",
-            "url": "https://www.howstuffworks.com/",
-            "en": "Read an illustrated explanation of how an everyday device or process works.",
-            "ar": "اقرأ شرحًا مصوّرًا لكيفية عمل جهاز أو عملية يومية."
+            "url": "https://www.howstuffworks.com/"
           },
           {
             "name": "Open Culture",
-            "url": "https://www.openculture.com/",
-            "en": "Find curated lectures, films and audiobooks. Availability depends on the external host.",
-            "ar": "اكتشف محاضرات وأفلامًا وكتبًا صوتية مختارة. التوفر يعتمد على الموقع المستضيف."
+            "url": "https://www.openculture.com/"
           },
           {
             "name": "Highbrow",
-            "url": "https://gohighbrow.com/",
-            "en": "Try short lessons delivered by email. Check subscription terms before enrolling.",
-            "ar": "جرّب دروسًا قصيرة تصلك بالبريد وراجع شروط الاشتراك قبل التسجيل."
+            "url": "https://gohighbrow.com/"
           }
         ]
       }
