@@ -87,27 +87,6 @@ function comparison(a) {
     </div></section>`;
 }
 
-function renderTopics() {
-  const keys = Object.keys(topics).filter(key => apps.some(a =>
-    a.topic === key && a.category === category && onPlatform(a)));
-  if (!keys.includes(topic)) topic = 'all';
-  const bar = $('#topics');
-  bar.hidden = keys.length < 2;
-  bar.setAttribute('role', 'group');
-  bar.setAttribute('aria-label', t('sub'));
-  bar.innerHTML = bar.hidden ? '' : ['all', ...keys].map(key =>
-    `<button type="button" data-topic="${key}" aria-pressed="${topic === key}">${key === 'all' ? t('all') : topics[key][language]}</button>`
-  ).join('');
-}
-
-$('#topics').addEventListener('click', e => {
-  const button = e.target.closest('[data-topic]');
-  if (!button) return;
-  topic = button.dataset.topic;
-  render();
-  $('#topics [aria-pressed=true]').focus({preventScroll:true});
-});
-
 function render(){document.documentElement.lang=language;
   document.documentElement.dir=language==='ar'?'rtl':'ltr';
   document.querySelectorAll('[data-i18n]').forEach(el=>el.innerHTML=t(el.dataset.i18n));
@@ -116,9 +95,7 @@ function render(){document.documentElement.lang=language;
   $('#search').placeholder=t('search');
   $('#search').setAttribute('aria-label',t('search'));
   $('#close').setAttribute('aria-label',t('close'));
-  $('#categories').setAttribute('aria-label',language==='ar'?'التصنيفات':'Categories');
-  $('#categories').innerHTML=categories.map(c=>`<button type="button" class="category" data-category="${c}" aria-pressed="${category===c}">${t(c)}</button>`).join('');
-  renderTopics();
+  renderCatalogFilters();
   const query = $('#search').value.trim().toLowerCase();
   const platform = $('#platform').value;
   $('#platform-value').textContent = platform === 'all' ? t('allPlatforms') : platform === 'Server' ? t('server') : platform;
@@ -177,7 +154,7 @@ document.addEventListener('keydown',e=>{
     $('#platform-trigger').focus();
   }
 });
-$('#categories').addEventListener('click',e=>{const b=e.target.closest('[data-category]');if(b){category=b.dataset.category;topic='all';render()}});
+
 $('#apps').addEventListener('click',e=>{
   if(e.target.closest('a')) return;
   const card=e.target.closest('[data-card]');
@@ -193,4 +170,5 @@ $('#details').addEventListener('click',e=>{
   const r=e.currentTarget.getBoundingClientRect();
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) e.currentTarget.close();
 });
+setupCatalogFilters();
 render();
