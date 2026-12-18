@@ -1138,41 +1138,27 @@ const categories = [
           {
             "name": "MANGA Plus",
             "url": "https://mangaplus.shueisha.co.jp/",
-            "en": "Read new chapters directly from Shueisha. Access to older chapters varies by series.",
-            "ar": "اقرأ الفصول الجديدة من الناشر مباشرة. يختلف توفر الفصول القديمة حسب السلسلة.",
             "aliases": "مانجا بلس مانغا بلس مانقا بلس"
           },
           {
             "name": "MangaLek",
             "url": "https://mangaleknet.com/",
-            "en": "Browse Arabic fan translations by series. Chapter availability and translation quality vary.",
-            "ar": "تصفّح ترجمات القرّاء العربية حسب السلسلة. يختلف توفر الفصول وجودة الترجمة.",
             "aliases": "مانجا ليك مانغا ليك مانقا ليك LekManga"
           },
           {
             "name": "Manga Al-Asheq",
             "url": "https://3asq.online/",
-            "en": "Arabic manga chapters and translation-team releases.",
-            "ar": "فصول مانجا بالعربية وإصدارات فرق الترجمة.",
             "aliases": "مانجا العاشق مانغا العاشق 3asq.org عاشق"
           },
           {
             "name": "Manga Trend",
             "url": "https://mangatrend.org/",
-            "en": "Browse manga chapters in Arabic.",
-            "ar": "تصفح فصول المانجا بالعربية.",
             "aliases": "مانجا ترند مانغا ترند"
           },
           {
             "name": "Aria Scans",
             "url": "https://www.areascans.net/",
-            "en": "The saved link redirects to another manga site that blocked verification.",
-            "ar": "الرابط المحفوظ يحوّل لموقع مانجا آخر حجب التحقق.",
-            "aliases": "اريا أريا اريا سكانز اريا مانجا",
-            "status": {
-              "en": "Address needs checking",
-              "ar": "العنوان بحاجة للتحقق"
-            }
+            "aliases": "اريا أريا اريا سكانز اريا مانجا"
           }
         ]
       },
