@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Websites — My Little Toolbox</title>
 <link rel="stylesheet" href="styles.css?v=15">
-<script defer src="websites-data.js?v=7"></script>
+<script defer src="websites-data.js?v=8"></script>
 <script defer src="websites.js?v=6"></script>
 <script defer src="scrollbar.js?v=1"></script>
 <style>
@@ -47,7 +47,12 @@ html[dir=rtl] #tiles bdi{text-align:right}
 .directory{padding-top:0}
 .directory.focused{display:block}
 .focused aside,.focused h2 small{display:none}
-.sites.compact{grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr))}
+.sites.compact{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:baseline}
+.sites.compact a{display:inline-block;padding:5px 0;background:none;border-radius:0;overflow-wrap:normal;max-width:100%;min-height:34px}
+.sites.compact a:hover,.sites.compact a:focus-visible{background:none;text-decoration:underline;text-underline-offset:5px}
+.sites.compact strong{font-size:19px;font-weight:500;white-space:normal;word-break:normal}
+.sites.compact bdi{display:inline-block}
+
 .sites a:hover strong{color:#dfcaaa}
 @media(max-width:800px){
   #tiles{grid-template-columns:1fr}

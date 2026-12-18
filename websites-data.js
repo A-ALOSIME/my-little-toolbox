@@ -1093,22 +1093,6 @@ const categories = [
             "url": "https://witanime.site/"
           },
           {
-            "name": "XSAnime",
-            "url": "https://cdn3.xsanime.live/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
-          },
-          {
-            "name": "AnimeLek",
-            "url": "https://animelek.pro/",
-            "status": {
-              "en": "Saved address unavailable in the latest check",
-              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
-            }
-          },
-          {
             "name": "ArabAnime",
             "url": "https://www.arabanime.net/"
           },
