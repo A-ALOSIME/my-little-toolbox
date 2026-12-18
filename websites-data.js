@@ -108,6 +108,22 @@ const categories = [
             "url": "https://gear-up.me/",
             "en": "Compare UAE component prices. Include shipping and local warranty coverage in the comparison.",
             "ar": "قارن أسعار القطع في الإمارات مع احتساب الشحن ومراعاة تغطية الضمان المحلي."
+          },
+          {
+            "name": "PCD",
+            "url": "https://pcd.com.sa/",
+            "en": "Compare local PC bundles and individual components. The site rate-limited the availability check.",
+            "ar": "قارن تجميعات الحاسب والقطع محليًا. حدّ الموقع من طلبات فحص التوفر."
+          },
+          {
+            "name": "Mokab",
+            "url": "https://mokab.com/",
+            "en": "A store from your saved bookmarks. Review current stock and delivery terms on the site.",
+            "ar": "متجر من إشاراتك المحفوظة. راجع المخزون الحالي وشروط التوصيل في الموقع.",
+            "status": {
+              "en": "Access not verified",
+              "ar": "لم يُتحقق من الوصول"
+            }
           }
         ]
       },
@@ -314,6 +330,18 @@ const categories = [
             "url": "https://haveibeenpwned.com/",
             "en": "Check whether your email appears in known breaches. A clean result only covers breaches in the database.",
             "ar": "تحقق من ظهور بريدك في التسريبات المعروفة. النتيجة تغطي التسريبات المسجلة فقط."
+          },
+          {
+            "name": "Privnote",
+            "url": "https://privnote.com/",
+            "en": "Share a note designed to disappear after reading. Keep account passwords out of shared notes.",
+            "ar": "شارك ملاحظة تُحذف بعد قراءتها. تجنب وضع كلمات مرور الحسابات في الملاحظات المشتركة."
+          },
+          {
+            "name": "Password Monster",
+            "url": "https://www.passwordmonster.com/",
+            "en": "Try a made-up password to see which patterns weaken it. Never enter a real account password.",
+            "ar": "جرّب كلمة مرور افتراضية لمعرفة الأنماط الضعيفة. لا تُدخل كلمة مرور حساب حقيقي."
           }
         ]
       },
@@ -344,6 +372,12 @@ const categories = [
             "url": "https://sitecheck.sucuri.net/",
             "en": "Scan a public page for visible malware and blocklist warnings. A remote check cannot inspect private server files.",
             "ar": "افحص الصفحة العامة بحثًا عن برمجيات ضارة أو حظر. الفحص الخارجي لا يرى ملفات الخادم الخاصة."
+          },
+          {
+            "name": "GetLinkInfo",
+            "url": "https://www.getlinkinfo.com/",
+            "en": "Inspect where a shortened URL points before opening it. The service blocked automated verification.",
+            "ar": "راجع وجهة الرابط المختصر قبل فتحه. حجبت الخدمة التحقق الآلي."
           }
         ]
       }
@@ -375,6 +409,18 @@ const categories = [
             "url": "https://it-tools.tech/",
             "en": "Format JSON, convert data and generate identifiers in one tab. Use sample inputs for sensitive work.",
             "ar": "نسّق JSON وحوّل البيانات وأنشئ المعرّفات في تبويب واحد. استخدم أمثلة بدل البيانات الحساسة."
+          },
+          {
+            "name": "shadPS4",
+            "url": "https://shadps4.net/",
+            "en": "Follow emulator releases and check the compatibility list for each PS4 game.",
+            "ar": "تابع إصدارات المحاكي وراجع قائمة التوافق لكل لعبة بلايستيشن 4."
+          },
+          {
+            "name": "Kinana",
+            "url": "https://a-alosime.github.io/kinana/",
+            "en": "Keep an encrypted password vault locally and export a backup before reinstalling your OS.",
+            "ar": "احتفظ بخزنة كلمات مرور مشفرة محليًا وصدّر نسخة احتياطية قبل إعادة تثبيت النظام."
           }
         ]
       },
@@ -435,6 +481,18 @@ const categories = [
             "url": "https://meet.jit.si/",
             "en": "Share a browser meeting link. The public service can require the host to sign in.",
             "ar": "شارك رابط اجتماع في المتصفح. قد يحتاج المضيف لتسجيل الدخول."
+          }
+        ]
+      },
+      {
+        "en": "Resource directories",
+        "ar": "أدلة المواقع",
+        "sites": [
+          {
+            "name": "FMHY",
+            "url": "https://fmhy.net/",
+            "en": "Browse a large directory organized by task. Check the destination and terms of each external service.",
+            "ar": "تصفح دليلًا واسعًا مرتبًا حسب المهمة وراجع وجهة وشروط كل خدمة خارجية."
           }
         ]
       }
@@ -526,6 +584,12 @@ const categories = [
             "url": "https://jitter.video/",
             "en": "Animate text and interface elements on a timeline for short motion graphics.",
             "ar": "حرّك النصوص وعناصر الواجهة على خط زمني لتصميم مقاطع قصيرة."
+          },
+          {
+            "name": "Desygner",
+            "url": "https://desygner.com/",
+            "en": "Build reusable brand layouts. The site now presents itself as automo designer.",
+            "ar": "صمّم قوالب هوية قابلة لإعادة الاستخدام. يعرض الموقع نفسه حاليًا باسم automo designer."
           }
         ]
       },
@@ -604,6 +668,22 @@ const categories = [
             "url": "https://gamma.app/",
             "en": "Turn an outline into a first slide deck. Review generated facts and exported formatting.",
             "ar": "حوّل المخطط الأولي إلى عرض ثم راجع المعلومات والتنسيق بعد التصدير."
+          }
+        ]
+      },
+      {
+        "en": "Image search",
+        "ar": "البحث بالصور",
+        "sites": [
+          {
+            "name": "WE Image Search",
+            "url": "https://we-img-search.ordinall.me/",
+            "en": "An image-search tool from your saved links. The address timed out during verification.",
+            "ar": "أداة بحث بالصور من إشاراتك المحفوظة. انتهت مهلة الاتصال أثناء التحقق.",
+            "status": {
+              "en": "Access not verified",
+              "ar": "لم يُتحقق من الوصول"
+            }
           }
         ]
       }
@@ -913,6 +993,23 @@ const categories = [
             "url": "https://en-saudi.like4card.com/",
             "en": "Look for prepaid store credit. Match the card region to the account before checkout.",
             "ar": "ابحث عن بطاقات المتاجر مسبقة الدفع وطابق منطقة البطاقة مع الحساب قبل الشراء."
+          },
+          {
+            "name": "Loaded (CDKeys)",
+            "url": "https://www.loaded.com/",
+            "en": "Compare game keys with the original CDKeys storefront. Check platform and activation region.",
+            "ar": "قارن مفاتيح الألعاب في متجر CDKeys السابق وتحقق من المنصة ومنطقة التفعيل.",
+            "aliases": "سي دي كيز CDKeys"
+          },
+          {
+            "name": "Swamp Store",
+            "url": "https://swamp-store.com/",
+            "en": "A saved game-store link. Check whether an offer is a key, an account or a subscription.",
+            "ar": "متجر ألعاب من الإشارات المحفوظة. تحقق هل العرض مفتاح أم حساب أم اشتراك.",
+            "status": {
+              "en": "Access not verified",
+              "ar": "لم يُتحقق من الوصول"
+            }
           }
         ]
       },
@@ -962,6 +1059,176 @@ const categories = [
             "url": "https://www.imdb.com/",
             "en": "Check cast, episode order and audience ratings. Use JustWatch for local availability.",
             "ar": "راجع الممثلين وترتيب الحلقات وتقييم الجمهور. استخدم JustWatch لمعرفة التوفر محليًا."
+          },
+          {
+            "name": "meWATCH",
+            "url": "https://www.mewatch.sg/",
+            "en": "Browse Singaporean drama and live channels. Some programs are region-restricted.",
+            "ar": "تصفح الدراما السنغافورية والقنوات المباشرة. بعض البرامج مقيدة جغرافيًا."
+          }
+        ]
+      },
+      {
+        "en": "Anime sources",
+        "ar": "مصادر الأنمي",
+        "sites": [
+          {
+            "name": "Kiyoshi Subs",
+            "url": "https://www.kiyoshi-subs.com/",
+            "en": "Follow an Arabic anime translation team’s releases.",
+            "ar": "تابع إصدارات فريق ترجمة أنمي عربي."
+          },
+          {
+            "name": "Anime Life (RunTV)",
+            "url": "https://animelife.net/",
+            "en": "Browse Arabic-subtitled anime episodes. The saved RunTV address redirects here.",
+            "ar": "تصفح حلقات الأنمي المترجمة. يحوّل رابط RunTV المحفوظ إلى هذا العنوان."
+          }
+        ]
+      },
+      {
+        "en": "Older anime bookmarks",
+        "ar": "روابط أنمي قديمة",
+        "sites": [
+          {
+            "name": "Anime4up",
+            "url": "https://aneme4up.shop/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "WitAnime",
+            "url": "https://witanime.quest/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "XSAnime",
+            "url": "https://cdn3.xsanime.live/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "AnimeLek",
+            "url": "https://animelek.pro/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "ArabAnime",
+            "url": "https://arabanime.net/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "Animeiat",
+            "url": "https://ww1.animeiat.tv/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "Shahiid Anime",
+            "url": "https://shahiid-anime.net/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "Zimabadk",
+            "url": "https://zimabadk.com/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "AnimeBlkom",
+            "url": "https://animeblkom.net/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "AnimeSanka",
+            "url": "https://animesanka.link/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "9anime",
+            "url": "https://9anime.org.es/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "HiAnime",
+            "url": "https://hianime.to/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "FaselHD",
+            "url": "https://web29.faselhd1watch.one/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "WeCima",
+            "url": "https://cdn4.weecimaa.cfd/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "ZoroX",
+            "url": "https://anime.zoroxtv.site/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          },
+          {
+            "name": "Stremio Add-ons",
+            "url": "https://stremio-addons.netlify.app/",
+            "status": {
+              "en": "Saved address unavailable in the latest check",
+              "ar": "العنوان المحفوظ تعذّر الوصول إليه في آخر فحص"
+            }
+          }
+        ]
+      },
+      {
+        "en": "Anime torrents",
+        "ar": "تورنت الأنمي",
+        "sites": [
+          {
+            "name": "Nyaa",
+            "url": "https://nyaa.si/",
+            "en": "Search anime torrent releases by title, language and release group.",
+            "ar": "ابحث في إصدارات تورنت الأنمي حسب العنوان واللغة وفريق الإصدار."
           }
         ]
       },
@@ -1013,6 +1280,46 @@ const categories = [
             "en": "Discover Saudi and Arabic manga, featured stories and magazine editions.",
             "ar": "اكتشف أعمال المانجا السعودية والعربية والقصص المختارة وأعداد المجلة.",
             "aliases": "مانجا العربية مانغا العربية مانقا العربية"
+          },
+          {
+            "name": "Manga Al-Asheq",
+            "url": "https://3asq.online/",
+            "en": "Arabic manga chapters and translation-team releases.",
+            "ar": "فصول مانجا بالعربية وإصدارات فرق الترجمة.",
+            "aliases": "مانجا العاشق مانغا العاشق 3asq.org عاشق"
+          },
+          {
+            "name": "Manga Trend",
+            "url": "https://mangaatrend.net/",
+            "en": "Old address returned 410. A current replacement has not been confirmed.",
+            "ar": "العنوان القديم أعاد خطأ 410. لم يُؤكد بديل حالي.",
+            "aliases": "مانجا ترند مانغا ترند",
+            "status": {
+              "en": "Address needs checking",
+              "ar": "العنوان بحاجة للتحقق"
+            }
+          },
+          {
+            "name": "Manga Rose",
+            "url": "https://mangarose.net/",
+            "en": "The saved address failed its HTTPS certificate check.",
+            "ar": "فشل التحقق من شهادة HTTPS في العنوان المحفوظ.",
+            "aliases": "مانجا روز مانغا روز",
+            "status": {
+              "en": "Address needs checking",
+              "ar": "العنوان بحاجة للتحقق"
+            }
+          },
+          {
+            "name": "Aria Scans",
+            "url": "https://www.areascans.net/",
+            "en": "The saved link redirects to another manga site that blocked verification.",
+            "ar": "الرابط المحفوظ يحوّل لموقع مانجا آخر حجب التحقق.",
+            "aliases": "اريا أريا اريا سكانز اريا مانجا",
+            "status": {
+              "en": "Address needs checking",
+              "ar": "العنوان بحاجة للتحقق"
+            }
           }
         ]
       },
@@ -1037,6 +1344,12 @@ const categories = [
             "url": "https://www.whatshouldireadnext.com/",
             "en": "Enter a favorite book to find similar titles. Use a library to get the actual book.",
             "ar": "أدخل كتابًا تحبه لتجد عناوين مشابهة، ثم ابحث عن الكتاب في مكتبة."
+          },
+          {
+            "name": "PDF Drive",
+            "url": "https://www.pdfdrive.com/",
+            "en": "Search document titles and check the edition and source before downloading.",
+            "ar": "ابحث بعناوين المستندات وتحقق من الطبعة والمصدر قبل التنزيل."
           }
         ]
       }

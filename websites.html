@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Websites — My Little Toolbox</title>
 <link rel="stylesheet" href="styles.css?v=15">
-<script defer src="websites-data.js?v=5"></script>
-<script defer src="websites.js?v=5"></script>
+<script defer src="websites-data.js?v=6"></script>
+<script defer src="websites.js?v=6"></script>
 <script defer src="scrollbar.js?v=1"></script>
 <style>
 .directory{display:grid;grid-template-columns:clamp(230px,21vw,330px) minmax(0,1fr);gap:5vw;padding-block:38px}
@@ -35,14 +35,15 @@
 .views button{border-bottom:2px solid transparent}
 .views [aria-pressed=true]{color:#fff;border-color:#c8b99f}
 #back{color:#d9c7aa;margin-bottom:16px}
-#tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,6vw,104px);padding-bottom:64px}
-#tiles a{display:flex;align-items:baseline;gap:clamp(16px,2vw,32px);padding:24px 0;border-top:1px solid #383939}
-#tiles span{color:#c8b99f;font-size:16px;font-variant-numeric:tabular-nums}
-#tiles h2{font-size:clamp(22px,1.75vw,29px);line-height:1.3;margin:0 0 6px}
-#tiles bdi{display:block;color:#afafac;font-size:16px;line-height:1.55}
+#tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-bottom:60px}
+#tiles a{display:flex;align-items:center;gap:20px;padding:25px 22px;background:#202121;border:1px solid #303232;border-radius:6px}
+#tiles svg{width:34px;height:34px;flex-shrink:0;color:#c8b99f}
+#tiles h2{font-size:clamp(20px,1.5vw,25px);line-height:1.3;margin:0 0 8px}
+#tiles bdi{display:block;color:#aaa9a5;font-size:14px;line-height:1.5}
 html[dir=rtl] #tiles bdi{text-align:right}
-#tiles a:hover h2,#tiles a:focus-visible h2,.views button:hover{color:#dfcaaa}
-#tiles a:hover{border-color:#c8b99f}
+#tiles a:hover,#tiles a:focus-visible{background:#292a29;border-color:#807765}
+.link-status{display:block;color:#d1bb93;margin-top:12px;font-size:14px;line-height:1.5}
+@media(max-width:1100px){#tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .directory{padding-top:0}
 .directory.focused{display:block}
 .focused aside,.focused h2 small{display:none}
@@ -61,7 +62,7 @@ html[dir=rtl] #tiles bdi{text-align:right}
 <main class="wrap">
 <section class="intro"><h1>المواقع</h1></section>
 <div class="viewbar"><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search"></label>
-<div class="views"><button id="gridView"></button><button id="listView"></button></div></div>
+<div class="views"><button id="listView"></button><button id="gridView"></button></div></div>
 <div id="tiles"></div>
 <button id="back" hidden></button>
 <div class="directory"><aside><select id="jump"></select><nav id="links"></nav></aside>
