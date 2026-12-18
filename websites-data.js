@@ -103,11 +103,7 @@ const categories = [
           },
           {
             "name": "Mokab",
-            "url": "https://mokab.com/",
-            "status": {
-              "en": "Access not verified",
-              "ar": "لم يُتحقق من الوصول"
-            }
+            "url": "https://mokab.com/"
           }
         ]
       },
@@ -952,11 +948,7 @@ const categories = [
             "name": "Swamp Store",
             "url": "https://swamp-store.com/",
             "en": "A saved game-store link. Check whether an offer is a key, an account or a subscription.",
-            "ar": "متجر ألعاب من الإشارات المحفوظة. تحقق هل العرض مفتاح أم حساب أم اشتراك.",
-            "status": {
-              "en": "Access not verified",
-              "ar": "لم يُتحقق من الوصول"
-            }
+            "ar": "متجر ألعاب من الإشارات المحفوظة. تحقق هل العرض مفتاح أم حساب أم اشتراك."
           }
         ]
       },
