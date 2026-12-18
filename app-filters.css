@@ -2,7 +2,7 @@
 .catalog-layout{display:grid;grid-template-columns:264px minmax(0,1fr);gap:30px;margin-top:22px;align-items:start}
 .catalog-layout[data-filters=buttons]{display:block}
 .catalog-results{min-width:0}
-.catalog-layout .app-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.catalog-layout .app-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
 .filter-controls{display:flex;align-items:center;justify-content:flex-end;gap:16px;margin-top:20px}
 .filter-views{display:flex;gap:5px;border:1px solid #3b3c3b;padding:4px;border-radius:6px}
 .filter-views button,#browse-categories{display:flex;align-items:center;gap:8px;font:inherit;font-size:15px;color:#b8b9b4;background:none;border:0;border-radius:3px;padding:8px 12px;cursor:pointer}
