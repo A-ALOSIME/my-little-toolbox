@@ -9,51 +9,39 @@ const categories = [
         "sites": [
           {
             "name": "ChatGPT",
-            "url": "https://chatgpt.com/",
-            "en": "Work through a problem one hint at a time or analyze a table. Verify calculations independently.",
-            "ar": "اطلب تلميحًا في كل خطوة أو حلّل جدولًا وتحقق من الحسابات بنفسك."
+            "url": "https://chatgpt.com/"
           },
           {
             "name": "Claude",
-            "url": "https://claude.ai/",
-            "en": "Compare long drafts and revise a document alongside the chat. Large inputs use your allowance faster.",
-            "ar": "قارن مسودات طويلة وحرّر مستندًا بجانب المحادثة. النصوص الطويلة تستهلك حصة الاستخدام أسرع."
+            "url": "https://claude.ai/"
           },
           {
             "name": "Gemini",
-            "url": "https://gemini.google.com/app",
-            "en": "Ask about files in connected Google services. Access depends on account permissions.",
-            "ar": "اسأل عن ملفات خدمات جوجل المرتبطة. الوصول يعتمد على صلاحيات الحساب."
+            "url": "https://gemini.google.com/app"
           },
           {
             "name": "Qwen",
             "url": "https://chat.qwen.ai/",
-            "en": "Upload a spreadsheet or text document and ask for a summary or chart. Check the underlying figures.",
-            "ar": "ارفع جدول بيانات أو مستندًا نصيًا واطلب ملخصًا أو رسمًا بيانيًا ثم راجع الأرقام الأصلية.",
             "aliases": "كوين Quinn"
           },
           {
             "name": "DeepSeek",
             "url": "https://chat.deepseek.com/",
-            "en": "Try DeepThink for a multi-step problem. Compare the result with a worked example.",
-            "ar": "جرّب وضع التفكير العميق لمسألة متعددة الخطوات وقارن النتيجة بمثال محلول.",
             "aliases": "ديب سيك"
-          }
-        ]
-      },
-      {
-        "en": "AI search",
-        "ar": "البحث بالذكاء الاصطناعي",
-        "sites": [
+          },
           {
             "name": "Perplexity",
-            "url": "https://www.perplexity.ai/",
-            "en": "Search the web with follow-up questions and open the cited pages to verify the answer.",
-            "ar": "ابحث في الويب بأسئلة متتابعة وافتح المصادر المرفقة للتحقق من الإجابة."
+            "url": "https://www.perplexity.ai/"
           }
         ]
       }
-    ]
+    ],
+    "color": "#79c8bb",
+    "icon": "M5 6h14v12H5z M12 3v3 M9 11v2 M15 11v2 M2 10v4 M22 10v4",
+    "summary": {
+      "en": "ChatGPT, Claude, Gemini, Qwen, DeepSeek and Perplexity.",
+      "ar": "ChatGPT وClaude وGemini وQwen وDeepSeek وPerplexity."
+    }
   },
   {
     "en": "Shopping",
@@ -65,27 +53,30 @@ const categories = [
         "sites": [
           {
             "name": "Amazon.sa",
-            "url": "https://www.amazon.sa/-/en/ref=nav_logo",
-            "en": "Compare offers on the same item. Check the seller and fulfillment details for each listing.",
-            "ar": "قارن عروض السلعة نفسها وتحقق من البائع وجهة الشحن لكل عرض."
+            "url": "https://www.amazon.sa/-/en/ref=nav_logo"
           },
           {
             "name": "AliExpress",
-            "url": "https://www.aliexpress.com/",
-            "en": "Find small components by dimensions. Review the chosen variant and customer photos.",
-            "ar": "ابحث عن القطع الصغيرة بالأبعاد وتأكد من الخيار المحدد وصور المشترين."
+            "url": "https://www.aliexpress.com/"
           },
           {
             "name": "Trendyol",
-            "url": "https://www.trendyol.com/en",
-            "en": "Compare clothing across brands. Check each seller’s sizing chart before ordering.",
-            "ar": "قارن الملابس بين الماركات وراجع جدول المقاسات لكل بائع."
+            "url": "https://www.trendyol.com/en"
+          },
+          {
+            "name": "Newegg",
+            "url": "https://www.newegg.com/global/sa-en/"
+          },
+          {
+            "name": "Etsy",
+            "url": "https://www.etsy.com/",
+            "aliases": "إتسي اتسي handmade vintage هدايا"
           }
         ]
       },
       {
-        "en": "Saudi electronics",
-        "ar": "الإلكترونيات في السعودية",
+        "en": "Electronics & PC stores",
+        "ar": "متاجر الإلكترونيات والحاسب",
         "sites": [
           {
             "name": "Jarir",
@@ -98,13 +89,7 @@ const categories = [
             "url": "https://www.extra.com/en-sa/",
             "en": "Compare electronics with appliances and check delivery or installation options by city.",
             "ar": "قارن الأجهزة الإلكترونية والمنزلية وراجع التوصيل والتركيب حسب المدينة."
-          }
-        ]
-      },
-      {
-        "en": "PC stores",
-        "ar": "متاجر الحاسب",
-        "sites": [
+          },
           {
             "name": "Infiniarc",
             "url": "https://www.infiniarc.com/en",
@@ -116,12 +101,6 @@ const categories = [
             "url": "https://goldentech.com.sa/ar/",
             "en": "Price individual parts locally before deciding whether to import them.",
             "ar": "قارن أسعار القطع محليًا قبل قرار الاستيراد."
-          },
-          {
-            "name": "Newegg",
-            "url": "https://www.newegg.com/global/sa-en/",
-            "en": "Compare component variants and filters. Check shipping and warranty coverage for Saudi Arabia.",
-            "ar": "قارن إصدارات القطع بالفلاتر وتحقق من الشحن والضمان للسعودية."
           }
         ]
       },
@@ -173,7 +152,13 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#efb479",
+    "icon": "M4 8h16l1 13H3z M8 10V6a4 4 0 0 1 8 0v4",
+    "summary": {
+      "en": "Browse marketplaces, compare prices and track deliveries.",
+      "ar": "تسوّق وقارن الأسعار وتتبّع شحناتك."
+    }
   },
   {
     "en": "PC hardware",
@@ -194,13 +179,7 @@ const categories = [
             "url": "https://www.ifixit.com/",
             "en": "Find a model-specific repair guide with photos and tools before opening a laptop or phone.",
             "ar": "ابحث برقم الموديل عن صور خطوات الإصلاح والأدوات المطلوبة قبل فتح اللابتوب أو الجوال."
-          }
-        ]
-      },
-      {
-        "en": "Power supply sizing",
-        "ar": "اختيار مزود الطاقة",
-        "sites": [
+          },
           {
             "name": "be quiet!",
             "url": "https://www.bequiet.com/en/psucalculator",
@@ -216,8 +195,8 @@ const categories = [
         ]
       },
       {
-        "en": "Monitors & mice",
-        "ar": "الشاشات والفأرات",
+        "en": "Hardware comparisons",
+        "ar": "مقارنة القطع والشاشات",
         "sites": [
           {
             "name": "DisplaySpecifications",
@@ -236,13 +215,7 @@ const categories = [
             "url": "https://www.eloshapes.com/",
             "en": "Overlay a new mouse on one you own to compare the hump and width. Outlines alone cannot tell you how the grip feels.",
             "ar": "طابق شكل الفأرة الجديدة مع فأرتك لتقارن الارتفاع والعرض. يبقى إحساس القبضة بحاجة للتجربة."
-          }
-        ]
-      },
-      {
-        "en": "PC benchmarks",
-        "ar": "اختبارات أداء الكمبيوتر",
-        "sites": [
+          },
           {
             "name": "Geekbench Browser",
             "url": "https://browser.geekbench.com/processor-benchmarks",
@@ -275,15 +248,21 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#90baff",
+    "icon": "M3 4h18v13H3z M12 17v3 M8 21h8",
+    "summary": {
+      "en": "Plan a build, compare components or find a repair guide.",
+      "ar": "خطط لتجميعتك وقارن القطع وابحث عن أدلة الإصلاح."
+    }
   },
   {
     "en": "Internet & privacy",
     "ar": "الإنترنت والخصوصية",
     "groups": [
       {
-        "en": "Internet testing",
-        "ar": "اختبار الإنترنت",
+        "en": "Speed & outages",
+        "ar": "السرعة والأعطال",
         "sites": [
           {
             "name": "FAST.com",
@@ -302,13 +281,7 @@ const categories = [
             "url": "https://www.speedtest.net/",
             "en": "Choose a specific server and repeat the test. A nearby server can give better results than a distant service.",
             "ar": "اختر خادمًا محددًا وكرر القياس. قد تكون نتيجة الخادم القريب أفضل من الخدمة البعيدة."
-          }
-        ]
-      },
-      {
-        "en": "Service outages",
-        "ar": "أعطال الخدمات",
-        "sites": [
+          },
           {
             "name": "Downdetector",
             "url": "https://downdetector.com/",
@@ -342,8 +315,8 @@ const categories = [
         ]
       },
       {
-        "en": "File scanning",
-        "ar": "فحص الملفات",
+        "en": "File & website checks",
+        "ar": "فحص الملفات والمواقع",
         "sites": [
           {
             "name": "VirusTotal",
@@ -362,13 +335,7 @@ const categories = [
             "url": "https://opentip.kaspersky.com/",
             "en": "Look up a file hash or domain for a second opinion from one vendor. Avoid private uploads.",
             "ar": "ابحث ببصمة ملف أو نطاق للحصول على رأي شركة واحدة. تجنب رفع الملفات الخاصة."
-          }
-        ]
-      },
-      {
-        "en": "Website checks",
-        "ar": "فحص المواقع",
-        "sites": [
+          },
           {
             "name": "Sucuri SiteCheck",
             "url": "https://sitecheck.sucuri.net/",
@@ -377,15 +344,21 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#f88899",
+    "icon": "M12 2l9 4v6q0 6-9 10-9-4-9-10V6z M8 12l3 3 5-6",
+    "summary": {
+      "en": "Test your connection, check outages and scan files.",
+      "ar": "اختبر اتصالك وتابع الأعطال وافحص الملفات."
+    }
   },
   {
     "en": "Software & files",
     "ar": "البرامج والملفات",
     "groups": [
       {
-        "en": "Windows setup",
-        "ar": "تجهيز ويندوز",
+        "en": "Setup & utilities",
+        "ar": "التثبيت والأدوات",
         "sites": [
           {
             "name": "Ninite",
@@ -398,13 +371,7 @@ const categories = [
             "url": "https://alternativeto.net/",
             "en": "Find a replacement for an app Ninite lacks. Filter by operating system and license before comparing votes.",
             "ar": "ابحث عن بديل لبرنامج غير موجود في ناينايت. حدد النظام والترخيص قبل مقارنة الأصوات."
-          }
-        ]
-      },
-      {
-        "en": "Developer tools",
-        "ar": "أدوات المطورين",
-        "sites": [
+          },
           {
             "name": "IT-Tools",
             "url": "https://it-tools.tech/",
@@ -473,7 +440,13 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#cfabff",
+    "icon": "M2 6h8l2 3h10v11H2z M2 10h20",
+    "summary": {
+      "en": "Set up Windows, convert files and edit PDFs.",
+      "ar": "جهّز ويندوز وحوّل الملفات وعدّل مستندات PDF."
+    }
   },
   {
     "en": "Design & photography",
@@ -552,8 +525,8 @@ const categories = [
         ]
       },
       {
-        "en": "Fonts & illustrations",
-        "ar": "الخطوط والرسوم",
+        "en": "Fonts & design assets",
+        "ar": "الخطوط وعناصر التصميم",
         "sites": [
           {
             "name": "Google Fonts",
@@ -572,13 +545,7 @@ const categories = [
             "url": "https://uiverse.io/elements",
             "en": "Preview buttons and loaders and copy their code. Test keyboard navigation and contrast in your layout.",
             "ar": "عاين الأزرار ومؤشرات التحميل وانسخ الكود ثم اختبر التباين والتنقل بلوحة المفاتيح."
-          }
-        ]
-      },
-      {
-        "en": "Design assets",
-        "ar": "عناصر التصميم",
-        "sites": [
+          },
           {
             "name": "CleanPNG",
             "url": "https://www.cleanpng.com/",
@@ -635,7 +602,13 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#e59bc8",
+    "icon": "M3 4h18v16H3z M3 17l6-6 5 5 3-3 4 4 M16 8h.1",
+    "summary": {
+      "en": "Edit photos, find fonts and collect design assets.",
+      "ar": "حرّر الصور واختر الخطوط وابحث عن عناصر التصميم."
+    }
   },
   {
     "en": "Education",
@@ -739,20 +712,14 @@ const categories = [
       },
       {
         "en": "Math",
-        "ar": "تعلم الرياضيات",
+        "ar": "الرياضيات",
         "sites": [
           {
             "name": "Khan Academy",
             "url": "https://www.khanacademy.org/",
             "en": "Learn a topic through lessons and practice questions before moving on.",
             "ar": "افهم الموضوع بالدروس والأسئلة التدريبية قبل الانتقال إلى الدرس التالي."
-          }
-        ]
-      },
-      {
-        "en": "Math solvers",
-        "ar": "حل المسائل الرياضية",
-        "sites": [
+          },
           {
             "name": "WolframAlpha",
             "url": "https://www.wolframalpha.com/",
@@ -797,7 +764,13 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#8ed6aa",
+    "icon": "M2 9l10-5 10 5-10 5z M6 12v5q6 5 12 0v-5 M22 9v8",
+    "summary": {
+      "en": "Find courses, practice coding and work through math problems.",
+      "ar": "اكتشف الدورات وتدرّب على البرمجة وحل مسائل الرياضيات."
+    }
   },
   {
     "en": "Writing & languages",
@@ -818,13 +791,7 @@ const categories = [
             "url": "https://www.typing.com/student/lessons",
             "en": "Practice touch typing and track errors by key. Choose lessons for your keyboard layout.",
             "ar": "تدرّب على الطباعة باللمس وتابع أخطاء كل مفتاح واختر دروسًا تناسب لوحة مفاتيحك."
-          }
-        ]
-      },
-      {
-        "en": "Translation & slang",
-        "ar": "الترجمة والعامية",
-        "sites": [
+          },
           {
             "name": "Google Translate",
             "url": "https://translate.google.com/",
@@ -864,8 +831,8 @@ const categories = [
         ]
       },
       {
-        "en": "Rewriting tools",
-        "ar": "أدوات إعادة الصياغة",
+        "en": "Rewriting & academic drafts",
+        "ar": "إعادة الصياغة والمسودات الأكاديمية",
         "sites": [
           {
             "name": "Ahrefs",
@@ -884,13 +851,7 @@ const categories = [
             "url": "https://www.paraphrase-online.com/",
             "en": "Try a quick alternate wording for a short passage. Compare the result line by line.",
             "ar": "جرّب صياغة سريعة لمقطع قصير وقارن النتيجة سطرًا بسطر."
-          }
-        ]
-      },
-      {
-        "en": "Academic drafts",
-        "ar": "المسودات الأكاديمية",
-        "sites": [
+          },
           {
             "name": "Paraphraser",
             "url": "https://www.paraphraser.io/plagiarism-checker",
@@ -905,7 +866,13 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#f6c572",
+    "icon": "M4 16L17 3l4 4-13 13H4z M14 6l4 4 M13 21h8",
+    "summary": {
+      "en": "Translate text, improve a draft or practice typing.",
+      "ar": "ترجم النصوص وراجع كتاباتك وتدرّب على الطباعة."
+    }
   },
   {
     "en": "Gaming",
@@ -977,7 +944,13 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#55d4eb",
+    "icon": "M7 6h10q3 0 4 6l1 6q-1 4-6-2H8q-5 6-6 2l1-6q1-6 4-6 M6 11h4 M8 9v4 M15 12h.1 M18 10h.1",
+    "summary": {
+      "en": "Check deals, playtimes and system requirements.",
+      "ar": "تابع العروض ومدة اللعب ومتطلبات التشغيل."
+    }
   },
   {
     "en": "Movies & reading",
@@ -1049,15 +1022,21 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#91acff",
+    "icon": "M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14",
+    "summary": {
+      "en": "Find where to watch a film or pick your next book or manga.",
+      "ar": "اعرف أين تشاهد فيلمًا واختر كتابك أو المانغا التالية."
+    }
   },
   {
     "en": "Audio",
     "ar": "الصوت",
     "groups": [
       {
-        "en": "Focus sounds",
-        "ar": "أصوات التركيز",
+        "en": "Audio",
+        "ar": "الصوت",
         "sites": [
           {
             "name": "myNoise",
@@ -1070,13 +1049,7 @@ const categories = [
             "url": "https://www.noisli.com/",
             "en": "Mix ambient sounds with a work timer. The free plan limits listening time.",
             "ar": "امزج الأصوات المحيطة مع مؤقت للعمل. مدة الاستماع محدودة في الخطة المجانية."
-          }
-        ]
-      },
-      {
-        "en": "Live radio",
-        "ar": "الإذاعة المباشرة",
-        "sites": [
+          },
           {
             "name": "Radio Garden",
             "url": "https://radio.garden/",
@@ -1088,13 +1061,7 @@ const categories = [
             "url": "https://www.broadcastify.com/",
             "en": "Browse radio scanner feeds by area. Coverage depends on local contributors.",
             "ar": "تصفح البث اللاسلكي حسب المنطقة. التغطية تعتمد على المساهمين المحليين."
-          }
-        ]
-      },
-      {
-        "en": "Music production",
-        "ar": "إنتاج الموسيقى",
-        "sites": [
+          },
           {
             "name": "Soundation",
             "url": "https://soundation.com/",
@@ -1103,15 +1070,21 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#a29bff",
+    "icon": "M9 17V6l11-3v12 M9 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0 M20 15a3 3 0 1 1-6 0 3 3 0 1 1 6 0",
+    "summary": {
+      "en": "Tune into live radio, mix sounds or record music.",
+      "ar": "استمع للإذاعة وامزج الأصوات وسجّل الموسيقى."
+    }
   },
   {
     "en": "Personalization",
     "ar": "التخصيص",
     "groups": [
       {
-        "en": "Desktop customization",
-        "ar": "تخصيص سطح المكتب",
+        "en": "Personalization",
+        "ar": "التخصيص",
         "sites": [
           {
             "name": "Spicetify",
@@ -1130,13 +1103,7 @@ const categories = [
             "url": "https://github.com/anufrievroman/waypaper",
             "en": "Switch wallpapers on Linux using a compatible wallpaper backend.",
             "ar": "بدّل الخلفيات في لينكس باستخدام أداة خلفية متوافقة."
-          }
-        ]
-      },
-      {
-        "en": "Wallpapers",
-        "ar": "خلفيات الشاشة",
-        "sites": [
+          },
           {
             "name": "Wallhaven",
             "url": "https://wallhaven.cc/",
@@ -1157,15 +1124,21 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#ee9a79",
+    "icon": "M3 6h7m4 0h7M3 18h12m4 0h2M10 3h4v6h-4zM15 15h4v6h-4z",
+    "summary": {
+      "en": "Customize your desktop and browse wallpapers.",
+      "ar": "خصّص سطح المكتب واستعرض الخلفيات."
+    }
   },
   {
     "en": "Everyday life",
     "ar": "الحياة اليومية",
     "groups": [
       {
-        "en": "Cooking",
-        "ar": "الطبخ",
+        "en": "Everyday life",
+        "ar": "الحياة اليومية",
         "sites": [
           {
             "name": "SuperCook",
@@ -1178,25 +1151,13 @@ const categories = [
             "url": "https://www.eatthismuch.com/",
             "en": "Plan meals around preferences, budget and calorie targets. Check portions against the ingredients you use.",
             "ar": "خطط للوجبات حسب تفضيلاتك وميزانيتك والسعرات المستهدفة. راجع الحصص حسب مكوناتك."
-          }
-        ]
-      },
-      {
-        "en": "Home workouts",
-        "ar": "التمارين المنزلية",
-        "sites": [
+          },
           {
             "name": "DAREBEE",
             "url": "https://darebee.com/",
             "en": "Choose an illustrated routine by equipment and difficulty if you prefer printable instructions to videos.",
             "ar": "اختر تمرينًا مصوّرًا حسب الأدوات والصعوبة إذا كنت تفضل التعليمات المطبوعة على الفيديو."
-          }
-        ]
-      },
-      {
-        "en": "Travel",
-        "ar": "السفر",
-        "sites": [
+          },
           {
             "name": "Rome2Rio",
             "url": "https://www.rome2rio.com/",
@@ -1208,13 +1169,7 @@ const categories = [
             "url": "https://roadtrippers.com/",
             "en": "Build a driving itinerary with stops. Check coverage and free stop limits for your route.",
             "ar": "خطط لرحلة برية بمحطات متعددة وتحقق من التغطية وعدد المحطات المجانية."
-          }
-        ]
-      },
-      {
-        "en": "Car troubleshooting",
-        "ar": "مشاكل السيارات",
-        "sites": [
+          },
           {
             "name": "StartMyCar",
             "url": "https://www.startmycar.com/",
@@ -1223,6 +1178,12 @@ const categories = [
           }
         ]
       }
-    ]
+    ],
+    "color": "#cbd879",
+    "icon": "M3 11l9-8 9 8 M5 10v11h14V10 M10 21v-7h4v7",
+    "summary": {
+      "en": "Plan meals, workouts and trips or look up car problems.",
+      "ar": "خطط لوجباتك وتمارينك ورحلاتك وابحث عن حلول لأعطال السيارة."
+    }
   }
 ];
