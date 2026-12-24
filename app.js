@@ -2,6 +2,9 @@ const translations={ar:{appsNav:'التطبيقات',settingsNav:'إعدادات
 Object.assign(translations.en, {desktop:'Desktop', storage:'Files & storage', documents:'Documents', virtualization:'Virtualization', remote:'Remote access', compare:'Compare similar tools', server:'Server', project:'View project', guide:'Setup guide'});
 Object.assign(translations.ar, {desktop:'سطح المكتب', storage:'الملفات والتخزين', documents:'المستندات', virtualization:'الأنظمة الافتراضية', remote:'الوصول عن بُعد', compare:'مقارنة الأدوات المشابهة', server:'خادم', project:'عرض المشروع', guide:'دليل الإعداد'});
 
+Object.assign(translations.en, {web:'Web'});
+Object.assign(translations.ar, {web:'الويب'});
+
 function actionLabel(a) {
   if (['Hyper-V','KVM','Chocolatey','Paperless-ngx','Open WebUI','BorgBackup','restic','Rclone','FFmpeg','yt-dlp','ExifTool'].includes(a.name)) return t('guide');
   if ((a.domain === 'github.com' && a.name !== 'Screenbox') || a.name === 'XCP-ng') return t('project');
@@ -98,9 +101,13 @@ function render(){document.documentElement.lang=language;
   renderCatalogFilters();
   const query = $('#search').value.trim().toLowerCase();
   const platform = $('#platform').value;
-  $('#platform-value').textContent = platform === 'all' ? t('allPlatforms') : platform === 'Server' ? t('server') : platform;
-  document.querySelectorAll('[data-platform]').forEach(button =>
-    button.setAttribute('aria-pressed', String(button.dataset.platform === platform)));
+  document.querySelectorAll('[data-platform]').forEach(button => {
+    const value = button.dataset.platform;
+    const label = value === 'all' ? t('allPlatforms') : value === 'Server' ? t('server') : value === 'Web' ? t('web') : value;
+    button.setAttribute('aria-pressed', String(value === platform));
+    button.setAttribute('aria-label', label);
+    button.title = label;
+  });
   const results = apps.filter(a =>
     (category === 'all' || category === a.category) && matchesSelectedTopic(a) &&
     onPlatform(a) && [a.name, a.ar, a.en, a.aliases || "", ...(a.cost ? Object.values(a.cost) : []), ...Object.values(sections[a.category]), ...Object.values(topics[a.topic]), ...(browserSupport[a.name] || [])]
@@ -141,18 +148,18 @@ $('#platform-filter').addEventListener('click',e=>{
   const choice=e.target.closest('[data-platform]');
   if(!choice) return;
   $('#platform').value=choice.dataset.platform;
-  $('#platform-filter').open=false;
   render();
-  $('#platform-trigger').focus();
 });
-document.addEventListener('click',e=>{
-  if(!$('#platform-filter').contains(e.target)) $('#platform-filter').open=false;
-});
-document.addEventListener('keydown',e=>{
-  if(e.key==='Escape' && $('#platform-filter').open) {
-    $('#platform-filter').open=false;
-    $('#platform-trigger').focus();
-  }
+$('#platform-filter').addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)) return;
+  const buttons=[...e.currentTarget.querySelectorAll('[data-platform]')];
+  const index=buttons.indexOf(document.activeElement);
+  if(index<0) return;
+  e.preventDefault();
+  const step=(e.key==='ArrowRight'?1:-1)*(language==='ar'?-1:1);
+  const next=e.key==='Home'?0:e.key==='End'?buttons.length-1:(index+step+buttons.length)%buttons.length;
+  buttons[next].focus({preventScroll:true});
+  buttons[next].click();
 });
 
 $('#apps').addEventListener('click',e=>{

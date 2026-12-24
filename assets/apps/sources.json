@@ -118,5 +118,7 @@
   "picview.png": "https://picview.org/favicon.svg",
   "nomacs.png": "https://nomacs.org/apple-touch-icon.png",
   "paperless-ngx.png": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/paperless-ngx.svg",
-  "naps2.png": "https://www.naps2.com/images/favicon.ico"
+  "naps2.png": "https://www.naps2.com/images/favicon.ico",
+  "frame-rust.png": "https://raw.githubusercontent.com/aliumutidiz/frame-rust/5e1c0e58e0198440ebd05b648854497994b05570/crates/ui/assets/logo.png",
+  "rustyfiles.png": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/b7372f630a46fa4335c4a0a73269862591a70566/packaging/msix/Assets/Square44x44Logo.targetsize-256_altform-unplated.png"
 }

@@ -4859,6 +4859,73 @@ const additionalApps = [
       "en": "Free & open source",
       "ar": "مجاني ومفتوح المصدر"
     }
+  },
+  {
+    "name": "frame-rust",
+    "category": "desktop",
+    "topic": "wallpapers",
+    "url": "https://github.com/aliumutidiz/frame-rust",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "en": "Play Wallpaper Engine scenes, videos, web pages and Live2D models behind your desktop icons.",
+    "ar": "شغّل مشاهد Wallpaper Engine والفيديو وصفحات الويب ونماذج Live2D خلف أيقونات سطح المكتب.",
+    "features": {
+      "en": [
+        "Supports scene, video, web and Live2D wallpapers.",
+        "Pauses wallpapers when covered by a full-screen app or when battery saver is active.",
+        "Choose different wallpapers for multiple displays."
+      ],
+      "ar": [
+        "يدعم خلفيات المشاهد والفيديو والويب ونماذج Live2D.",
+        "يوقف الخلفية مؤقتًا عند تغطيتها بتطبيق بملء الشاشة أو تفعيل توفير البطارية.",
+        "اختر خلفية مختلفة لكل شاشة."
+      ]
+    },
+    "limit": {
+      "en": "Some Wallpaper Engine effects differ. Linux support has fewer features and desktop-specific requirements; the macOS port is maintained separately.",
+      "ar": "تختلف بعض مؤثرات Wallpaper Engine. دعم لينكس أقل مزايا وله متطلبات حسب بيئة سطح المكتب، ونسخة macOS مشروع منفصل."
+    },
+    "cost": {
+      "en": "Free & open source",
+      "ar": "مجاني ومفتوح المصدر"
+    },
+    "aliases": "Frame Rust فريم راست خلفيات متحركة Wallpaper Engine Live2D"
+  },
+  {
+    "name": "rustyfiles",
+    "category": "storage",
+    "topic": "file-managers",
+    "url": "https://github.com/gelenmedya/rustyfiles",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "en": "Manage files with tabs, dual panes, archive browsing and quick previews.",
+    "ar": "أدر الملفات بتبويبات ولوحتين، وتصفّح الأرشيفات وعاين الملفات بسرعة.",
+    "features": {
+      "en": [
+        "Browse two folders side by side with tabs and saved workspaces.",
+        "Open supported archives like folders and preview files without launching another app.",
+        "Bulk-rename files and inspect folder disk usage."
+      ],
+      "ar": [
+        "تصفّح مجلدين جنبًا إلى جنب مع التبويبات ومساحات العمل المحفوظة.",
+        "افتح الأرشيفات المدعومة كالمجلدات وعاين الملفات دون تشغيل تطبيق آخر.",
+        "أعد تسمية الملفات دفعة واحدة وافحص مساحة المجلدات."
+      ]
+    },
+    "limit": {
+      "en": "macOS requires Tahoe 26 and lacks several Windows features. Linux packages have less mature support.",
+      "ar": "تتطلب نسخة macOS نظام Tahoe 26 وتفتقد بعض مزايا ويندوز. دعم حزم لينكس أقل اكتمالًا."
+    },
+    "cost": {
+      "en": "Free & open source",
+      "ar": "مجاني ومفتوح المصدر"
+    },
+    "aliases": "Rusty Files راستي فايلز رستي ملفات مدير ملفات dual pane"
   }
 ];
 

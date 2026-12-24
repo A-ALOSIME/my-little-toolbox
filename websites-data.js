@@ -663,6 +663,13 @@ const categories = [
             "en": "Find open-source alternatives to hosted software. Check each project’s license and hosting costs; open source does not always mean a free hosted service.",
             "ar": "ابحث عن بدائل مفتوحة المصدر للبرامج المستضافة، وراجع الترخيص وتكاليف الاستضافة؛ فالمصدر المفتوح لا يعني دائمًا خدمة مستضافة مجانية.",
             "aliases": "بدائل مفتوحة المصدر open source alternatives"
+          },
+          {
+            "name": "Rustyard",
+            "url": "https://rustyard.store/",
+            "en": "Find Rust-based alternatives to familiar apps, with platform filters and links to their projects. Compare features before replacing an app.",
+            "ar": "ابحث عن بدائل مكتوبة بلغة Rust لتطبيقاتك، مع تصفية حسب النظام وروابط المشاريع. قارن المزايا قبل استبدال أي تطبيق.",
+            "aliases": "راست يارد رست يارد Rust yard بدائل تطبيقات"
           }
         ]
       }
